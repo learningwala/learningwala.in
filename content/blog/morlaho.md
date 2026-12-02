@@ -3,7 +3,7 @@ author = "Mihir Pathak"
 title = "મોરલા હો ! મુંને થોડી ઘડી… – રવિન્દ્રનાથ ટાગોર (અનુ. ઝવેરચંદ મેઘાણી)"
 date = "2025-08-19"
 description = "Gujarati Poem"
-tags = ["Blog", "Other", "Poem"]
+tags = ["Blog", "Personal", "Poem"]
 +++
 
 ---

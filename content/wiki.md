@@ -24,7 +24,7 @@ title: "Wiki"
   
   <a href="/tree.html" class="wiki-card">
     <h3>Martin Buber's Educational Philosophy</h3>
-    <p>A webpage dedicated to his philosophy through my artwork. <em>(Work in progress | Updated 6th Nov 2026)</em></p>
+    <p>A webpage dedicated to buber's philosophy through my artwork. <em>(Work in progress | Updated 6th Nov 2026)</em></p>
   </a>
 </div>
 

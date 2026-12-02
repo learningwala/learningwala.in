@@ -4,7 +4,10 @@ menu: "main"
 weight: 4
 ---
 
-I live in Ahmedabad, India with my partner [Nidhi](https://www.instagram.com/nidhi_pal16/). As an educator I work with children, young adults, teachers, learning facilitators, and researchers on a daily basis. Apart from that I write, I paint, and sometimes I perform. I love writing [weekly notes](/tags/weekly-notes) and [blog posts](/tags/blog/) here.
+* I live in Ahmedabad, India with my partner [Nidhi](https://www.instagram.com/nidhi_pal16/). 
+* As an educator I work with children, young adults, teachers, and researchers on a daily basis. 
+* Sometimes I write, paint, make music and do storytelling with children. 
+* I try to write regular [weekly notes](/tags/weekly-notes) and [blog posts](/tags/blog/) here.
 
 ---
 
@@ -20,10 +23,8 @@ We are a group of passionate educators, researchers & volunteers facilitating tr
 
 ### Side Projects
 
-*   Gujarati children's literature magazine - **Patrango** (Team: Mihir, Bansi)
-*   Puppet show on Kharai Camel - **Rewilding Storytelling Fellowship**
-
-*I am trying to minimize my side projects and merge all with my full-time work. The core is 'Education for Harmony' through PBL, Nature edu, Theater, and Children's literature.*
+*   Co publishing gujarati children's literature magazine - **Patrango** (Team: Mihir, Bansi)
+*   Developing puppet show on Kharai Camel - **Rewilding Storytelling Fellowship**
 
 ---
 
@@ -35,7 +36,8 @@ We are a group of passionate educators, researchers & volunteers facilitating tr
 *   [Now Jan 2026](/archive/now-jan-2026/)
 *   [Now June 2026](/archive/now-june-2026/)
 *   [Now Nov 2026](/archive/now-nov-2026/)
+*   [Now 24th Nov 2024](/now-24-nov-2026/)
 
 ---
 
-<p class="now-footer">Inspiration: <a href="https://nownownow.com">nownownow.com</a> | Last updated: 8th Nov 2026</p>
+<p class="now-footer">Inspiration: <a href="https://nownownow.com">nownownow.com</a> | Last updated: 30th Nov 2026</p>

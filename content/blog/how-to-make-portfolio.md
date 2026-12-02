@@ -3,7 +3,7 @@ author = "Mihir Pathak"
 title = "How to Build Your Portfolio"
 date = "2026-02-22"
 description = "How to Build Your Portfolio and Get Work Aligned with Your Ethos"
-tags = ["Personal", "Blog", "Work"]
+tags = ["learning resources", "Blog"]
 +++
 
 **Document every single project you do.** Documentation is not just about taking photos or videos — it's about capturing the learner's journey in a way that others can learn from. How did you facilitate? What were your session design principles? What are your reflections? Essentially, build a playbook so other people can learn from your successes *and* your failures.

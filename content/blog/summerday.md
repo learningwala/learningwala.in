@@ -3,7 +3,7 @@ author = "Mihir Pathak"
 title = "A Summer Day"
 date = "2025-08-24"
 description = "English Poem"
-tags = ["Blog", "Other", "Poem"]
+tags = ["Blog", "Personal", "Poem"]
 +++
 
 *by Mary Oliver*

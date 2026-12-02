@@ -3,7 +3,7 @@ author = "Mihir Pathak"
 title = "Things to Do in the Belly of the Whale"
 date = "2025-08-24"
 description = "English Poem"
-tags = ["Blog", "Other", "Poem"]
+tags = ["Blog", "Personal", "Poem"]
 +++
 
 By Dan Albergotti

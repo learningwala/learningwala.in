@@ -2,6 +2,7 @@
 title: "Educator"
 menu:
 weight:
+ptoc: true
 ---
 
 
@@ -26,45 +27,6 @@ For the last 13 years I have worked across formal and informal learning spaces. 
 {{< gimg src="/journey/polymath.jpg" alt="Polymath" caption="Polymath" >}}
 {{< gimg src="/journey/sidsar.webp" alt="Sidsar" caption="Sidsar" >}}
 {{< /gallery >}}
-
-{{< toc >}}
-
-## Philosophy {#Philosophy}
-
-I started my journey as an educator in the facination of pedagogy. I wanted try everything theater, film making, project based learning, whole language approch, making - tinkering, etc... experimenting without knowing the philosophy behind it. First few years went like this. Slowly I started reflecting on aims of education, what is right kind of education, what is philosophy behind my work? 
-
-I read and reflected and experimented whole lot of philosophers - Gandhi, J Krishnmurti, Aurobindo, Buber, Waldorf, Montessori and more. Slowly, through reading, reflecting and embodied experiences, my philosophy of education emerged. It comes from a humanist, existential, experiential lineage.
-
-**My work is rooted in a deeper question:** what does education look like when our collective purpose is to live together harmoniously?
-
-Read detailed version of educational --> [philosophy](/philosophy/).
-
-> My programs, workshops and interventions are just an anchor. My strong intention is to create a space of dialogue and co-creation.
-
-A space which acts as an incubation center for everyone, where we learn to relate with each other rightly, experiment, challenge ourselves, and thereby break barriers and grow in our lives.
-
-I am no more interested in education for skill building, I am more interested in **'Relationality in Education'**
-
-**My current core interest areas**
-
-*   Understanding the role of love and relationship in education
-*   Development of affective domain & Aesthetic sense
-*   learning to live together harmoniously, Education for harmony 
-
-**Pedagogical interests areas - Experiential learning as an over arching theme**
-
-*   Project based learning, social learning
-*   Language pedagogy, children's literature and theater in education
-*   Life skills education and ecological consciousness / nature education
-*   Citizen science projects, environment, civics, cultural projects for the larger good
-*   Self directed learning and non formal learning spaces
-
-**Science related interest areas**
-
-*   Neuroscience of wonder
-*   Brain based learning 
-
-----
 
 ## Selected work {#selectedwork}
 
@@ -190,7 +152,7 @@ I love working with teenagers and young adults to co-create their self designed 
 
 Theater · Storytelling · Nature exploration · Music · Movement · Art · Tinkering · Inquiry projects · Citizen science · Film making · Creative writing · Traveling 
 
-**Learning aims:** 
+**Learning Objectives:** 
 
 Affective domain · Language · Creativity · Systems thinking and complexity · Integrated learning · Environmental consciousness · life skills 
 

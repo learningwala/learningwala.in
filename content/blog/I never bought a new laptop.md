@@ -3,8 +3,7 @@ author = "Mihir Pathak"
 title = "I never bought a new laptop"
 date = "2024-03-14"
 description = "My journey of buying refurbished laptop"
-tags = [
-    "Blog"]
+tags = ["Blog", "Personal"]
 +++
 
 I have never bought new laptop in my life. I had P4 computer at home around 2008 - 9

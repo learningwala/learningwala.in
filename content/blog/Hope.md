@@ -3,7 +3,7 @@ author = "Mihir Pathak"
 title = "Hope"
 date = "2024-07-05"
 description = "working with youth"
-tags = ["Blog"]
+tags = ["Blog", "field-note"]
 +++
 
 Yesterday evening one of our local khojis called me.

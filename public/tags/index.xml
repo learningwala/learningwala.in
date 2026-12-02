@@ -7,12 +7,12 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-US</language>
     <copyright>Mihir Pathak (CC BY-NC-SA 4.0)</copyright>
-    <lastBuildDate>Sun, 22 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Blog</title>
       <link>http://localhost:1313/tags/blog/</link>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/tags/blog/</guid>
       <description></description>
       <content:encoded><![CDATA[]]></content:encoded>
@@ -20,8 +20,32 @@
     <item>
       <title>Personal</title>
       <link>http://localhost:1313/tags/personal/</link>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/tags/personal/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Weekly-Notes</title>
+      <link>http://localhost:1313/tags/weekly-notes/</link>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/weekly-notes/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Inspiring Educators</title>
+      <link>http://localhost:1313/tags/inspiring-educators/</link>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/inspiring-educators/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Learning Resources</title>
+      <link>http://localhost:1313/tags/learning-resources/</link>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/learning-resources/</guid>
       <description></description>
       <content:encoded><![CDATA[]]></content:encoded>
     </item>
@@ -34,34 +58,10 @@
       <content:encoded><![CDATA[]]></content:encoded>
     </item>
     <item>
-      <title>Weekly-Notes</title>
-      <link>http://localhost:1313/tags/weekly-notes/</link>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/weekly-notes/</guid>
-      <description></description>
-      <content:encoded><![CDATA[]]></content:encoded>
-    </item>
-    <item>
       <title>Poem</title>
       <link>http://localhost:1313/tags/poem/</link>
       <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/tags/poem/</guid>
-      <description></description>
-      <content:encoded><![CDATA[]]></content:encoded>
-    </item>
-    <item>
-      <title>Children&#39;s Literature</title>
-      <link>http://localhost:1313/tags/childrens-literature/</link>
-      <pubDate>Fri, 01 May 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/childrens-literature/</guid>
-      <description></description>
-      <content:encoded><![CDATA[]]></content:encoded>
-    </item>
-    <item>
-      <title>Learning Resources</title>
-      <link>http://localhost:1313/tags/learning-resources/</link>
-      <pubDate>Fri, 01 May 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/learning-resources/</guid>
       <description></description>
       <content:encoded><![CDATA[]]></content:encoded>
     </item>
@@ -82,26 +82,10 @@
       <content:encoded><![CDATA[]]></content:encoded>
     </item>
     <item>
-      <title>Environmental Consciousness</title>
-      <link>http://localhost:1313/tags/environmental-consciousness/</link>
-      <pubDate>Mon, 26 Jan 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/environmental-consciousness/</guid>
-      <description></description>
-      <content:encoded><![CDATA[]]></content:encoded>
-    </item>
-    <item>
       <title>Year End Reflection</title>
       <link>http://localhost:1313/tags/year-end-reflection/</link>
       <pubDate>Mon, 05 Jan 2026 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/tags/year-end-reflection/</guid>
-      <description></description>
-      <content:encoded><![CDATA[]]></content:encoded>
-    </item>
-    <item>
-      <title>Affective Domain</title>
-      <link>http://localhost:1313/tags/affective-domain/</link>
-      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/affective-domain/</guid>
       <description></description>
       <content:encoded><![CDATA[]]></content:encoded>
     </item>
@@ -114,41 +98,41 @@
       <content:encoded><![CDATA[]]></content:encoded>
     </item>
     <item>
-      <title>Indian Knowledge System</title>
-      <link>http://localhost:1313/tags/indian-knowledge-system/</link>
-      <pubDate>Sun, 24 Aug 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/indian-knowledge-system/</guid>
-      <description></description>
-      <content:encoded><![CDATA[]]></content:encoded>
-    </item>
-    <item>
-      <title>Kalā</title>
-      <link>http://localhost:1313/tags/kal%C4%81/</link>
-      <pubDate>Sun, 24 Aug 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/kal%C4%81/</guid>
-      <description></description>
-      <content:encoded><![CDATA[]]></content:encoded>
-    </item>
-    <item>
       <title>Other</title>
       <link>http://localhost:1313/tags/other/</link>
-      <pubDate>Sun, 24 Aug 2025 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 19 Aug 2025 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/tags/other/</guid>
       <description></description>
       <content:encoded><![CDATA[]]></content:encoded>
     </item>
     <item>
-      <title>Aesthetics</title>
-      <link>http://localhost:1313/tags/aesthetics/</link>
-      <pubDate>Thu, 24 Jul 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/aesthetics/</guid>
+      <title>Arvind Gupta</title>
+      <link>http://localhost:1313/tags/arvind-gupta/</link>
+      <pubDate>Thu, 01 May 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/arvind-gupta/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Childhood</title>
+      <link>http://localhost:1313/tags/childhood/</link>
+      <pubDate>Thu, 24 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/childhood/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Children&#39;s Literature</title>
+      <link>http://localhost:1313/tags/childrens-literature/</link>
+      <pubDate>Thu, 03 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/childrens-literature/</guid>
       <description></description>
       <content:encoded><![CDATA[]]></content:encoded>
     </item>
     <item>
       <title>Indian Philosophy</title>
       <link>http://localhost:1313/tags/indian-philosophy/</link>
-      <pubDate>Thu, 24 Jul 2025 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 03 Apr 2025 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/tags/indian-philosophy/</guid>
       <description></description>
       <content:encoded><![CDATA[]]></content:encoded>

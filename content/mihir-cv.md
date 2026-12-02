@@ -1,3 +1,8 @@
+---
+ptoc: true
+---
+
+
 # Mihir Pathak
 **Experiential Educator** · Nature · Theatre · Project-Based Learning
 
@@ -10,16 +15,17 @@
 
 ## About
 
-Hi, I’m storyteller & educator with specific interest in **'Relational Education'.** 
+I am an educator with specific interest in **'Relationality in Education'**. 
 
-My work is non linear and lies at the intersections of educational philosophy, pedagogy/learning experience design and creative practices.
+My work is non linear and lies at the intersections of educational [philosophy](/philosophy), learning experience design/ [pedagogy](/educator) and [creative practices](/artist).
 
-With 13 years of practice across formal and informal learning spaces in India, I facilitate transformative learning experiences with children and young adults through experiential pedagogies.
+With 13 years of practice across formal and informal learning spaces in India,I facilitate transformative learning experiences with children and young adults through experiential pedagogies.
 
 I’m a recipient of the Earth Educator fellowship, Rewilding Storyteller fellowship and a faculty member for the ‘Child Development, Learning & Special Needs’ course by Eklavya Foundation.
 
-I am interested in writing, theater and multi sensorial storytelling. I’ve self-published two books in Gujarati, and I’m currently co-publishing a children’s magazine called Patrango.
+As an artist I am interested in writing, theater and multi sensorial storytelling. Most of the time my creative practice get intertwined with my educational practice. I’ve self-published two books in Gujarati, and I’m currently co-publishing a children’s magazine called Patrango.
 
+**My work is rooted in a deeper question:** what does education look like when our collective purpose is to live together harmoniously?
 
 ---
 
@@ -53,6 +59,7 @@ Theater · Storytelling · Nature Exploration · Music · Movement · Art · Tin
 - [Gaur & Chopra Escape Velocity Grant 2024–25](https://invertedpassion.com/escape-velocity-grant/)
 - [Hacking The Education System Fellowship 2017](https://shikshantar.org/initiatives/walkouts-network/emperor-has-no-clothes-hacking-education-system-fellowship) — Shikshantar
 - [Nagarathna Memorial Grant 2025 & 2026](https://thejeshgn.com/projects/nagarathna-memorial-grant/)
+- [Rewilding Storytelling Fellowship '26](https://www.youcan.in/rsf)
 
 ---
 
@@ -277,9 +284,4 @@ Explored different fields like marketing, copywriting, website & software develo
 
 Articles published in **Teacher Plus**, **Farbas Gujarati**, **Sandarbh**, and **Pathshala Bheetar - Bahar**.
 
-- [Writings - Published work](https://learningwala.in/about-me/writings/)
-- [Blog](https://learningwala.in/tags/blog/)
-- [Work Log](https://learningwala.in/about-me/docu/)
-- [Media Coverage](https://learningwala.in/about-me/media/)
-
----
+[Writings - Published work](https://learningwala.in/artist#articles) | [Blog](https://learningwala.in/blog) | [Media Coverage](https://learningwala.in/media/)

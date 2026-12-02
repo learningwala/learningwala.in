@@ -37,6 +37,8 @@ weight: 4
 *   [Interview in Farbas Gujarati Magazine (gujarati)](https://drive.google.com/file/d/16ongEantEIbFePxYHJFVMnOrnY-OhXmb/view)
     
 *   [Teacher's Day Article | Mid Day](https://epaper.gujaratimidday.com/ePaperImg/gmd_17072023/?src=direct#epaper_Mumbai/1)
+
+*   [Review of Patrango Magazine in Gujarat Mitra](https://drive.google.com/file/d/1QZcq3nqZjhhqVsaDkgBby2ZJsff5CjFB/view?usp=sharing)
     
 
 **Webinars**

@@ -2,109 +2,197 @@
 title: "Philosophy"
 menu:
 weight:
+ptoc: true
 ---
 
-> **In brief.** I want to live and work in a way that is whole. I believe modern education fragments us from ourselves, one another and the living world, so I try to rewild it, through relational, dialogic, embodied pedagogies. Because work shapes so much of life, I want my work to hold this too. I look for small, deep places to act, where the effect can ripple outward.
+> This page is live thesis, it is long read, Take time, come again. No hurry
 
-## Starting from the kitchen
+---
 
-I don't have time to segregate waste at home. My partner loves cooking, but she rarely has the time or energy for the things that make her feel alive. We are both educators and both do social work, giving our days to something larger than ourselves. Even so, the small daily choices slip. Every day we try to find meaning in an absurd world, and to find the energy and time to make good choices, or at least informed ones, about our relationships with place, money, water, people and the more-than-human world around us.
+## Prologue
 
-Some questions I cannot put down: What is the right way to live? Money or meaning? Scale or deeper impact? Comfort or eco-friendliness? City or village? Is there a middle way, and can anyone learn to live in balance?
+This page is an attempt to put my thoughts about why I am working as an educator and/or artist. Basically, I am philosophizing about my work and life.
 
-## The fragmentation
+After a decade-long journey, when I reflect on this, I realize that I didn't have very happy parenting; it was very strict.
 
-The longer I live with these questions, the more they look like one question. We are living through an interconnected meta-crisis, personal, social and ecological, and at its deepest level I believe it is a crisis of consciousness. It comes from fragmentation: our relationships have changed. **How can we understand ourselves, experience our interconnectedness with the world, and act with care for everyone's wellbeing, so that we live in harmony with existence?**
+This type of childhood made me rebellious. I left school and did other things. Partly because I wanted to go out of my home, I wanted to show that I am different, proving myself. I was super curious and creative, so I wanted to explore myself to channelize that.
 
-Modern education is one of the biggest influences on all of these relationships. Its aim is to prepare humans for the economy and the workforce, and nature, community, and social and ecological wellbeing are not part of its design. **The result is a series of disconnections:**
+I was mainly interested in creativity: writing, painting, singing, theater, filmmaking, technology, blogging, startup ideas... but somehow I found my outlet in education. I work with children, young adults, and teachers because:
 
-- from oneself
-- from community and society
-- from Earth, biosphere and land
-- between subjects and disciplines
-- between "learning" and real-world engagement
+* I love being with them. I enjoy that relationship. Being with children is healing for me.
+* I love exploring creative mediums: writing, singing, composing music, theater, storytelling, doing different projects, filmmaking, and more.
 
-These disconnections alienate us from the world. Think about a child who doesn't know where food comes from, where our waste goes, or who all our neighbors are, human and more-than-human. Think about a child who is exposed only to what is important for marks, exams and career. How can someone like this act in harmony?
+These two were the primary motives of my journey in the initial days. I was very fascinated by pedagogies. I wanted to try everything: PBL, filmmaking with children, outdoor education, making and tinkering, MIT Scratch programming, open-source learning resources...
 
-My deeper question is this: is there a way of living, personal and social, that is not conflict-ridden but essentially peaceful and whole? And what role can education and creative practice play in it?
+Slowly, I started reflecting on the aims of education. What is the right kind of education? What is the philosophy behind my work?
 
-## Work as an anchor
+I read, reflected on, and experimented with a whole lot of philosophers: Gandhi, J. Krishnamurti, Aurobindo, Buber, Waldorf, Montessori, and more. Slowly, through reading, reflecting, and embodied experiences, my philosophy of education emerged.
 
-Work takes up, on average, ten hours of our waking day. It earns the money we live on, gives us meaning, and gives us the physical energy and freedom for everything else.
+* [What did I learn from different places ↗](/blog/learning-from-different-places/)
 
-If work is that large, it cannot sit outside our values. It has to be the place where they are practiced. So I ask whether my work can anchor personal, social and ecological wellbeing together.
+In parallel, I am continuously reflecting on my own life choices. What is the 'right' kind of living? Am I in harmony?
 
-I find the clearest language for this in *alivelihood*, a term from Manish Jain and Kalashree Sengupta of Swaraj University and the Ecoversities Alliance.
+---
 
-An alivelihood is work in which our soul comes alive, and which also benefits the community and ecosystem we live in. It is the opposite of a "deadlihood," work that is soul-sucking and extractive. Jain and Sengupta describe four circles of an alivelihood, and they note that it is a way to merge *dharma* and *dhandhaa*, one's calling and one's trade. ([Read the original article ↗](https://ecoversities.org/the-journey-to-alivelihoods/))
+## Attention on Living (Reflection on My Daily Living)
 
-{{< zoom src="/images/philosopher/4-circles-of-alivelihoods.webp" alt="Circles of alivelihoods" caption="Circles of Alivelihoods" >}}
+I don't have time to segregate waste from my house. My partner loves cooking, but she is not getting the time and energy for the things that make her alive. On the other side, we both are doing social work, contributing to things larger than us. We are both educators.
 
-I want to live as an educator and a creative practitioner, and for me the two cannot be separated. What kind of education I facilitate, and in what form, matters as much as how I live. The medium I choose and what I write or perform matter in the same way.
+It is our daily quest to find meaning in this absurd world, find purpose, and find energy and time to make the right choices, at least informed choices, and to meditate on our relationships with place, money, water, people, and the more-than-humans around us.
 
-Read how I choose my full-time work and side projects: [The full matrix ↗](https://learningwala.in/blog/matrix-of-selecting-work/).
+What is the right way of living? What to choose: money or meaning? Scale or deeper impact? Comfort or eco-friendliness? Is there any middle way? Is there any way to learn how to live in balance?
 
+In my daily living, I observe, reflect, and question my relationship with family, land, water, career, money, waste, everything. It is a daily quest to be in harmony. The underlying search is how to live with sensitivity and authenticity in this very interconnected world, and how to act and live for the well-being of self, community, and environment.
 
-## Rewilding education
+> Is there a different way of living, both in personal and in social terms, that is not conflict-ridden but essentially peaceful and whole?
 
-My journey as an educator and creative practitioner began as pure exploration and experimentation. Meeting people, working in different places, reading and reflecting shaped my philosophy.
+---
 
-Along the way, someone introduced me to integral education, and others to Martin Buber, J. Krishnamurti, Gandhi and Waldorf. My work is an attempt to be an antidote to an education built for the economy, by rewilding the disconnections that the machinery of schooling has created. It comes from a humanist, existential, experiential lineage.
+## Crisis on the Personal Level and Society Level
+
+As a society, we are in an interconnected meta-crisis. At its deepest level, I believe it is a crisis of consciousness.
+
+The crisis runs across personal, social, and ecological spheres. **How can we understand ourselves, experience our interconnectedness with the world, and prepare to act with care, keeping everyone's well-being in mind, so that we live in harmony with existence?**
+
+I believe the core of all this is our changed relationships, our fragmentation. And modern education is one of the biggest influences on all the others.
+
+### Disconnections Caused by Modern Education
+
+- Disconnection from oneself
+- Disconnection from community and society
+- Disconnection from Earth, biosphere, and land
+- Disconnection between subjects and disciplines
+- Disconnection between "learning" and real-world engagement
+
+> What does the educational process look like if our collective purpose is to live together harmoniously?
+
+---
+
+## My Educational Philosophy
+
+My journey as an educator and creative practitioner started as pure exploration and experimentation. I kept working because I love working with children and exploring creative mediums with them.
+
+Someone shared integral education, and someone introduced me to Martin Buber, J. Krishnamurti, Gandhi, and Waldorf. Meeting people, working at different places, reading, and reflecting helped me develop the philosophy of my current work and way of living.
+
+The aim of the modern education system is to prepare humans for the larger economy/workforce. Nature, community, and social and ecological well-being are not in the design itself.
+
+My work is an attempt to become an antidote to this type of education, rewilding the disconnections created by machinery. It comes from a humanist, existential, experiential lineage.
 
 > Education is the practice of meeting, relating authentically with ourselves, one another, our places, and the more-than-human world, through looking, listening, questioning, reflecting, and creating together.
 
-Learning with head, heart, hands and soul, we deepen our understanding of ourselves and our interconnections. We cultivate the sensitivity, critical discernment and courage to act freely, responsibly and with care in a shared world. Three principles follow.
+Learning with head, heart, hands, and soul, we deepen our understanding of ourselves and our interconnections. We cultivate the sensitivity, critical discernment, and courage to act freely, responsibly, and with care in a shared world.
 
-**Learning should be dialogic, reciprocal and inquiry-based**
+---
 
-The teacher is not the sole authority or a transmitter of knowledge. Learning happens when teacher and students go through the process of questioning, sharing, listening and exploring together. Learning does not happen through teaching; it happens through meeting, the meeting of I and Thou (Martin Buber).
+## Rewilding Education
 
-**Learning should be relational, contextual and interdisciplinary**
+### Learning Should Be Dialogic, Reciprocal, and Inquiry-Based
+
+The teacher is not the sole authority or a transmitter of knowledge. Learning happens when teacher and students go through the process of questioning, sharing, listening, and exploring together. Learning does not happen through teaching; it happens through meeting, the meeting of I and Thou (Martin Buber).
+
+### Learning Should Be Relational, Contextual, and Interdisciplinary
 
 Learning involves building deeper relationships with oneself, with others and the wider society, with place, and with the more-than-human world.
 
-**Learning should be experiential, embodied and action-based**
+### Learning Should Be Experiential, Embodied, and Action-Based
 
-Learning should happen with the whole being of a person, engaging head, heart, hand and soul. Experiments, projects, yatras, activities, inquiries, films and music can create opportunities for learning to be contextual, experienced, felt and lived.
+Learning should happen with the whole being of a person, engaging head, heart, hand, and soul. Experiments, projects, yatras, activities, inquiries, films, and music can create opportunities for learning to be contextual, experienced, felt, and lived.
 
-{{< zoom src="/images/philosopher/img%201.webp" alt="Curriculum for Belonging diagram" caption="Source: Towards a Curriculum for 'Belonging' by Yuvan Aves" >}}
+{{< zoom src="/images/philosopher/img%201.webp" alt=" Curriculum for Belonging diagram" caption="Source: Towards a Curriculum for ‘Belonging’ by Yuvan Aves" >}}
 
-**What do I hope children and young adults carry away?** A developed sense of the senses, a friendship with their own mind, good judgment and critical thinking, and the essence of community living. Flexibility, freedom and creativity. The learnability, sensitivity and empathy to keep growing. The ability to make a livelihood from their own gifts. And an expansion of joyfulness.
+---
 
-{{< zoom src="/images/philosopher/img%202.png" alt="What type of life do you want to live?" caption="What type of life do you want to live?" >}}
+## Learning Outcomes
 
-How do I facilitate this? The best answer I know comes from one of my teachers, Mahendra Chotalia:
+I want to focus on these learning outcomes:
 
-> **Do you wish to be a genuine teacher?** Here is your responsibility: Enter into the being of the person in your student. Accept him/her unconditionally. Create a space around by enabling them to see and remove the pressure of assumptions and beliefs. Encourage them to risk flights in the unknown, seamless life. Reflect together on the learning-unlearning from that flight. Enjoy the friendship.
+- Senses development
+- Friendship with mind
+- Good judgment, critical thinking
+- Essence of community living
+- Flexibility, freedom, creativity
+- Entrepreneurship and skills for the future
+- Learnability, sensitivity, empathy
+- Expansion of joyfulness
+
+{{< zoom src="/images/philosopher/img%202.png" alt="What type of life you want to live?" caption="What type of life you want to live?" >}}
+
+---
+
+## How to Facilitate This Education
+
+> **Do you wish to be a genuine teacher?** Here is your responsibility: Enter into the being of the person in your student. Accept him/her unconditionally. Create a space around by enabling him/her to see and remove the pressure of assumptions and beliefs. Encourage him/her to take risks in the unknown, seamless life. Reflect together on the learning and unlearning from that flight. Enjoy the friendship.
 >
-> Mahendra Chotalia
+> — Mahendra Chotalia
 
-My programs, workshops and interventions are only an anchor. My intention is to create a space for dialogue and co-creation, an incubation space for everyone, where we learn, experiment, challenge ourselves, break barriers and grow. With **young children (ages 3 to 11)** I use art, theater, music, movement, nature exploration, short inquiry-based projects and children's literature. With **young adults (ages 12 and above)** I use interdisciplinary projects (entrepreneurship, inquiry-based and civic action projects), nature exploration, theater, third spaces (places that are neither home nor school nor work), yatra and more.
+### Pedagogies and Tools
 
-## Where I want to focus
+> My programs, workshops, and interventions are just an anchor. My strong intention is to create a space of dialogue and co-creation. A space which acts as an incubation center for everyone, where we learn, experiment, challenge ourselves, and thereby break barriers and grow in our lives.
 
-{{< zoom src="/images/philosopher/img%204.webp" alt="Guided learning spaces" caption="How I want to implement this: guided learning spaces. Image by Jaya Ramchandani" >}}
+#### For Young Children (Age 3 to 11)
 
-I want to work more in guided learning spaces. I began as an educator in schools and in formal and informal learning spaces. That gradually shifted to teacher capacity building, curriculum design, and work with pre-service teachers and researchers. My quest now is to find places where I can stay in direct touch with children, so I can keep practicing; where I can work with self-motivated educators and help them develop their own flavor of rewilding; and where I can find some financial stability.
+Art, theater, music, movement, nature exploration, inquiry-based short projects, children's literature.
 
-I believe in the "butterfly effect." Read [How I engineer it ↗](https://learningwala.in/blog/butterfly-effect/).
+#### For Young Adults (Age 12 and Above)
 
-**Practice ground / engagement with children:**
-I prefer to work with the same group of children regularly. A deep intervention with a learning center or school, or setting up our own school, is the ideal situation for me.
+Interdisciplinary projects (entrepreneurship, inquiry-based, civic action projects), nature exploration, theater, third space, yatra, and more.
 
-**Engagement with educators:**
-I am tired of doing teacher "training" workshops where teachers come just for formality or compulsion. I want to work with seekers, self-directed learners and inquirers who really want to question the aim of education and our way of living.
+### My Current Core Interest Areas
 
-I am also interested in long-term, deeper engagement with pre-service teachers (B.Ed, PTC, D.El.Ed, MSc in child development and similar courses).
+*   Understanding the role of love and relationship in education
+*   Development of language, affective domain, and aesthetic sense
+*   Learning to live together harmoniously, education for harmony
 
-I am also interested in engagement with NGOs and learning spaces that want real transformation and not just quick fixes.
+#### Pedagogical Interest Areas: Experiential Learning as an Overarching Theme
 
-As an artist, most of my creative practice is part of my educational practice. Publishing a children's magazine is one example. I write stories and poems and work with illustrators, and after publication I work with teachers and directly with children through capacity-building workshops and storytelling.
+*   Project-based learning, social learning
+*   Language pedagogy, children's literature, and theater in education
+*   Life skills education and ecological consciousness / nature education
+*   Citizen science projects, environment, civics, and cultural projects for the larger good
+*   Self-directed learning and non-formal learning spaces
 
-To summarize: I want to practice a harmonious way of living, and I try to do so by paying attention to my day-to-day relationships and actions. Because work is such a big part of life, I want my work to carry this way of being too. So I choose paths where a small, deep act can have an impact I could not plan for.
+#### Science-Related Interest Areas
 
-### Further reading
+*   Neuroscience of wonder, aesthetics
+*   Brain-based learning
 
-- [The Journey to Alivelihoods ↗](https://ecoversities.org/the-journey-to-alivelihoods/): Manish Jain and Kalashree Sengupta on work that brings us alive.
+---
+
+## Practice of Alivelihood
+
+'Work' is one of the big parts of our life. It literally takes an average of 10 hours of your waking hours. It gives you money to live your other parts; it gives you meaning; it gives you energy, physical energy, and freedom to do other things in life.
+
+Can my work become an anchor for personal well-being, social well-being, and ecological well-being?
+
+I want to live as an educator and artist/creative practitioner.
+
+As an educator, how I live, what type of education I facilitate, and in which form, everything matters. **My education philosophy is not isolated from my daily living.**
+
+Similarly, what type of creative practice I do, what medium, and what content I write/perform, everything is connected.
+
+For me, being an educator and creative practitioner is a practice of alivelihood, where I try to act in harmony in daily living and facilitate the same as my livelihood practice.
+
+{{< zoom src="/images/philosopher/4-circles-of-alivelihoods.webp" alt="Circles of alivelihoods" caption="Circles of Alivelihoods" >}}
+
+What is [alivelihood? ↗](https://ecoversities.org/the-journey-to-alivelihoods/)
+
+---
+
+## Where I Want to Focus
+
+{{< zoom src="/images/philosopher/img%204.webp" alt=" Guided learning spaces" caption=" How I want to implement this: guided learning spaces - Image by Jaya Ramchandani" >}}
+
+I want to work more in guided learning spaces. Apart from working directly with children, I want to take elective courses at universities, run sessions as part of fellowships, and do long-term co-created work with educators and organizations.
+
+I started my journey as an educator by working in different schools and formal and informal learning spaces. It slowly shifted to teacher capacity building and consulting as a curriculum designer, working with pre-service teachers, and working with researchers.
+
+My quest is how to find a place where there is an opportunity to be in touch with children directly, so I can practice; where I can work with self-motivated educators, so I can facilitate them to make their own flavour of 'rewilding'; and finally, where I can get some financial stability.
+
+I want to focus on connecting with university spaces (elective courses/internships/capstone projects/research), fellowships, and developing a community of practice (a group of self-motivated practitioners interested in this type of education and living). I see the possibility of the butterfly effect in these places.
+
+As an artist, most of my creative practices are intertwined with my educational practice. For example, publishing a children's magazine is a combination of my artistic and educational practice. I write stories/poems and work with illustrators, and after publishing the magazine, I work with teachers and directly with children through capacity building workshops, storytelling, and more.
+
+### Related Posts
+
 - [My Matrix for Choosing Work and Side Projects ↗](https://learningwala.in/blog/matrix-of-selecting-work/)
-- [How I Engineer the Butterfly Effect ↗](https://learningwala.in/blog/butterfly-effect/) It draws on Kailash Nadh's [Triangle of Fulfilment ↗](https://nadh.in/blog/triangle-of-fulfilment/).
+- [How I Engineer the Butterfly Effect ↗](https://learningwala.in/blog/butterfly-effect/)

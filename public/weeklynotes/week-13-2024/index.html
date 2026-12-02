@@ -95,7 +95,14 @@
 <link rel="shortcut icon" href="http://localhost:1313/images/favicon.png" type="image/png" />
 
 
-<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script></head>
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+  <script>
+    try {
+      var t = localStorage.getItem('reading-theme') || 'mint';
+      document.documentElement.dataset.theme = t;
+    } catch(e) {}
+  </script>
+</head>
 
 <body><header class="site-header">
   <div class="brand">
@@ -399,38 +406,110 @@ we had 1hr call and I shared all the work I did during one year of fellowship</p
   });
 </script></footer>
 
-  
   <pagefind-modal></pagefind-modal>
 
-    
+  
+  
+  
+  <div class="reading-settings">
+    <button id="theme-toggle-btn" class="rs-btn" aria-label="Change reading theme">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="10"></circle>
+        <path d="M12 2a10 10 0 0 1 0 20z"></path>
+      </svg>
+    </button>
 
-<script>
-(function () {
-  var mq = window.matchMedia('(max-width: 768px)');
-  var items = document.querySelectorAll('.menu .has-children');
+    <div id="theme-panel" class="rs-panel" hidden>
+      <div class="rs-header">Reading Background</div>
+      <div class="rs-options">
+        <button class="rs-swatch" data-theme="mint" title="Mint Cream">
+          <span class="swatch-color" style="background: #f3f5e5;"></span>
+          <span class="swatch-label">Mint</span>
+        </button>
+        <button class="rs-swatch" data-theme="paper" title="Paperwhite">
+          <span class="swatch-color" style="background: #f7f6f2;"></span>
+          <span class="swatch-label">Paper</span>
+        </button>
+        <button class="rs-swatch" data-theme="dark" title="Dark Mode">
+          <span class="swatch-color" style="background: #1a1c19;"></span>
+          <span class="swatch-label">Dark</span>
+        </button>
+      </div>
+    </div>
+  </div>
 
-  function closeAll(except) {
-    items.forEach(function (li) { if (li !== except) li.classList.remove('open'); });
-  }
-
-  items.forEach(function (li) {
-    var link = li.querySelector(':scope > a');
-    link.addEventListener('click', function (e) {
-      if (!mq.matches) return;
-      e.preventDefault();
-      closeAll(li);
-      li.classList.toggle('open');
+  
+  
+  
+  <script>
+  (function () {
+    var mq = window.matchMedia('(max-width: 768px)');
+    var items = document.querySelectorAll('.menu .has-children');
+    function closeAll(except) {
+      items.forEach(function (li) { if (li !== except) li.classList.remove('open'); });
+    }
+    items.forEach(function (li) {
+      var link = li.querySelector(':scope > a');
+      link.addEventListener('click', function (e) {
+        if (!mq.matches) return;
+        e.preventDefault();
+        closeAll(li);
+        li.classList.toggle('open');
+      });
     });
-  });
+    document.addEventListener('click', function (e) {
+      if (!e.target.closest('.menu .has-children')) closeAll();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closeAll();
+    });
+    mq.addEventListener('change', function () { closeAll(); });
+  })();
+  </script>
 
-  document.addEventListener('click', function (e) {
-    if (!e.target.closest('.menu .has-children')) closeAll();
-  });
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape') closeAll();
-  });
-  mq.addEventListener('change', function () { closeAll(); });
-})();
-</script>
+  
+  
+  
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const themeBtn = document.getElementById("theme-toggle-btn");
+      const themePanel = document.getElementById("theme-panel");
+      const swatches = document.querySelectorAll(".rs-swatch");
+      const root = document.documentElement;
+
+      if (!themeBtn) return; 
+
+      const currentTheme = root.getAttribute("data-theme") || "mint";
+      updateActiveSwatch(currentTheme);
+
+      themeBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        themePanel.hidden = !themePanel.hidden;
+      });
+
+      document.addEventListener("click", (e) => {
+        if (!themePanel.hidden && !themePanel.contains(e.target) && !themeBtn.contains(e.target)) {
+          themePanel.hidden = true;
+        }
+      });
+
+      swatches.forEach((swatch) => {
+        swatch.addEventListener("click", () => {
+          const newTheme = swatch.getAttribute("data-theme");
+          root.setAttribute("data-theme", newTheme);
+          localStorage.setItem("reading-theme", newTheme);
+          localStorage.setItem("theme", newTheme); 
+          updateActiveSwatch(newTheme);
+        });
+      });
+
+      function updateActiveSwatch(theme) {
+        swatches.forEach((s) => {
+          s.classList.toggle("active", s.getAttribute("data-theme") === theme);
+        });
+      }
+    });
+  </script>
+
 </body>
 </html>

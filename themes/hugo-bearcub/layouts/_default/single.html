@@ -16,6 +16,9 @@
 {{ end }}
 
 <article class="post">
+  {{/* Smooth sticky table of contents. Only renders when the page has `ptoc: true` in its front matter. */}}
+  {{ partial "ptoc.html" . }}
+
   <!-- The main content, now wrapped in the class that triggers the Drop Cap and Justified text -->
   <div class="post-content">
     {{ .Content }}

@@ -69,7 +69,7 @@ I made major design changes to this website in November 2026. I wanted to give t
 Design &amp; Typography
 I made major design changes to this website in November 2026. I wanted to give the website a new personality, as a living thesis / portfolio — a quiet, letter-like feel.">
 
-<meta itemprop="wordCount" content="364">
+<meta itemprop="wordCount" content="649">
 
 <meta itemprop="image" content="http://localhost:1313/images/social_card_bg_hu_98a3263251f4cbba.webp"/>
 
@@ -103,7 +103,14 @@ I made major design changes to this website in November 2026. I wanted to give t
 <link rel="shortcut icon" href="http://localhost:1313/images/favicon.png" type="image/png" />
 
 
-<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script></head>
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+  <script>
+    try {
+      var t = localStorage.getItem('reading-theme') || 'mint';
+      document.documentElement.dataset.theme = t;
+    } catch(e) {}
+  </script>
+</head>
 
 <body><header class="site-header">
   <div class="brand">
@@ -174,26 +181,42 @@ I made major design changes to this website in November 2026. I wanted to give t
 
 <article class="post">
   
+  
+
+
+  
   <div class="post-content">
     <p>This website is built using the <a href="https://gohugo.io/">Hugo</a> Static Site Generator (SSG) with the <a href="https://themes.gohugo.io/themes/hugo-bearcub/">Hugo BearCub theme</a>. The source files are hosted on a <a href="https://github.com/learningwala/learningwala.in">GitHub repository</a>, which is connected to Cloudflare. With every push from the local machine, Cloudflare automatically builds the Hugo site and publishes the <code>public</code> folder to <strong>learningwala.in</strong>.</p>
 <h3 id="design--typography">Design &amp; Typography</h3>
 <p>I made major design changes to this website in <strong>November 2026</strong>. I wanted to give the website a new personality, as a living thesis / portfolio — a quiet, letter-like feel.</p>
 <p>Here is what you are reading:</p>
 <ul>
-<li><strong>Body Text &amp; Menu:</strong> Set in <strong>Source Sans 3</strong>, a humanist sans-serif designed for comfortable long-form reading. It is set slightly lighter in dark mode so it doesn&rsquo;t glare.</li>
-<li><strong>Headings &amp; Site Name:</strong> Set in <strong>Literata</strong>, a contemporary serif designed for long-form reading. The site name is Literata Italic in semibold.</li>
-<li><strong>Quotes:</strong> Blockquotes are set in Literata Italic, and image captions in Source Sans 3 Italic.</li>
+<li><strong>Body Text:</strong> Set in <strong>Literata</strong>, a contemporary serif designed for long-form reading, at a generous 20px size with a line height of 1.85. The column is kept to 720px wide.</li>
+<li><strong>Headings &amp; Site Name:</strong> Also <strong>Literata</strong>, in semibold. The site name is Literata Italic, paired with the Gujarati name set in Noto Serif Gujarati.</li>
+<li><strong>Menu &amp; Small Print:</strong> Set in <strong>Source Sans 3</strong>, a humanist sans-serif. You will see it in the navigation, post subtitles, dates, reading times, image captions, and the search box.</li>
+<li><strong>Quotes:</strong> Blockquotes and emphasised text are set in Literata Italic. Captions are in Source Sans 3 Italic, except in galleries, where they use Literata Italic.</li>
 <li><strong>Drop Caps:</strong> The large opening letters are set in <strong>Dancing Script</strong>, a handwritten font that gives them a fountain-pen feel.</li>
-<li><strong>Code &amp; Meta:</strong> Set in <strong>Maple Mono</strong>, an open-source monospace font. You will see it in code, dates, labels and the footer.</li>
-<li><strong>Hindi &amp; Gujarati:</strong> Set in <strong>Noto Serif Devanagari</strong> and <strong>Noto Serif Gujarati</strong> so the scripts render properly.</li>
+<li><strong>Code &amp; Meta:</strong> Set in <strong>Maple Mono</strong>, an open-source monospace font. You will see it in code, month labels, tags, the table of contents, and the footer.</li>
+<li><strong>Hindi &amp; Gujarati:</strong> Set in <strong>Noto Serif Devanagari</strong> and <strong>Noto Serif Gujarati</strong>, with slightly more generous line spacing, so the scripts render properly. Drop caps switch to these fonts too.</li>
+</ul>
+<h3 id="colors--themes">Colors &amp; Themes</h3>
+<ul>
+<li><strong>Three themes:</strong> The default is <strong>Mint Cream</strong>, a soft pale-green paper with charcoal ink. <strong>Paperwhite</strong> is a cleaner, higher-contrast off-white. <strong>Dark</strong> is a deep, warm charcoal with soft cream text. You can switch between them with the reading-settings button at the bottom-right corner of every page.</li>
+<li><strong>Paper grain:</strong> A very faint grain sits over the background in Mint Cream and Dark. Paperwhite stays perfectly flat.</li>
+<li><strong>Accents:</strong> Links are indigo in the light themes and a soft sky blue in Dark. Dates and highlights use a clear blue.</li>
 </ul>
 <h3 id="technical-details">Technical Details</h3>
 <ul>
-<li><strong>Colors:</strong> Light mode is a clean white page with charcoal ink, so photos and code sit on a neutral stage. Dark mode is a deep teal with a very faint grain. The palette is defined with CSS <code>light-dark()</code> functions, so it switches smoothly between light and dark modes, and you can also switch it by hand with the theme toggle in the footer.</li>
-<li><strong>Text Alignment:</strong> Posts and pages are left-aligned with tidy line endings. Only the homepage introduction is justified with automatic hyphenation, to mimic a printed book.</li>
+<li><strong>Text Alignment:</strong> Posts and pages are left-aligned with tidy line endings and no hyphenation. Only the homepage introduction is justified with automatic hyphenation, to mimic a printed book.</li>
 <li><strong>Numerals:</strong> Numbers use old-style figures, which blend into the text like those in a printed book.</li>
-<li><strong>Photos:</strong> Images in galleries and the selected work section are set like taped-on prints, on slightly warm paper cards against the white page, and open in a full-screen lightbox.</li>
-<li><strong>Search:</strong> Powered by <strong>Pagefind</strong>, a fast static search that runs entirely in your browser.</li>
+<li><strong>Photos:</strong> Images have rounded corners and a gentle warm tint so they sit comfortably on the paper-coloured page. In galleries the tint lifts when you hover. Galleries and the selected work section are set like taped-on prints: small paper cards, slightly tilted, with coloured tape. Selected work opens in a card you can flip through, and photos open in a full-screen lightbox.</li>
+<li><strong>Albums:</strong> Each album is a loose stack of prints that fans out when you hover over it.</li>
+<li><strong>Archive:</strong> On wide screens, the year and month of each post hang in the left margin and follow you as you scroll. On narrow screens they become sticky headers.</li>
+<li><strong>Table of Contents:</strong> Long posts get a quiet outline. On wide screens it sits in the left margin with a reading-progress line, and only the section you are in opens its sub-headings. On smaller screens it becomes a slim bar at the top that drops down.</li>
+<li><strong>Signatures:</strong> The stamp at the end of some posts is pure CSS, with a dashed inner ring and a faint ink texture. It comes in black, blue, red and pink.</li>
+<li><strong>Motion:</strong> Animations are small and subtle, and they switch off if your device is set to reduce motion.</li>
+<li><strong>Fonts:</strong> Delivered from Google Fonts, with Maple Mono served through Fontsource on jsDelivr.</li>
+<li><strong>Search:</strong> Powered by <strong>Pagefind</strong>, a fast static search that runs entirely in your browser. It is styled to match the active theme.</li>
 </ul>
 
   </div>
@@ -254,38 +277,110 @@ I made major design changes to this website in November 2026. I wanted to give t
   });
 </script></footer>
 
-  
   <pagefind-modal></pagefind-modal>
 
-    
+  
+  
+  
+  <div class="reading-settings">
+    <button id="theme-toggle-btn" class="rs-btn" aria-label="Change reading theme">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="10"></circle>
+        <path d="M12 2a10 10 0 0 1 0 20z"></path>
+      </svg>
+    </button>
 
-<script>
-(function () {
-  var mq = window.matchMedia('(max-width: 768px)');
-  var items = document.querySelectorAll('.menu .has-children');
+    <div id="theme-panel" class="rs-panel" hidden>
+      <div class="rs-header">Reading Background</div>
+      <div class="rs-options">
+        <button class="rs-swatch" data-theme="mint" title="Mint Cream">
+          <span class="swatch-color" style="background: #f3f5e5;"></span>
+          <span class="swatch-label">Mint</span>
+        </button>
+        <button class="rs-swatch" data-theme="paper" title="Paperwhite">
+          <span class="swatch-color" style="background: #f7f6f2;"></span>
+          <span class="swatch-label">Paper</span>
+        </button>
+        <button class="rs-swatch" data-theme="dark" title="Dark Mode">
+          <span class="swatch-color" style="background: #1a1c19;"></span>
+          <span class="swatch-label">Dark</span>
+        </button>
+      </div>
+    </div>
+  </div>
 
-  function closeAll(except) {
-    items.forEach(function (li) { if (li !== except) li.classList.remove('open'); });
-  }
-
-  items.forEach(function (li) {
-    var link = li.querySelector(':scope > a');
-    link.addEventListener('click', function (e) {
-      if (!mq.matches) return;
-      e.preventDefault();
-      closeAll(li);
-      li.classList.toggle('open');
+  
+  
+  
+  <script>
+  (function () {
+    var mq = window.matchMedia('(max-width: 768px)');
+    var items = document.querySelectorAll('.menu .has-children');
+    function closeAll(except) {
+      items.forEach(function (li) { if (li !== except) li.classList.remove('open'); });
+    }
+    items.forEach(function (li) {
+      var link = li.querySelector(':scope > a');
+      link.addEventListener('click', function (e) {
+        if (!mq.matches) return;
+        e.preventDefault();
+        closeAll(li);
+        li.classList.toggle('open');
+      });
     });
-  });
+    document.addEventListener('click', function (e) {
+      if (!e.target.closest('.menu .has-children')) closeAll();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closeAll();
+    });
+    mq.addEventListener('change', function () { closeAll(); });
+  })();
+  </script>
 
-  document.addEventListener('click', function (e) {
-    if (!e.target.closest('.menu .has-children')) closeAll();
-  });
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape') closeAll();
-  });
-  mq.addEventListener('change', function () { closeAll(); });
-})();
-</script>
+  
+  
+  
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const themeBtn = document.getElementById("theme-toggle-btn");
+      const themePanel = document.getElementById("theme-panel");
+      const swatches = document.querySelectorAll(".rs-swatch");
+      const root = document.documentElement;
+
+      if (!themeBtn) return; 
+
+      const currentTheme = root.getAttribute("data-theme") || "mint";
+      updateActiveSwatch(currentTheme);
+
+      themeBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        themePanel.hidden = !themePanel.hidden;
+      });
+
+      document.addEventListener("click", (e) => {
+        if (!themePanel.hidden && !themePanel.contains(e.target) && !themeBtn.contains(e.target)) {
+          themePanel.hidden = true;
+        }
+      });
+
+      swatches.forEach((swatch) => {
+        swatch.addEventListener("click", () => {
+          const newTheme = swatch.getAttribute("data-theme");
+          root.setAttribute("data-theme", newTheme);
+          localStorage.setItem("reading-theme", newTheme);
+          localStorage.setItem("theme", newTheme); 
+          updateActiveSwatch(newTheme);
+        });
+      });
+
+      function updateActiveSwatch(theme) {
+        swatches.forEach((s) => {
+          s.classList.toggle("active", s.getAttribute("data-theme") === theme);
+        });
+      }
+    });
+  </script>
+
 </body>
 </html>
