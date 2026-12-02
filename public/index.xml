@@ -29277,10 +29277,8 @@ My work includes Writing scripts, making videos and other digital content for to
       <link>http://localhost:1313/philosophy/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/philosophy/</guid>
-      <description>&lt;blockquote&gt;&#xA;&lt;p&gt;This page is live thesis, it is long read, Take time, come again. No hurry&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;prologue&#34;&gt;Prologue&lt;/h2&gt;&#xA;&lt;p&gt;This page is an attempt to put my thoughts about why I am working as an educator and/or artist. Basically, I am philosophizing about my work and life.&lt;/p&gt;&#xA;&lt;p&gt;After a decade-long journey, when I reflect on this, I realize that I didn&amp;rsquo;t have very happy parenting; it was very strict.&lt;/p&gt;&#xA;&lt;p&gt;This type of childhood made me rebellious. I left school and did other things. Partly because I wanted to go out of my home, I wanted to show that I am different, proving myself. I was super curious and creative, so I wanted to explore myself to channelize that.&lt;/p&gt;</description>
-      <content:encoded><![CDATA[<blockquote>
-<p>This page is live thesis, it is long read, Take time, come again. No hurry</p>
-</blockquote>
+      <description>&lt;p&gt;&lt;strong&gt;Note :&lt;/strong&gt; &lt;em&gt;This page is live thesis, it is long read, Take time, come again. No hurry&lt;/em&gt;&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;prologue&#34;&gt;Prologue&lt;/h2&gt;&#xA;&lt;p&gt;This page is an attempt to put my thoughts about why I am working as an educator and/or artist. Basically, I am philosophizing about my work and life.&lt;/p&gt;&#xA;&lt;p&gt;After a decade-long journey, when I reflect on this, I realize that I didn&amp;rsquo;t have very happy parenting; it was very strict.&lt;/p&gt;&#xA;&lt;p&gt;This type of childhood made me rebellious. I left school and did other things. Partly because I wanted to go out of my home, I wanted to show that I am different, proving myself. I was super curious and creative, so I wanted to explore myself to channelize that.&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<p><strong>Note :</strong> <em>This page is live thesis, it is long read, Take time, come again. No hurry</em></p>
 <hr>
 <h2 id="prologue">Prologue</h2>
 <p>This page is an attempt to put my thoughts about why I am working as an educator and/or artist. Basically, I am philosophizing about my work and life.</p>
@@ -29299,7 +29297,7 @@ My work includes Writing scripts, making videos and other digital content for to
 </ul>
 <p>In parallel, I am continuously reflecting on my own life choices. What is the &lsquo;right&rsquo; kind of living? Am I in harmony?</p>
 <hr>
-<h2 id="attention-on-living-reflection-on-my-daily-living">Attention on Living (Reflection on My Daily Living)</h2>
+<h2 id="attention-on-living">Attention on Living</h2>
 <p>I don&rsquo;t have time to segregate waste from my house. My partner loves cooking, but she is not getting the time and energy for the things that make her alive. On the other side, we both are doing social work, contributing to things larger than us. We are both educators.</p>
 <p>It is our daily quest to find meaning in this absurd world, find purpose, and find energy and time to make the right choices, at least informed choices, and to meditate on our relationships with place, money, water, people, and the more-than-humans around us.</p>
 <p>What is the right way of living? What to choose: money or meaning? Scale or deeper impact? Comfort or eco-friendliness? Is there any middle way? Is there any way to learn how to live in balance?</p>
@@ -29308,7 +29306,7 @@ My work includes Writing scripts, making videos and other digital content for to
 <p>Is there a different way of living, both in personal and in social terms, that is not conflict-ridden but essentially peaceful and whole?</p>
 </blockquote>
 <hr>
-<h2 id="crisis-on-the-personal-level-and-society-level">Crisis on the Personal Level and Society Level</h2>
+<h2 id="crisis">Crisis</h2>
 <p>As a society, we are in an interconnected meta-crisis. At its deepest level, I believe it is a crisis of consciousness.</p>
 <p>The crisis runs across personal, social, and ecological spheres. <strong>How can we understand ourselves, experience our interconnectedness with the world, and prepare to act with care, keeping everyone&rsquo;s well-being in mind, so that we live in harmony with existence?</strong></p>
 <p>I believe the core of all this is our changed relationships, our fragmentation. And modern education is one of the biggest influences on all the others.</p>
@@ -30438,7 +30436,7 @@ My work includes Writing scripts, making videos and other digital content for to
       <link>http://localhost:1313/wiki/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/wiki/</guid>
-      <description>&lt;p&gt;&lt;strong&gt;Playground / digital garden / wiki - raw notes, side projects, etc.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;pages--projects&#34;&gt;Pages &amp;amp; Projects&lt;/h3&gt;&#xA;&lt;div class=&#34;wiki-grid&#34;&gt;&#xA;  &lt;a href=&#34;https://www.libib.com/u/learningwala&#34; class=&#34;wiki-card&#34;&gt;&#xA;    &lt;h3&gt;Book collection at home&lt;/h3&gt;&#xA;    &lt;p&gt;I use libib to catalog all my books at home.&lt;/p&gt;&#xA;  &lt;/a&gt;&#xA;  &lt;a href=&#34;http://localhost:1313/wiki/sketchbook/&#34; class=&#34;wiki-card&#34;&gt;&#xA;    &lt;h3&gt;Sketch Book&lt;/h3&gt;&#xA;    &lt;p&gt;Collection of my doodles, sketching, painting and handwritten notes.&lt;/p&gt;&#xA;  &lt;/a&gt;&#xA;  &lt;a href=&#34;http://localhost:1313/wiki/littlethings/&#34; class=&#34;wiki-card&#34;&gt;&#xA;    &lt;h3&gt;Little things I love&lt;/h3&gt;&#xA;    &lt;p&gt;A collection of small joys and inspirations.&lt;/p&gt;&#xA;  &lt;/a&gt;&#xA;  &lt;a href=&#34;http://localhost:1313/tree.html&#34; class=&#34;wiki-card&#34;&gt;&#xA;    &lt;h3&gt;Martin Buber&#39;s Educational Philosophy&lt;/h3&gt;&#xA;    &lt;p&gt;A webpage dedicated to buber&#39;s philosophy through my artwork. &lt;em&gt;(Work in progress | Updated 6th Nov 2026)&lt;/em&gt;&lt;/p&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/div&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;Playground / digital garden / wiki - raw notes, side projects, etc.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;pages--projects&#34;&gt;Pages &amp;amp; Projects&lt;/h3&gt;&#xA;&lt;div class=&#34;wiki-grid&#34;&gt;&#xA;  &lt;a href=&#34;https://www.libib.com/u/learningwala&#34; class=&#34;wiki-card&#34;&gt;&#xA;    &lt;h3&gt;Book collection at home&lt;/h3&gt;&#xA;    &lt;p&gt;I use libib to catalog all my books at home.&lt;/p&gt;&#xA;  &lt;/a&gt;&#xA;  &lt;a href=&#34;http://localhost:1313/wiki/sketchbook/&#34; class=&#34;wiki-card&#34;&gt;&#xA;    &lt;h3&gt;Sketch Book&lt;/h3&gt;&#xA;    &lt;p&gt;Collection of my doodles, sketching, painting and handwritten notes.&lt;/p&gt;&#xA;  &lt;/a&gt;&#xA;  &lt;a href=&#34;http://localhost:1313/wiki/littlethings/&#34; class=&#34;wiki-card&#34;&gt;&#xA;    &lt;h3&gt;Little things I love&lt;/h3&gt;&#xA;    &lt;p&gt;A collection of small joys and inspirations.&lt;/p&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/div&gt;&#xA;&lt;h3 id=&#34;raw-notes&#34;&gt;Raw Notes&lt;/h3&gt;&#xA;&lt;div class=&#34;wiki-grid&#34;&gt;&#xA;  &lt;a href=&#34;http://simp.ly/p/x3bLyC&#34; class=&#34;wiki-card&#34;&gt;&#xA;    &lt;h3&gt;Simple Note Collection&lt;/h3&gt;&#xA;    &lt;p&gt;I use an app called &#39;Simple Note&#39; to write notes on my mobile + laptop. A collection of raw notes which might become blog posts someday, or may be not. They are good as it is.&lt;/p&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/div&gt;</description>
       <content:encoded><![CDATA[<p><strong>Playground / digital garden / wiki - raw notes, side projects, etc.</strong></p>
 <h3 id="pages--projects">Pages &amp; Projects</h3>
 <div class="wiki-grid">
@@ -30453,10 +30451,6 @@ My work includes Writing scripts, making videos and other digital content for to
   <a href="/wiki/littlethings/" class="wiki-card">
     <h3>Little things I love</h3>
     <p>A collection of small joys and inspirations.</p>
-  </a>
-  <a href="/tree.html" class="wiki-card">
-    <h3>Martin Buber's Educational Philosophy</h3>
-    <p>A webpage dedicated to buber's philosophy through my artwork. <em>(Work in progress | Updated 6th Nov 2026)</em></p>
   </a>
 </div>
 <h3 id="raw-notes">Raw Notes</h3>

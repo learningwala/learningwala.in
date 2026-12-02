@@ -5,7 +5,7 @@ weight:
 ptoc: true
 ---
 
-> This page is live thesis, it is long read, Take time, come again. No hurry
+**Note :** *This page is live thesis, it is long read, Take time, come again. No hurry*
 
 ---
 
@@ -34,7 +34,7 @@ In parallel, I am continuously reflecting on my own life choices. What is the 'r
 
 ---
 
-## Attention on Living (Reflection on My Daily Living)
+## Attention on Living
 
 I don't have time to segregate waste from my house. My partner loves cooking, but she is not getting the time and energy for the things that make her alive. On the other side, we both are doing social work, contributing to things larger than us. We are both educators.
 
@@ -48,7 +48,7 @@ In my daily living, I observe, reflect, and question my relationship with family
 
 ---
 
-## Crisis on the Personal Level and Society Level
+## Crisis
 
 As a society, we are in an interconnected meta-crisis. At its deepest level, I believe it is a crisis of consciousness.
 

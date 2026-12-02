@@ -21,11 +21,6 @@ title: "Wiki"
     <h3>Little things I love</h3>
     <p>A collection of small joys and inspirations.</p>
   </a>
-  
-  <a href="/tree.html" class="wiki-card">
-    <h3>Martin Buber's Educational Philosophy</h3>
-    <p>A webpage dedicated to buber's philosophy through my artwork. <em>(Work in progress | Updated 6th Nov 2026)</em></p>
-  </a>
 </div>
 
 ### Raw Notes

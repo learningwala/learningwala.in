@@ -438,7 +438,9 @@ html:has(dialog.wkm[open]) { overflow: hidden; }
 .gal--scrap figure:nth-child(4n+3) { --r: -0.7deg; --tape: rgba(236, 170, 186, 0.75); }
 .gal--scrap figure:nth-child(4n+4) { --r: 1.6deg;  --tape: rgba(164, 210, 172, 0.75); }
 .gal--scrap figure::before { content: ""; position: absolute; top: -0.6rem; left: 50%; width: 3.4rem; height: 1.2rem; transform: translateX(-50%) rotate(-2deg); background: var(--tape); box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12); }
-.gal--scrap img, #main-content .gal--scrap img { width: auto; height: clamp(200px, 48vw, 270px); aspect-ratio: auto; object-fit: contain; margin: 0; border-radius: 2px; }
+/* max-width: none is essential here. The global `img { max-width: 100% }` rule is circular inside
+   a `width: min-content` card, and collapses the photo (and the whole card) to a sliver. */
+.gal--scrap img, #main-content .gal--scrap img, .post-content .gal--scrap img { width: auto; max-width: none; height: clamp(200px, 48vw, 270px); aspect-ratio: auto; object-fit: contain; margin: 0; border-radius: 2px; }
 .gal--scrap figcaption { width: 0; min-width: 100%; padding: 0.45rem 0.1rem 0.2rem; color: var(--text-color); text-align: center; }
 
 /* Albums */
@@ -449,6 +451,11 @@ html:has(dialog.wkm[open]) { overflow: hidden; }
 .ab-stack { position: relative; display: block; aspect-ratio: 1 / 0.9; }
 .ab-sheet { position: absolute; top: 8%; left: 8%; right: 8%; padding: 0.5rem; background: var(--card-paper); border-radius: 3px; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.10), 0 10px 20px -10px rgba(0, 0, 0, 0.28); transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1); }
 .ab-sheet img, .ab-ph { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; margin: 0; border-radius: 8px; }
+/* The global `#main-content img` rule (margin: 2rem auto, shadow) outranks the class rules above.
+   It was adding 2rem above and below each photo, making the cards taller than the stack
+   and pushing them into the album name. Match its specificity to cancel it. */
+#main-content .ab-sheet img { margin: 0; border-radius: 8px; box-shadow: none; max-width: none; }
+#main-content .ab-pics img, #main-content .gal img, #main-content .gal-solo img { margin: 0; }
 .ab-sheet img { filter: sepia(0.15) saturate(0.85) contrast(1.05); }
 .ab-ph { background: var(--code-background-color); }
 .ab-s1 .ab-ph { background: light-dark(#e6e4dc, #222); }
@@ -459,7 +466,7 @@ html:has(dialog.wkm[open]) { overflow: hidden; }
 .ab-card:hover .ab-s0, .ab-card:focus-visible .ab-s0 { transform: translateY(-6px) rotate(0deg); }
 .ab-card:hover .ab-s1, .ab-card:focus-visible .ab-s1 { transform: translate(13%, -3%) rotate(8deg); }
 .ab-card:hover .ab-s2, .ab-card:focus-visible .ab-s2 { transform: translate(-13%, 1%) rotate(-9deg); }
-.ab-name { display: block; margin-top: 0.9rem; font: 600 1.05rem/1.3 var(--font-head); color: var(--heading-color); text-wrap: balance; }
+.ab-name { display: block; margin-top: 1.4rem; font: 600 1.05rem/1.3 var(--font-head); color: var(--heading-color); text-wrap: balance; }
 .ab-card:hover .ab-name { color: var(--link-color); }
 .ab-n { display: block; margin-top: 0.15rem; font: 500 0.78rem/1.4 var(--font-mono); color: var(--nav-text); }
 .ab-home[hidden], .ab-album[hidden] { display: none; }
