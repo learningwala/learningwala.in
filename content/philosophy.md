@@ -86,15 +86,15 @@ Learning with head, heart, hands, and soul, we deepen our understanding of ourse
 
 ## Rewilding Education
 
-### Learning Should Be Dialogic, Reciprocal, and Inquiry-Based
+**Learning Should Be Dialogic, Reciprocal, and Inquiry-Based**
 
 The teacher is not the sole authority or a transmitter of knowledge. Learning happens when teacher and students go through the process of questioning, sharing, listening, and exploring together. Learning does not happen through teaching; it happens through meeting, the meeting of I and Thou (Martin Buber).
 
-### Learning Should Be Relational, Contextual, and Interdisciplinary
+**Learning Should Be Relational, Contextual, and Interdisciplinary**
 
 Learning involves building deeper relationships with oneself, with others and the wider society, with place, and with the more-than-human world.
 
-### Learning Should Be Experiential, Embodied, and Action-Based
+**Learning Should Be Experiential, Embodied, and Action-Based**
 
 Learning should happen with the whole being of a person, engaging head, heart, hand, and soul. Experiments, projects, yatras, activities, inquiries, films, and music can create opportunities for learning to be contextual, experienced, felt, and lived.
 
