@@ -137,5 +137,13 @@
       <description></description>
       <content:encoded><![CDATA[]]></content:encoded>
     </item>
+    <item>
+      <title>Aesthetics</title>
+      <link>http://localhost:1313/tags/aesthetics/</link>
+      <pubDate>Tue, 04 Mar 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/aesthetics/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
   </channel>
 </rss>
