@@ -6,7 +6,7 @@ photo_caption:
 lang: "en"
 ---
 
-I am an educator with specific interest in **'Relationality in Education'**. 
+I am an educator with specific interest in **'Relationality in Education'**.{{< sidenote >}}Relationality in education treats learning as something that happens through relationships—between teachers, students, peers, communities, ideas, and even the surrounding environment—rather than as a purely solo or transactional transfer of information. Instead of focusing only on test scores, rigid hierarchy, or isolated individual achievement, it asks how trust, care, dialogue, and belonging shape what and how people learn.{{< /sidenote >}} 
 
 My work is non linear and lies at the intersections of educational [philosophy](/philosophy), learning experience design/ [pedagogy](/educator) and [creative practices](/artist).
 

@@ -1,4 +1,4 @@
-@import 'https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+Devanagari:wght@400;0,600&family=Noto+Serif+Gujarati:wght@400;0,600&family=JetBrains+Mono:wght@400;0,500&display=swap';
+@import 'https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+Devanagari:wght@400;600&family=Noto+Serif+Gujarati:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans+Gujarati:wght@400;600&family=JetBrains+Mono:wght@400;500&display=swap';
 
 /* =========================================================
    LORA EDITORIAL SYSTEM — Calm, breathing reading spec
@@ -9,28 +9,39 @@
    Drop cap       : Removed for clarity and breathability
 
    Reading constraints
-   - Base: 17px (phones) → 19px (desktop)
-   - Prose bump: +6% on paragraphs (Option C) → ~20px laptop
-   - Measure: 38rem ≈ 58–62 characters in Lora
+   - Base: 17px (phones) → 19px (laptop) → 20px (large monitors)
+   - Prose bump: +6% on paragraphs (Option C) → ~20–21px
+   - Measure: 32 × base size, so the column grows with the type and
+     stays ≈ 58–62 characters per line on every screen
+     (≈ 544px phones/tablets · 608px laptops · 640px large monitors)
    - Line-height: 1.68 body, 1.22 headings
    - Scale: minor third (1.2), with H1 clamped independently
    - Left-aligned, no forced justification, no auto-hyphenation
 
-   Palette (3 values, calm mint)
-   - Paper : #F0F4F0
-   - Ink   : #2D332F
+   Palette (3 values, calm paperwhite)
+   - Paper : #FCFBF8
+   - Ink   : #232220
    - Accent: #00449E
+
+   Themes
+   - Default : Paperwhite (no data-theme attribute needed)
+   - Mint    : :root[data-theme="mint"]
+   - Dark    : :root[data-theme="dark"]
 ========================================================= */
 :root {
   color-scheme: light;
 
-  /* --- MEASURE --- */
-  --width: 38rem;
+  /* --- MEASURE ---
+     Tied to the font size: bigger type gets a proportionally wider column,
+     so characters-per-line stays constant. On narrow screens the column is
+     simply limited by the viewport (body max-width + side padding). */
+  --measure: 32;
+  --width: calc(var(--fs-base) * var(--measure));
 
   /* --- ROLE-BOUND FAMILIES --- */
   --font-display:  'Lora', 'Noto Serif Devanagari', 'Noto Serif Gujarati', Georgia, serif;
   --font-body:     'Lora', 'Noto Serif Devanagari', 'Noto Serif Gujarati', Georgia, serif;
-  --font-ui:       'Source Sans 3', 'Noto Serif Devanagari', 'Noto Serif Gujarati', system-ui, sans-serif;
+  --font-ui:       'Source Sans 3', 'Noto Sans Devanagari', 'Noto Sans Gujarati', system-ui, sans-serif;
   --font-meta:     'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
   --font-indic:    'Noto Serif Devanagari', 'Noto Serif Gujarati', serif;
   --font-brand:    var(--font-display);
@@ -46,10 +57,10 @@
   --font-weight-secondary: 400;
 
   /* --- MODULAR SCALE — fluid base, minor third --- */
-  --fs-base:  clamp(1.0625rem, 1.0rem + 0.25vw, 1.1875rem);  /* 17 → 19px */
+  --fs-base:  clamp(1.0625rem, 1.0rem + 0.25vw, 1.25rem);    /* 17px phones → 19px @1200 → 20px @1600+ */
   --fs-ratio: 1.2;
-  --fs--2: calc(var(--fs--1) / var(--fs-ratio));              /* ~14px  mono meta */
-  --fs--1: calc(var(--fs-base) / var(--fs-ratio));            /* ~16px  UI / chrome */
+  --fs--2: max(0.8125rem, calc(var(--fs--1) / var(--fs-ratio)));  /* ≥13px  mono meta (floor) */
+  --fs--1: max(0.9375rem, calc(var(--fs-base) / var(--fs-ratio))); /* ≥15px  UI / chrome (floor) */
   --fs-0:  var(--fs-base);                                    /* 19px    body */
   --fs-1:  calc(var(--fs-0) * var(--fs-ratio));               /* ~23px   post title */
   --fs-2:  calc(var(--fs-1) * var(--fs-ratio));               /* ~27px   H3 (token) */
@@ -65,22 +76,22 @@
   --lh-head: 1.22;
   --space-p: 1.45rem;
 
-  /* Default Theme: Calm Mint Paper */
-  --background-color: #f0f4f0;
-  --grain-opacity: 0.012;
-  --card-paper: #f7faf7;
-  --heading-color: #1a201c;
-  --text-color: #2d332f;
-  --muted-color: #67736b;
+  /* Default Theme: Paperwhite */
+  --background-color: #fcfbf8;
+  --grain-opacity: 0;
+  --card-paper: #ffffff;
+  --heading-color: #0d0c0b;
+  --text-color: #232220;
+  --muted-color: #5e5a54;
   --link-color: #00449e;
   --visited-color: #5a3a8f;
-  --code-background-color: #e3ebe5;
+  --code-background-color: #f0ede6;
   --code-color: #1a201c;
   --blockquote-color: #4b534e;
-  --nav-background: #e5ede7;
+  --nav-background: #efede7;
   --nav-text: #4b534e;
-  --soft-border: rgba(26, 32, 28, 0.10);
-  --rule-color: rgba(26, 32, 28, 0.16);
+  --soft-border: rgba(0, 0, 0, 0.12);
+  --rule-color: rgba(0, 0, 0, 0.18);
   --accent-blue: #00449e;
   --accent-warm: #00449e;   /* single accent — links only */
   --accent-rss: #d1342c;
@@ -91,19 +102,19 @@
   --img-filter-hover: none;
 }
 
-/* Theme: Paperwhite */
-:root[data-theme="paper"] {
+/* Theme: Calm Mint */
+:root[data-theme="mint"] {
   color-scheme: light;
-  --background-color: #fcfbf8;
-  --grain-opacity: 0;
-  --heading-color: #0d0c0b;
-  --text-color: #232220;
-  --muted-color: #5e5a54;
-  --card-paper: #ffffff;
-  --nav-background: #efede7;
-  --code-background-color: #f0ede6;
-  --soft-border: rgba(0, 0, 0, 0.12);
-  --rule-color: rgba(0, 0, 0, 0.18);
+  --background-color: #f0f4f0;
+  --grain-opacity: 0.012;
+  --card-paper: #f7faf7;
+  --heading-color: #1a201c;
+  --text-color: #2d332f;
+  --muted-color: #67736b;
+  --code-background-color: #e3ebe5;
+  --nav-background: #e5ede7;
+  --soft-border: rgba(26, 32, 28, 0.10);
+  --rule-color: rgba(26, 32, 28, 0.16);
 }
 
 /* Theme: Dark Mode */
@@ -157,7 +168,7 @@ body {
   font-size: var(--fs-0);
   font-weight: var(--font-weight-secondary);
   margin: auto;
-  padding: clamp(1.5rem, 3vw, 2.5rem) 1.5rem 3rem;
+  padding: clamp(1.5rem, 3vw, 2.5rem) clamp(1.125rem, 4.5vw, 1.5rem) 3rem;  /* tighter side gutters on phones = more characters per line */
   max-width: var(--width);
   color: var(--text-color);
   line-height: var(--lh-body);
@@ -175,7 +186,7 @@ body {
 /* Indic override — optical balance with Lora */
 :lang(hi), :lang(gu) {
   font-family: var(--font-indic) !important;
-  font-size: 0.96em;
+  font-size: 1.02em;
   line-height: 1.88;
 }
 :lang(hi) h1, :lang(hi) h2, :lang(hi) h3, :lang(hi) h4,
@@ -207,8 +218,8 @@ h1 {
 }
 
 h2 { font-size: calc(var(--fs-1) * 1.14); margin-top: 2.6rem;  letter-spacing: -0.015em; }
-h3 { font-size: calc(var(--fs-0) * 1.14); margin-top: 2rem;    letter-spacing: -0.008em; }
-h4 { font-size: calc(var(--fs-0) * 1.06); margin-top: 1.65rem; font-style: italic; font-weight: 600; }
+h3 { font-size: calc(var(--fs-0) * 1.2);  margin-top: 2rem;    letter-spacing: -0.008em; }
+h4 { font-size: calc(var(--fs-0) * 1.08); margin-top: 1.65rem; font-style: italic; font-weight: 600; }
 
 h5, h6 {
   font-family: var(--font-ui);
@@ -230,7 +241,12 @@ p {
 .post-content > p,
 .abstract > p,
 .article > p,
-main > p {
+main > p,
+.post-content li,
+.abstract li,
+.article li,
+main > ul > li,
+main > ol > li {
   font-size: calc(var(--fs-0) * var(--prose-scale));
   line-height: var(--lh-body);
   font-optical-sizing: auto;
@@ -1235,4 +1251,128 @@ html:has(.ptoc) { scroll-padding-top: 4.5rem; }
   .reading-settings, .site-nav, .toc, .theme-toggle { display: none !important; }
   a { color: inherit; text-decoration: underline; }
 }
-```[cite: 1, 2]
+
+/* =========================================================
+   SIDENOTES & FOOTNOTES
+   - Sidenotes: numbered notes in the right margin on wide screens;
+     on narrower screens the number becomes a tap-to-reveal inline note.
+     (Right side is used because the table of contents lives on the left.)
+   - Footnotes: Hugo's built-in [^1] notes, quietly styled at the end.
+========================================================= */
+.post-content, main { counter-reset: sidenote; }
+
+/* Reference number in the text */
+.sn-toggle {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  pointer-events: none;
+}
+.sn-ref { cursor: pointer; }
+.sn-ref::after {
+  counter-increment: sidenote;
+  content: counter(sidenote);
+  font-family: var(--font-body);
+  font-size: 0.72em;
+  line-height: 0;
+  vertical-align: super;
+  padding-left: 0.12em;
+  color: var(--link-color);
+}
+.sn-toggle:focus-visible + .sn-ref { outline: 2px solid var(--link-color); outline-offset: 3px; border-radius: 2px; }
+
+/* The note itself — hidden until tapped on small screens */
+.sidenote {
+  display: none;
+  font-family: var(--font-ui);          /* Source Sans 3: clear at small sizes, clearly different from Lora */
+  font-size: var(--fs--1);              /* ≥15px, never smaller than UI text */
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.55;
+  letter-spacing: 0.005em;
+  text-align: left;
+  color: var(--text-color);             /* full reading contrast, not muted */
+  text-wrap: pretty;
+}
+.sidenote::before {
+  content: counter(sidenote) ".\00a0";
+  font-weight: 600;
+  font-variant-numeric: lining-nums;
+  color: var(--link-color);
+}
+.sidenote em, .sidenote i { font-style: italic !important; }
+.sidenote strong, .sidenote b { font-weight: 600; }
+.sidenote a { text-decoration: underline; }
+
+/* Gujarati & Hindi inside sidenotes
+   Use the sans stack (Source Sans 3 → Noto Sans Devanagari → Noto Sans Gujarati) so
+   Indic text matches the Latin text, with extra line height for matras and
+   a touch more size for balance. Works for lang="gu"/"hi" on the note itself
+   ({{< sidenote lang="gu" >}}) or on a span inside it. Untagged Indic text
+   still falls back to the right font automatically. */
+.sidenote:lang(hi), .sidenote:lang(gu) {
+  font-family: var(--font-ui) !important;
+  font-size: calc(var(--fs--1) * 1.06);
+  line-height: 1.75;
+  letter-spacing: 0;
+}
+.sidenote :lang(hi), .sidenote :lang(gu) {
+  font-family: var(--font-ui) !important;
+  font-size: 1.06em;
+  line-height: 1.75;
+  letter-spacing: 0;
+}
+/* Indic scripts have no italics: avoid fake slanting, use weight instead */
+.sidenote:lang(hi) em, .sidenote:lang(hi) i,
+.sidenote:lang(gu) em, .sidenote:lang(gu) i,
+.sidenote :lang(hi) em, .sidenote :lang(hi) i,
+.sidenote :lang(gu) em, .sidenote :lang(gu) i { font-style: normal !important; font-weight: 600; }
+
+/* Small screens: tap the number to open the note inline */
+.sn-toggle:checked ~ .sidenote {
+  display: block;
+  margin: 0.8rem 0 1rem 0.9rem;
+  padding-left: 0.9rem;
+  border-left: 1px solid var(--rule-color);
+}
+
+/* Wide screens: note sits in the right margin beside its line */
+@media (min-width: 1280px) {
+  .sn-ref { cursor: default; }
+  .sidenote,
+  .sn-toggle:checked ~ .sidenote {
+    display: block;
+    float: right;
+    clear: right;
+    position: relative;
+    width: 16rem;
+    margin: 0.2rem -18.25rem 1.1rem 0;
+    padding: 0;
+    border-left: 0;
+  }
+}
+
+/* Footnotes (Hugo/Goldmark [^1] syntax) */
+sup { font-size: 0.72em; line-height: 0; }
+sup a.footnote-ref, a.footnote-ref { text-decoration: none; padding: 0 0.1em; }
+.footnotes {
+  margin-top: 3rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--rule-color);
+  font-family: var(--font-body);
+  font-size: var(--fs--1);
+  line-height: 1.55;
+  color: var(--blockquote-color);
+}
+.footnotes hr { display: none; }
+.footnotes ol { margin: 0; padding-left: 1.4rem; }
+.post-content .footnotes li,
+.footnotes li { font-size: var(--fs--1); line-height: 1.55; margin-bottom: 0.65rem; }
+.footnotes li p { margin: 0; font-size: inherit; display: inline; }
+.footnote-backref { text-decoration: none; margin-left: 0.3em; }
+
+@media print {
+  .sidenote { display: block !important; float: none !important; margin: 0.4rem 0 0.6rem 1rem !important; }
+}

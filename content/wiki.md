@@ -21,6 +21,21 @@ title: "Wiki"
     <h3>Little things I love</h3>
     <p>A collection of small joys and inspirations.</p>
   </a>
+
+  <a href="/food.html" class="wiki-card">
+    <h3>Food in Ahemdabad</h3>
+    <p>A collection of safe affordable food places</p>
+  </a>
+
+  <a href="/worklog.html" class="wiki-card">
+    <h3>Work log</h3>
+    <p>log of workshop and other facilitation work (it is not upto date. last updated on March 2026)</p>
+  </a>
+
+<a href="/mihir-cv-2026.html" class="wiki-card">
+    <h3>Mihir CV Feb 2026</h3>
+    <p>HTML CV - not upto date</p>
+  </a>
 </div>
 
 ### Raw Notes

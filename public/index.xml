@@ -684,7 +684,7 @@ It is very very funny to read my thoughts from decade ago. I was inspired by nam
     <item>
       <title>Week 44 - 45 /2026</title>
       <link>http://localhost:1313/weeklynotes/week-44-45-2026/</link>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/weeklynotes/week-44-45-2026/</guid>
       <description>&lt;h3 id=&#34;26th-oct-to-8th-nov-2026&#34;&gt;26th Oct to 8th Nov 2026&lt;/h3&gt;&#xA;&lt;h3 id=&#34;website&#34;&gt;Website&lt;/h3&gt;&#xA;&lt;p&gt;last week went mostly in tweaking this website and spending some time with team at office.&lt;/p&gt;&#xA;&lt;p&gt;I wanted to revamp this website for long time, I wanted to add pages called philosophy, educator, artist, journey.. making my educational philosophy at core of my practice.&lt;/p&gt;&#xA;&lt;p&gt;explaining philosophy and my work is complex so I wanted some graphical representation, so I tried claude. I made fancy pages with lots of java script. It was looking nice but after a point I was thinking that it is going out of my hand. I wanted something simple - markdown based back. so again spent hours tweaking hugo bearcub theme and finally you can see what I have made.&lt;/p&gt;</description>
       <content:encoded><![CDATA[<h3 id="26th-oct-to-8th-nov-2026">26th Oct to 8th Nov 2026</h3>
@@ -27692,54 +27692,59 @@ else bksInit();
       <link>http://localhost:1313/colophon/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/colophon/</guid>
-      <description>&lt;p&gt;This website lives on my ThinkPad X1 Carbon laptop running Ubuntu Linux, typed in Sublime Text. Claude and DeepSeek helped shape and refine the CSS.&lt;/p&gt;&#xA;&lt;h3 id=&#34;design--typography&#34;&gt;Design &amp;amp; Typography&lt;/h3&gt;&#xA;&lt;p&gt;I made major design changes to this website in &lt;strong&gt;November 2026&lt;/strong&gt;, aiming to give it a quiet, letter-like feel as a living thesis and portfolio.&lt;/p&gt;&#xA;&lt;p&gt;Here is what you are reading:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Body Text:&lt;/strong&gt; Set in &lt;strong&gt;Literata&lt;/strong&gt;, a contemporary serif designed for long-form reading, at 20px with a line height of 1.6. The reading column is held at 38rem (roughly 60–70 characters per line) for optimal reading comfort.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Headings &amp;amp; Site Name:&lt;/strong&gt; Set in &lt;strong&gt;Literata&lt;/strong&gt; semibold. The site name is rendered in Literata Italic, paired with the Gujarati name set in Noto Serif Gujarati.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Menu &amp;amp; Small Print:&lt;/strong&gt; Set in &lt;strong&gt;Source Sans 3&lt;/strong&gt;, a clean humanist sans-serif used across navigation, post subtitles, reading times, image captions, filter pills, and the search box.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Dates &amp;amp; Metadata:&lt;/strong&gt; Set in &lt;strong&gt;JetBrains Mono&lt;/strong&gt;, a humanist monospace with true italics. It appears in post dates, weekday labels, month/year markers, tags, the table of contents, figure captions, and the footer.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Quotes:&lt;/strong&gt; Blockquotes and emphasized text use Literata Italic. Captions use Source Sans 3 Italic, except within galleries where they shift to Literata Italic.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Drop Caps:&lt;/strong&gt; Opening letters are set in &lt;strong&gt;Dancing Script&lt;/strong&gt;, imparting a gentle fountain-pen feel.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Code:&lt;/strong&gt; Set in &lt;strong&gt;JetBrains Mono&lt;/strong&gt;, ensuring inline code and code blocks share the same voice as surrounding dates and labels.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Hindi &amp;amp; Gujarati:&lt;/strong&gt; Set in &lt;strong&gt;Noto Serif Devanagari&lt;/strong&gt; and &lt;strong&gt;Noto Serif Gujarati&lt;/strong&gt;, with slightly more generous line spacing for proper script rendering and matching drop caps.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;sizing--rhythm&#34;&gt;Sizing &amp;amp; Rhythm&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;One scale, one rhythm:&lt;/strong&gt; All type sizes derive from a single base of 20px using a &lt;strong&gt;1.18 ratio&lt;/strong&gt; gentle step scale (body at 20px, metadata at 16.9px, H3 at 20.6px, post titles at 23.6px, H2 at 24.3px, and H1 at 28.7px), creating a calm progression suited to a narrow reading column.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Reading column:&lt;/strong&gt; 38rem wide, yielding 60–70 characters per line at 20px.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Line height:&lt;/strong&gt; 1.6 for body prose, tighter (1.3) for headings.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;colors--themes&#34;&gt;Colors &amp;amp; Themes&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Three themes:&lt;/strong&gt; &lt;strong&gt;Mint Cream&lt;/strong&gt; (default soft pale-green paper with charcoal ink), &lt;strong&gt;Paperwhite&lt;/strong&gt; (cleaner, higher-contrast off-white), and &lt;strong&gt;Dark&lt;/strong&gt; (deep, warm charcoal with soft cream text), switchable via the reading-settings button at the bottom-right corner of every page.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Paper grain:&lt;/strong&gt; A very faint grain overlays Mint Cream and Dark themes, while Paperwhite remains completely flat.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Accents:&lt;/strong&gt; Links are indigo in light themes and soft sky blue in Dark, with dates and highlights set in a clear blue.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;technical-details&#34;&gt;Technical Details&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Text Alignment:&lt;/strong&gt; Posts and pages are left-aligned with tidy line endings and no hyphenation, while the homepage introduction is justified with automatic hyphenation to evoke a printed book.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Numerals:&lt;/strong&gt; Old-style figures blend naturally into the body prose.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Photos:&lt;/strong&gt; Images feature rounded corners and a gentle warm tint over paper-colored backgrounds. Gallery tints lift on hover, and galleries/selected work are styled as taped-on prints with colored tape. Selected work opens in a flip-through card, and photos open in a full-screen lightbox.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Albums:&lt;/strong&gt; Rendered as loose stacks of prints that fan out on hover.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Archive:&lt;/strong&gt; On wide screens, the year and month hang in the left margin and follow you as you scroll; on narrow screens, they become sticky headers.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Table of Contents:&lt;/strong&gt; Sits quietly in the left margin with a reading-progress line on wide screens (expanding only active sub-headings), transforming into a slim top drop-down bar on smaller screens.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Signatures:&lt;/strong&gt; Pure CSS stamps at the end of select posts feature a dashed inner ring and faint ink texture available in black, blue, red, and pink.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Motion:&lt;/strong&gt; Subtle and minimal, automatically disabled if your device prefers reduced motion.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Search:&lt;/strong&gt; Powered by &lt;strong&gt;Pagefind&lt;/strong&gt;, a fast, browser-based static search styled to match the active theme.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;credits--licenses&#34;&gt;Credits &amp;amp; Licenses&lt;/h3&gt;&#xA;&lt;p&gt;This site is built upon the open-source work of others:&lt;/p&gt;</description>
+      <description>&lt;p&gt;This website lives on my ThinkPad X1 Carbon laptop running Ubuntu Linux, typed in Sublime Text. Claude and DeepSeek helped shape and refine the CSS.&lt;/p&gt;&#xA;&lt;h3 id=&#34;design--typography&#34;&gt;Design &amp;amp; Typography&lt;/h3&gt;&#xA;&lt;p&gt;I made major design changes to this website in &lt;strong&gt;November 2026&lt;/strong&gt;, aiming to give it a quiet, letter-like feel as a living thesis and portfolio. The brief to myself was a calm, breathing page: one serif for nearly everything, one accent colour, and plenty of room around the words.&lt;/p&gt;</description>
       <content:encoded><![CDATA[<p>This website lives on my ThinkPad X1 Carbon laptop running Ubuntu Linux, typed in Sublime Text. Claude and DeepSeek helped shape and refine the CSS.</p>
 <h3 id="design--typography">Design &amp; Typography</h3>
-<p>I made major design changes to this website in <strong>November 2026</strong>, aiming to give it a quiet, letter-like feel as a living thesis and portfolio.</p>
+<p>I made major design changes to this website in <strong>November 2026</strong>, aiming to give it a quiet, letter-like feel as a living thesis and portfolio. The brief to myself was a calm, breathing page: one serif for nearly everything, one accent colour, and plenty of room around the words.</p>
 <p>Here is what you are reading:</p>
 <ul>
-<li><strong>Body Text:</strong> Set in <strong>Literata</strong>, a contemporary serif designed for long-form reading, at 20px with a line height of 1.6. The reading column is held at 38rem (roughly 60–70 characters per line) for optimal reading comfort.</li>
-<li><strong>Headings &amp; Site Name:</strong> Set in <strong>Literata</strong> semibold. The site name is rendered in Literata Italic, paired with the Gujarati name set in Noto Serif Gujarati.</li>
-<li><strong>Menu &amp; Small Print:</strong> Set in <strong>Source Sans 3</strong>, a clean humanist sans-serif used across navigation, post subtitles, reading times, image captions, filter pills, and the search box.</li>
-<li><strong>Dates &amp; Metadata:</strong> Set in <strong>JetBrains Mono</strong>, a humanist monospace with true italics. It appears in post dates, weekday labels, month/year markers, tags, the table of contents, figure captions, and the footer.</li>
-<li><strong>Quotes:</strong> Blockquotes and emphasized text use Literata Italic. Captions use Source Sans 3 Italic, except within galleries where they shift to Literata Italic.</li>
-<li><strong>Drop Caps:</strong> Opening letters are set in <strong>Dancing Script</strong>, imparting a gentle fountain-pen feel.</li>
-<li><strong>Code:</strong> Set in <strong>JetBrains Mono</strong>, ensuring inline code and code blocks share the same voice as surrounding dates and labels.</li>
-<li><strong>Hindi &amp; Gujarati:</strong> Set in <strong>Noto Serif Devanagari</strong> and <strong>Noto Serif Gujarati</strong>, with slightly more generous line spacing for proper script rendering and matching drop caps.</li>
+<li><strong>Body Text:</strong> Set in <strong>Lora</strong>, a contemporary serif with calligraphic roots that stays warm over long stretches of reading. Text is 17px on phones, rising smoothly to 19px on a laptop and 20px on large monitors, with a further 6% bump on running paragraphs and list items. Line height is a relaxed 1.68.</li>
+<li><strong>Headings &amp; Site Name:</strong> Set in <strong>Lora</strong> semibold, with the page title in bold. The site name is rendered in Lora Italic, paired with the Gujarati name set in Noto Serif Gujarati. Small section labels (the smallest headings) switch to uppercase Source Sans 3 with wide tracking.</li>
+<li><strong>Menu &amp; Small Print:</strong> Set in <strong>Source Sans 3</strong>, a clean humanist sans-serif used across navigation, post subtitles, reading times, image captions, filter pills, marginal notes, and the search box.</li>
+<li><strong>Dates &amp; Metadata:</strong> Set in <strong>JetBrains Mono</strong>. It appears in post dates, weekday labels, month and year markers, tags, the table of contents label, and the footer.</li>
+<li><strong>Quotes &amp; Emphasis:</strong> Blockquotes and emphasized text use Lora Italic. Blockquotes sit beside a thin blue rule. Captions use Source Sans 3 Italic, while the captions in the full-screen photo viewer shift to Lora Italic.</li>
+<li><strong>Marginal Notes:</strong> Asides are set quietly in Source Sans 3 beside a hairline rule, so they read as a pencilled remark rather than part of the main argument.</li>
+<li><strong>Code:</strong> Set in <strong>JetBrains Mono</strong>, so inline code and code blocks share the same voice as the surrounding dates and labels.</li>
+<li><strong>Hindi &amp; Gujarati:</strong> Set in <strong>Noto Serif Devanagari</strong> and <strong>Noto Serif Gujarati</strong> in the main text (and in <strong>Noto Sans Devanagari</strong> and <strong>Noto Sans Gujarati</strong> in menus, captions, and sidenotes, to match Source Sans 3), set a touch larger than the surrounding text (1.02em) so they sit evenly beside Lora, with more generous line spacing (1.88) so the scripts have room to breathe.</li>
+<li><strong>No drop caps:</strong> Earlier versions opened posts with a decorative initial letter. I removed it for clarity and breathability; the first line now begins like every other.</li>
 </ul>
 <h3 id="sizing--rhythm">Sizing &amp; Rhythm</h3>
 <ul>
-<li><strong>One scale, one rhythm:</strong> All type sizes derive from a single base of 20px using a <strong>1.18 ratio</strong> gentle step scale (body at 20px, metadata at 16.9px, H3 at 20.6px, post titles at 23.6px, H2 at 24.3px, and H1 at 28.7px), creating a calm progression suited to a narrow reading column.</li>
-<li><strong>Reading column:</strong> 38rem wide, yielding 60–70 characters per line at 20px.</li>
-<li><strong>Line height:</strong> 1.6 for body prose, tighter (1.3) for headings.</li>
+<li><strong>One scale, one rhythm:</strong> All type sizes derive from a single fluid base using a <strong>minor third (1.2) ratio</strong>. At desktop size, metadata is about 13px, UI text about 16px, body 19px, post titles about 23px, and subheadings (H3) about 23px. Section headings (H2) are about 26px. Small type has a floor: UI text never drops below 15px and metadata never below 13px, even on phones. The page title is clamped separately, so it never grows too large or too small.</li>
+<li><strong>Reading column:</strong> Sized from the type itself (32 times the base size), so it grows with the text: about 544px on phones and tablets, 608px on laptops, and 640px on large monitors. That keeps roughly 58–62 characters per line in Lora on every screen. On phones the side margins tighten slightly to give each line a little more room.</li>
+<li><strong>Line height:</strong> 1.68 for body prose, tighter (1.22) for headings.</li>
+<li><strong>Alignment:</strong> Everything is left-aligned with tidy line endings, no forced justification, and no automatic hyphenation. This includes the homepage introduction.</li>
 </ul>
 <h3 id="colors--themes">Colors &amp; Themes</h3>
 <ul>
-<li><strong>Three themes:</strong> <strong>Mint Cream</strong> (default soft pale-green paper with charcoal ink), <strong>Paperwhite</strong> (cleaner, higher-contrast off-white), and <strong>Dark</strong> (deep, warm charcoal with soft cream text), switchable via the reading-settings button at the bottom-right corner of every page.</li>
-<li><strong>Paper grain:</strong> A very faint grain overlays Mint Cream and Dark themes, while Paperwhite remains completely flat.</li>
-<li><strong>Accents:</strong> Links are indigo in light themes and soft sky blue in Dark, with dates and highlights set in a clear blue.</li>
+<li><strong>Three themes:</strong> <strong>Paperwhite</strong> (the default: a clean, high-contrast warm white, <code>#FCFBF8</code>, with near-black ink, <code>#232220</code>), <strong>Mint</strong> (soft pale-green paper, <code>#F0F4F0</code>, with charcoal ink, <code>#2D332F</code>), and <strong>Dark</strong> (deep charcoal with soft cream text). Switch between them with the reading-settings button at the bottom-right corner of every page; your choice is remembered on your device.</li>
+<li><strong>One accent:</strong> A single deep blue, <code>#00449E</code>, is used for links, dates, the blockquote rule, and the active menu item. In Dark it lightens to a soft sky blue. Visited links turn a muted violet.</li>
+<li><strong>Links:</strong> Underlined in running prose so they are always easy to spot; quiet and underline-free in menus, lists, and the footer.</li>
+<li><strong>Paper grain:</strong> Paperwhite, the default, is completely flat, while a very faint grain overlays Mint and Dark.</li>
 </ul>
 <h3 id="technical-details">Technical Details</h3>
 <ul>
-<li><strong>Text Alignment:</strong> Posts and pages are left-aligned with tidy line endings and no hyphenation, while the homepage introduction is justified with automatic hyphenation to evoke a printed book.</li>
-<li><strong>Numerals:</strong> Old-style figures blend naturally into the body prose.</li>
-<li><strong>Photos:</strong> Images feature rounded corners and a gentle warm tint over paper-colored backgrounds. Gallery tints lift on hover, and galleries/selected work are styled as taped-on prints with colored tape. Selected work opens in a flip-through card, and photos open in a full-screen lightbox.</li>
+<li><strong>Numerals:</strong> Body text uses proportional figures, while tables switch to lining, tabular figures so columns of numbers line up.</li>
+<li><strong>Photos:</strong> Images feature rounded corners and a very light warm tint that keeps colours true. Galleries and selected work are styled as taped-on prints with coloured tape in yellow, blue, pink, green, and lilac. Selected work opens in a flip-through card, and photos open in a full-screen lightbox.</li>
+<li><strong>Galleries:</strong> Photos sit in a swipeable row that snaps into place, with a scrapbook variant of slightly tilted prints.</li>
 <li><strong>Albums:</strong> Rendered as loose stacks of prints that fan out on hover.</li>
-<li><strong>Archive:</strong> On wide screens, the year and month hang in the left margin and follow you as you scroll; on narrow screens, they become sticky headers.</li>
-<li><strong>Table of Contents:</strong> Sits quietly in the left margin with a reading-progress line on wide screens (expanding only active sub-headings), transforming into a slim top drop-down bar on smaller screens.</li>
-<li><strong>Signatures:</strong> Pure CSS stamps at the end of select posts feature a dashed inner ring and faint ink texture available in black, blue, red, and pink.</li>
+<li><strong>Archive:</strong> On wide screens, the year appears as a large ghosted numeral in the left margin with the month in mono beside it, and both follow you as you scroll. On narrow screens, they become sticky headers.</li>
+<li><strong>Notes:</strong> Short citations and asides appear as numbered sidenotes in the right margin on wide screens, set in <strong>Source Sans 3</strong> at full text contrast so they stay easy to read at a small size while still sounding like a different voice from the main text. On narrower screens the number becomes a tap-to-open inline note. Longer notes use ordinary footnotes gathered quietly at the end of the page.</li>
+<li><strong>Table of Contents:</strong> Sits quietly in the left margin with a reading-progress line on wide screens, expanding only the active sub-headings. On smaller screens it becomes a slim drop-down bar at the top of the page showing your current section.</li>
+<li><strong>Navigation:</strong> The menu has dropdowns on large screens and scrolls sideways as a single row on phones.</li>
+<li><strong>Signatures:</strong> Pure CSS stamps at the end of select posts feature a dashed inner ring and faint ink texture, available in black, blue, red, and pink.</li>
 <li><strong>Motion:</strong> Subtle and minimal, automatically disabled if your device prefers reduced motion.</li>
+<li><strong>Print:</strong> Printing switches to black on white at 11.5pt and hides the menu, table of contents, and settings button.</li>
 <li><strong>Search:</strong> Powered by <strong>Pagefind</strong>, a fast, browser-based static search styled to match the active theme.</li>
 </ul>
 <h3 id="credits--licenses">Credits &amp; Licenses</h3>
 <p>This site is built upon the open-source work of others:</p>
 <p><strong>Typography</strong></p>
 <ul>
-<li><strong>Literata</strong> — Designed by <strong>TypeTogether</strong> for Google Play Books (SIL Open Font License 1.1).</li>
+<li><strong>Lora</strong> — Designed by <strong>Cyreal</strong> (SIL Open Font License 1.1).</li>
 <li><strong>Source Sans 3</strong> — Designed by <strong>Paul D. Hunt</strong> for Adobe (SIL Open Font License 1.1).</li>
 <li><strong>JetBrains Mono</strong> — Designed by <strong>JetBrains</strong> (SIL Open Font License 1.1).</li>
-<li><strong>Noto Serif Devanagari &amp; Noto Serif Gujarati</strong> — Designed by <strong>Google</strong> (SIL Open Font License 1.1).</li>
-<li><strong>Dancing Script</strong> — Designed by <strong>Pablo Impallari</strong> (SIL Open Font License 1.1).</li>
+<li><strong>Noto Serif &amp; Noto Sans, Devanagari &amp; Gujarati</strong> — Designed by <strong>Google</strong> (SIL Open Font License 1.1).</li>
 </ul>
 <p><strong>Software &amp; Infrastructure</strong></p>
 <ul>
@@ -27935,202 +27940,9 @@ Where we share creative adventures, tools for reflection, and we embark on &lsqu
       <link>http://localhost:1313/educator/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/educator/</guid>
-      <description>&lt;p&gt;I create &lt;strong&gt;transformative learning journeys&lt;/strong&gt; for children, young adults and educators using experiential methodologies, including &lt;strong&gt;theater, nature and interdisciplinary projects.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;For the last 13 years I have worked across formal and informal learning spaces. This page is an attempt to make a living portfolio of my educational work and offerings.&lt;/p&gt;&#xA;&lt;div class=&#34;gal&#34; data-gal data-auto=&#34;35&#34;&gt;&#xA;  &lt;div class=&#34;gal-view&#34;&gt;&#xA;    &lt;div class=&#34;gal-track&#34; tabindex=&#34;0&#34; role=&#34;group&#34; aria-label=&#34;Places and communities I have worked with&#34;&gt;&#xA;&#xA;&lt;figure&gt;&lt;a class=&#34;zoom&#34; href=&#34;http://localhost:1313/journey/baxipanch.jpg&#34;&gt;&lt;img src=&#34;http://localhost:1313/journey/baxipanch_hu_a317669d72e247b4.jpg&#34; alt=&#34;Baxipanch&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34; draggable=&#34;false&#34;&gt;&lt;/a&gt;&lt;figcaption&gt;Baxipanch&lt;/figcaption&gt;&lt;/figure&gt;&#xA;&lt;figure&gt;&lt;a class=&#34;zoom&#34; href=&#34;http://localhost:1313/journey/baxipanch2.jpg&#34;&gt;&lt;img src=&#34;http://localhost:1313/journey/baxipanch2_hu_780ee548daf7159d.jpg&#34; alt=&#34;Baxipanch&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34; draggable=&#34;false&#34;&gt;&lt;/a&gt;&lt;figcaption&gt;Baxipanch&lt;/figcaption&gt;&lt;/figure&gt;&#xA;&lt;figure&gt;&lt;a class=&#34;zoom&#34; href=&#34;http://localhost:1313/journey/beme.webp&#34;&gt;&lt;img src=&#34;http://localhost:1313/journey/beme_hu_14331c4004b37a4e.webp&#34; alt=&#34;Beme&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34; draggable=&#34;false&#34;&gt;&lt;/a&gt;&lt;figcaption&gt;Beme&lt;/figcaption&gt;&lt;/figure&gt;&#xA;&lt;figure&gt;&lt;a class=&#34;zoom&#34; href=&#34;http://localhost:1313/journey/bhuj1.jpg&#34;&gt;&lt;img src=&#34;http://localhost:1313/journey/bhuj1_hu_ae0db1d170daa4d7.jpg&#34; alt=&#34;Bhuj&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34; draggable=&#34;false&#34;&gt;&lt;/a&gt;&lt;figcaption&gt;Bhuj&lt;/figcaption&gt;&lt;/figure&gt;&#xA;&lt;figure&gt;&lt;a class=&#34;zoom&#34; href=&#34;http://localhost:1313/journey/bhuj2.jpg&#34;&gt;&lt;img src=&#34;http://localhost:1313/journey/bhuj2_hu_ee07df3f3e8b64b2.jpg&#34; alt=&#34;Bhuj&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34; draggable=&#34;false&#34;&gt;&lt;/a&gt;&lt;figcaption&gt;Bhuj&lt;/figcaption&gt;&lt;/figure&gt;&#xA;&lt;figure&gt;&lt;a class=&#34;zoom&#34; href=&#34;http://localhost:1313/journey/eef.webp&#34;&gt;&lt;img src=&#34;http://localhost:1313/journey/eef_hu_de0e22847daaaa3b.webp&#34; alt=&#34;EEF&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34; draggable=&#34;false&#34;&gt;&lt;/a&gt;&lt;figcaption&gt;EEF&lt;/figcaption&gt;&lt;/figure&gt;&#xA;&lt;figure&gt;&lt;a class=&#34;zoom&#34; href=&#34;http://localhost:1313/journey/eef2.webp&#34;&gt;&lt;img src=&#34;http://localhost:1313/journey/eef2_hu_ba212776b9c64f4b.webp&#34; alt=&#34;EEF&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34; draggable=&#34;false&#34;&gt;&lt;/a&gt;&lt;figcaption&gt;EEF&lt;/figcaption&gt;&lt;/figure&gt;&#xA;&lt;figure&gt;&lt;a class=&#34;zoom&#34; href=&#34;http://localhost:1313/journey/eklavya.jpg&#34;&gt;&lt;img src=&#34;http://localhost:1313/journey/eklavya_hu_a60cc20fb7f48589.jpg&#34; alt=&#34;Eklavya&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34; draggable=&#34;false&#34;&gt;&lt;/a&gt;&lt;figcaption&gt;Eklavya&lt;/figcaption&gt;&lt;/figure&gt;&#xA;&lt;figure&gt;&lt;a class=&#34;zoom&#34; href=&#34;http://localhost:1313/journey/hbcse.jpg&#34;&gt;&lt;img src=&#34;http://localhost:1313/journey/hbcse_hu_26b9d97f01869f38.jpg&#34; alt=&#34;HBCSE&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34; draggable=&#34;false&#34;&gt;&lt;/a&gt;&lt;figcaption&gt;HBCSE&lt;/figcaption&gt;&lt;/figure&gt;&#xA;&lt;figure&gt;&lt;a class=&#34;zoom&#34; href=&#34;http://localhost:1313/journey/moinee.jpg&#34;&gt;&lt;img src=&#34;http://localhost:1313/journey/moinee_hu_432f458fc2b672e3.jpg&#34; alt=&#34;Moinee&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34; draggable=&#34;false&#34;&gt;&lt;/a&gt;&lt;figcaption&gt;Moinee&lt;/figcaption&gt;&lt;/figure&gt;&#xA;&lt;figure&gt;&lt;a class=&#34;zoom&#34; href=&#34;http://localhost:1313/journey/pindval.jpg&#34;&gt;&lt;img src=&#34;http://localhost:1313/journey/pindval_hu_3da50fd6b764d20f.jpg&#34; alt=&#34;Pindval&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34; draggable=&#34;false&#34;&gt;&lt;/a&gt;&lt;figcaption&gt;Pindval&lt;/figcaption&gt;&lt;/figure&gt;&#xA;&lt;figure&gt;&lt;a class=&#34;zoom&#34; href=&#34;http://localhost:1313/journey/pindval2.jpg&#34;&gt;&lt;img src=&#34;http://localhost:1313/journey/pindval2_hu_9db5210e8b00d1f.jpg&#34; alt=&#34;Pindval&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34; draggable=&#34;false&#34;&gt;&lt;/a&gt;&lt;figcaption&gt;Pindval&lt;/figcaption&gt;&lt;/figure&gt;&#xA;&lt;figure&gt;&lt;a class=&#34;zoom&#34; href=&#34;http://localhost:1313/journey/polymath.jpg&#34;&gt;&lt;img src=&#34;http://localhost:1313/journey/polymath_hu_9d1b30bcb3197cea.jpg&#34; alt=&#34;Polymath&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34; draggable=&#34;false&#34;&gt;&lt;/a&gt;&lt;figcaption&gt;Polymath&lt;/figcaption&gt;&lt;/figure&gt;&#xA;&lt;figure&gt;&lt;a class=&#34;zoom&#34; href=&#34;http://localhost:1313/journey/sidsar.webp&#34;&gt;&lt;img src=&#34;http://localhost:1313/journey/sidsar_hu_8f9ceaa868e5fdb3.webp&#34; alt=&#34;Sidsar&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34; draggable=&#34;false&#34;&gt;&lt;/a&gt;&lt;figcaption&gt;Sidsar&lt;/figcaption&gt;&lt;/figure&gt;&#xA;&#xA;      &lt;span class=&#34;gal-end&#34; aria-hidden=&#34;true&#34;&gt;&lt;/span&gt;&#xA;    &lt;/div&gt;&#xA;  &lt;/div&gt;&#xA;  &lt;div class=&#34;gal-nav&#34;&gt;&#xA;    &lt;button type=&#34;button&#34; class=&#34;gal-btn gal-prev&#34; aria-label=&#34;Previous photos&#34;&gt;&amp;lsaquo;&lt;/button&gt;&#xA;    &lt;button type=&#34;button&#34; class=&#34;gal-btn gal-next&#34; aria-label=&#34;Next photos&#34;&gt;&amp;rsaquo;&lt;/button&gt;&#xA;    &lt;span class=&#34;gal-hint&#34;&gt;swipe or use the arrows · tap a photo to enlarge&lt;/span&gt;&#xA;  &lt;/div&gt;&#xA;&lt;/div&gt;&lt;script&gt;&#xA;(function () {&#xA;  if (window.__lightbox) return;&#xA;  window.__lightbox = true;&#xA;&#xA;  var reduce = matchMedia(&#39;(prefers-reduced-motion:reduce)&#39;).matches;&#xA;&#xA;   &#xA;  var dlg, scroll, img, cap, prev, next, list = [], idx = 0, opener = null;&#xA;&#xA;  function build() {&#xA;    dlg = document.createElement(&#39;dialog&#39;);&#xA;    dlg.className = &#39;glb&#39;;&#xA;    dlg.setAttribute(&#39;aria-label&#39;, &#39;Photo viewer&#39;);&#xA;    dlg.innerHTML =&#xA;      &#39;&lt;button type=&#34;button&#34; class=&#34;glb-x&#34;&gt;Close ✕&lt;/button&gt;&#39; +&#xA;      &#39;&lt;button type=&#34;button&#34; class=&#34;glb-nav glb-prev&#34; aria-label=&#34;Previous photo&#34;&gt;&amp;lsaquo;&lt;/button&gt;&#39; +&#xA;      &#39;&lt;div class=&#34;glb-scroll&#34;&gt;&lt;img alt=&#34;&#34;&gt;&lt;/div&gt;&#39; +&#xA;      &#39;&lt;button type=&#34;button&#34; class=&#34;glb-nav glb-next&#34; aria-label=&#34;Next photo&#34;&gt;&amp;rsaquo;&lt;/button&gt;&#39; +&#xA;      &#39;&lt;p class=&#34;glb-cap&#34;&gt;&lt;/p&gt;&#39;;&#xA;    document.body.appendChild(dlg);&#xA;    scroll = dlg.querySelector(&#39;.glb-scroll&#39;);&#xA;    img = dlg.querySelector(&#39;img&#39;);&#xA;    cap = dlg.querySelector(&#39;.glb-cap&#39;);&#xA;    prev = dlg.querySelector(&#39;.glb-prev&#39;);&#xA;    next = dlg.querySelector(&#39;.glb-next&#39;);&#xA;&#xA;    dlg.querySelector(&#39;.glb-x&#39;).addEventListener(&#39;click&#39;, close);&#xA;    prev.addEventListener(&#39;click&#39;, function () { go(-1); });&#xA;    next.addEventListener(&#39;click&#39;, function () { go(1); });&#xA;&#xA;     &#xA;    img.addEventListener(&#39;click&#39;, function (e) {&#xA;      e.stopPropagation();&#xA;      dlg.classList.toggle(&#39;is-full&#39;);&#xA;      if (!dlg.classList.contains(&#39;is-full&#39;)) scroll.scrollTo(0, 0);&#xA;    });&#xA;    scroll.addEventListener(&#39;click&#39;, function (e) {&#xA;      if (e.target === scroll) close();&#xA;    });&#xA;    dlg.addEventListener(&#39;click&#39;, function (e) {&#xA;      if (e.target === dlg) close();&#xA;    });&#xA;&#xA;    dlg.addEventListener(&#39;keydown&#39;, function (e) {&#xA;      if (e.key === &#39;ArrowRight&#39;) { e.preventDefault(); go(1); }&#xA;      else if (e.key === &#39;ArrowLeft&#39;) { e.preventDefault(); go(-1); }&#xA;    });&#xA;    dlg.addEventListener(&#39;close&#39;, function () {&#xA;      dlg.classList.remove(&#39;is-full&#39;);&#xA;      img.removeAttribute(&#39;src&#39;);&#xA;      if (opener &amp;&amp; opener.focus) opener.focus();&#xA;    });&#xA;&#xA;     &#xA;    var sx = 0, sy = 0;&#xA;    scroll.addEventListener(&#39;touchstart&#39;, function (e) {&#xA;      sx = e.touches[0].clientX; sy = e.touches[0].clientY;&#xA;    }, { passive: true });&#xA;    scroll.addEventListener(&#39;touchend&#39;, function (e) {&#xA;      if (dlg.classList.contains(&#39;is-full&#39;)) return;&#xA;      var dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;&#xA;      if (Math.abs(dx) &gt; 50 &amp;&amp; Math.abs(dx) &gt; Math.abs(dy) * 1.5) go(dx &lt; 0 ? 1 : -1);&#xA;    }, { passive: true });&#xA;  }&#xA;&#xA;  function show(i) {&#xA;    idx = (i + list.length) % list.length;&#xA;    var a = list[idx], t = a.querySelector(&#39;img&#39;), fc = a.parentNode.querySelector(&#39;figcaption&#39;);&#xA;    dlg.classList.remove(&#39;is-full&#39;);&#xA;    scroll.scrollTo(0, 0);&#xA;    img.src = a.getAttribute(&#39;href&#39;);&#xA;    img.alt = t ? t.alt : &#39;&#39;;&#xA;    cap.textContent = fc ? fc.textContent : (t ? t.alt : &#39;&#39;);&#xA;    prev.hidden = next.hidden = list.length &lt; 2;&#xA;     &#xA;    [idx - 1, idx + 1].forEach(function (k) {&#xA;      if (list.length &lt; 2) return;&#xA;      var n = list[(k + list.length) % list.length];&#xA;      new Image().src = n.getAttribute(&#39;href&#39;);&#xA;    });&#xA;  }&#xA;  function go(d) { if (list.length &gt; 1) show(idx + d); }&#xA;&#xA;  function open(a) {&#xA;    if (!dlg) build();&#xA;    opener = a;&#xA;    var g = a.closest(&#39;.gal&#39;);&#xA;    list = g ? [].slice.call(g.querySelectorAll(&#39;a.zoom&#39;)) : [a];&#xA;    show(list.indexOf(a));&#xA;    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute(&#39;open&#39;, &#39;&#39;);&#xA;  }&#xA;  function close() {&#xA;    if (dlg.close) dlg.close(); else dlg.removeAttribute(&#39;open&#39;);&#xA;  }&#xA;&#xA;  document.addEventListener(&#39;click&#39;, function (e) {&#xA;    if (e.ctrlKey || e.metaKey || e.shiftKey || e.button) return;&#xA;    var a = e.target.closest &amp;&amp; e.target.closest(&#39;a.zoom&#39;);&#xA;    if (!a) return;&#xA;    e.preventDefault();&#xA;    open(a);&#xA;  });&#xA;&#xA;   &#xA;  function initGal(g) {&#xA;    if (g.dataset.ready) return;&#xA;    g.dataset.ready = &#39;1&#39;;&#xA;    var tr = g.querySelector(&#39;.gal-track&#39;),&#xA;        pv = g.querySelector(&#39;.gal-prev&#39;),&#xA;        nx = g.querySelector(&#39;.gal-next&#39;);&#xA;    g.classList.add(&#39;is-js&#39;);&#xA;&#xA;    function max() { return Math.max(tr.scrollWidth - tr.clientWidth, 0); }&#xA;    function edge() {&#xA;      var l = tr.scrollLeft, m = max();&#xA;      pv.disabled = l &lt;= 4;&#xA;      nx.disabled = l &gt;= m - 4;&#xA;      g.classList.toggle(&#39;at-end&#39;, l &gt;= m - 4);&#xA;    }&#xA;    function step(d) {&#xA;      tr.scrollBy({ left: d * Math.max(tr.clientWidth * 0.8, 200), behavior: reduce ? &#39;auto&#39; : &#39;smooth&#39; });&#xA;    }&#xA;    pv.addEventListener(&#39;click&#39;, function () { step(-1); });&#xA;    nx.addEventListener(&#39;click&#39;, function () { step(1); });&#xA;    tr.addEventListener(&#39;scroll&#39;, edge, { passive: true });&#xA;    window.addEventListener(&#39;resize&#39;, edge);&#xA;    window.addEventListener(&#39;load&#39;, edge);&#xA;    edge();&#xA;    tr.addEventListener(&#39;dragstart&#39;, function (e) { e.preventDefault(); });&#xA;    tr.addEventListener(&#39;keydown&#39;, function (e) {&#xA;      if (e.key === &#39;ArrowRight&#39;) { e.preventDefault(); step(1); }&#xA;      else if (e.key === &#39;ArrowLeft&#39;) { e.preventDefault(); step(-1); }&#xA;    });&#xA;&#xA;     &#xA;    var down = false, moved = false, x0 = 0, l0 = 0;&#xA;    tr.addEventListener(&#39;pointerdown&#39;, function (e) {&#xA;      if (e.pointerType !== &#39;mouse&#39; || e.button !== 0) return;&#xA;      down = true; moved = false; x0 = e.clientX; l0 = tr.scrollLeft;&#xA;    });&#xA;    window.addEventListener(&#39;pointermove&#39;, function (e) {&#xA;      if (!down) return;&#xA;      var dx = e.clientX - x0;&#xA;      if (!moved &amp;&amp; Math.abs(dx) &gt; 5) { moved = true; tr.style.scrollSnapType = &#39;none&#39;; tr.style.cursor = &#39;grabbing&#39;; }&#xA;      if (moved) tr.scrollLeft = l0 - dx;&#xA;    });&#xA;    function end() {&#xA;      if (!down) return;&#xA;      down = false;&#xA;      tr.style.scrollSnapType = &#39;&#39;;&#xA;      tr.style.cursor = &#39;&#39;;&#xA;    }&#xA;    window.addEventListener(&#39;pointerup&#39;, end);&#xA;    window.addEventListener(&#39;pointercancel&#39;, end);&#xA;    tr.addEventListener(&#39;click&#39;, function (e) {&#xA;      if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; }&#xA;    }, true);&#xA;  }&#xA;&#xA;  function initAll() { [].slice.call(document.querySelectorAll(&#39;[data-gal]&#39;)).forEach(initGal); }&#xA;  if (document.readyState === &#39;loading&#39;) document.addEventListener(&#39;DOMContentLoaded&#39;, initAll);&#xA;  else initAll();&#xA;})();&#xA;&lt;/script&gt;</description>
+      <description>&lt;p&gt;I create &lt;strong&gt;transformative learning journeys&lt;/strong&gt; for children, young adults and educators using experiential methodologies, including &lt;strong&gt;theater, nature and interdisciplinary projects.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;For the last 13 years I have worked across formal and informal learning spaces. This page is an attempt to make a living portfolio of my educational work and offerings.&lt;/p&gt;&#xA;&lt;h2 id=&#34;selectedwork&#34;&gt;Selected work&lt;/h2&gt;&#xA;&lt;p&gt;Projects, from age 3 to 18yrs. Pick a photo to read its story.&lt;/p&gt;&#xA;&lt;div class=&#34;wk&#34;&gt;&#xA;  &lt;div class=&#34;wk-grid&#34;&gt;&#xA;&#xA;&#xA;&lt;a class=&#34;wk-card&#34; href=&#34;https://vikalpsangam.org/article/reopening-childrens-imagination/&#34; data-title=&#34;Nature Detective&#34; data-kicker=&#34;Art and nature programme, ages 3 to 6&#34; data-tags=&#34;Integrated learning, Nature based learning&#34;&gt;&#xA;  &lt;span class=&#34;wk-pic&#34;&gt;&lt;img src=&#34;http://localhost:1313/images/educator/work/naturedetective.webp&#34; alt=&#34;Nature Detective&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/span&gt;&#xA;  &lt;span class=&#34;wk-name&#34;&gt;Nature Detective&lt;/span&gt;&#xA;  &lt;span class=&#34;wk-desc&#34; hidden&gt;Young children learn through listening to stories, singing songs, exploring nature, watching puppet shows, making leaf art and meeting trees.&lt;/span&gt;&#xA;&lt;/a&gt;&#xA;&#xA;&#xA;&lt;a class=&#34;wk-card&#34; href=&#34;https://3.basecamp.com/5637800/p/K1MsYmKBMRfR23aLMHDBsAJf/vault/6292717844&#34; data-title=&#34;Hoshangabad Sarita Mahotsav&#34; data-kicker=&#34;3 day festival, primary school children and teachers&#34; data-tags=&#34;Interdisciplinary learning festival&#34;&gt;&#xA;  &lt;span class=&#34;wk-pic&#34;&gt;&lt;img src=&#34;http://localhost:1313/images/educator/work/hoshangabad.webp&#34; alt=&#34;Hoshangabad Sarita Mahotsav&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/span&gt;&#xA;  &lt;span class=&#34;wk-name&#34;&gt;Hoshangabad Sarita Mahotsav&lt;/span&gt;&#xA;  &lt;span class=&#34;wk-desc&#34; hidden&gt;For Eklavya Foundation’s 50th year we organised a 3 day festival on the science, sociology, art and culture of the Narmada. Eklavya team members and collaborators ran stalls on sand mining, river maps, river and science, music and the river, and more. Children and teachers from primary schools across Hoshangabad district visited.&lt;/span&gt;&#xA;&lt;/a&gt;&#xA;&#xA;&#xA;&lt;a class=&#34;wk-card&#34; href=&#34;https://drive.google.com/file/d/1Wxm2TbW-Ma-NditS1cJGIR1RF4mW5cEG/view&#34; data-title=&#34;Ecobuddy Club&#34; data-kicker=&#34;After school club, ages 10 to 16&#34; data-tags=&#34;Self design learning, Project based learning, Third space&#34;&gt;&#xA;  &lt;span class=&#34;wk-pic&#34;&gt;&lt;img src=&#34;http://localhost:1313/images/educator/work/ecobuddy.webp&#34; alt=&#34;Ecobuddy Club&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/span&gt;&#xA;  &lt;span class=&#34;wk-name&#34;&gt;Ecobuddy Club&lt;/span&gt;&#xA;  &lt;span class=&#34;wk-desc&#34; hidden&gt;Children come with their own interests and explore their relationship with nature through music, theater, river walks, books, films, cleaning streets, sowing seeds, watering plants, making posters and more. They took up projects like recycling paper, making eco bricks and creating the Ecobuddy magazine.&lt;/span&gt;&#xA;&lt;/a&gt;&#xA;&#xA;&#xA;&lt;a class=&#34;wk-card&#34; href=&#34;https://howaboutseeingbeng.wixsite.com/seeing-bengaluru&#34; data-title=&#34;How about seeing BLR&#34; data-kicker=&#34;Neighbourhood explorations, ages 12 to 16&#34; data-tags=&#34;Place based learning, Transdisciplinary learning, Project based learning&#34;&gt;&#xA;  &lt;span class=&#34;wk-pic&#34;&gt;&lt;img src=&#34;http://localhost:1313/images/educator/work/blr.png&#34; alt=&#34;How about seeing BLR&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/span&gt;&#xA;  &lt;span class=&#34;wk-name&#34;&gt;How about seeing BLR&lt;/span&gt;&#xA;  &lt;span class=&#34;wk-desc&#34; hidden&gt;What does Bengaluru mean to us? What faces of the city have we not seen? A group of teenagers and a few adults began with the city’s history, from pete to cantonment to today, then chose neighbourhoods to visit. Each visit had a planning meeting before and a reflection after. We travelled by public transport, interviewed people and tasted local food.&lt;/span&gt;&#xA;&lt;/a&gt;&#xA;&#xA;&#xA;&lt;a class=&#34;wk-card&#34; href=&#34;https://public.3.basecamp.com/p/LZQcbKVxaVXu1iZ9SvLeau2F&#34; data-title=&#34;Time Exhibition&#34; data-kicker=&#34;Exhibition, ages 12 to 16&#34; data-tags=&#34;Interdisciplinary learning, Project based learning&#34;&gt;&#xA;  &lt;span class=&#34;wk-pic&#34;&gt;&lt;img src=&#34;http://localhost:1313/images/educator/work/time.png&#34; alt=&#34;Time Exhibition&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/span&gt;&#xA;  &lt;span class=&#34;wk-name&#34;&gt;Time Exhibition&lt;/span&gt;&#xA;  &lt;span class=&#34;wk-desc&#34; hidden&gt;It began with a conversation between Mihir and Impana (13): why are we so busy, and why do we have no time for what matters to us and to the environment? That grew into an inquiry on the history, science and sociology of time, carbon dating, deep ecological time, calendars, finding local noon, art and more. The group studied scientists, research papers and artists, and shared the work as an exhibition of 10 installations for parents, children and other visitors. With [Nidhi Pal](https://www.instagram.com/nidhi_pal16/).&lt;/span&gt;&#xA;&lt;/a&gt;&#xA;&#xA;&#xA;&lt;a class=&#34;wk-card&#34; role=&#34;button&#34; tabindex=&#34;0&#34; data-title=&#34;Local Khoji&#34; data-kicker=&#34;Inquiry programme, ages 12 to 18&#34; data-tags=&#34;Place based learning, Inquiry based learning&#34;&gt;&#xA;  &lt;span class=&#34;wk-pic&#34;&gt;&lt;img src=&#34;http://localhost:1313/images/educator/work/local.png&#34; alt=&#34;Local Khoji&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/span&gt;&#xA;  &lt;span class=&#34;wk-name&#34;&gt;Local Khoji&lt;/span&gt;&#xA;  &lt;span class=&#34;wk-desc&#34; hidden&gt;Children took up questions about their own place and community. How many birds can a common citizen of Vadodara identify? Why isn’t waste segregated, and why are there mountains of it in the city? Why are young people addicted to social media?&lt;/span&gt;&#xA;&lt;/a&gt;&#xA;&#xA;&#xA;&lt;a class=&#34;wk-card&#34; href=&#34;https://www.eklavya.in/pdfs/Sandarbh/Sandarbh_139/51-58_Story_of_Food.pdf&#34; data-title=&#34;Food Camp&#34; data-kicker=&#34;Residential camp, ages 13 to 15&#34; data-tags=&#34;Project based learning, Trans-disciplinary approach, Inquiry based learning&#34;&gt;&#xA;  &lt;span class=&#34;wk-pic&#34;&gt;&lt;img src=&#34;http://localhost:1313/images/educator/work/food-camp.webp&#34; alt=&#34;Food Camp&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/span&gt;&#xA;  &lt;span class=&#34;wk-name&#34;&gt;Food Camp&lt;/span&gt;&#xA;  &lt;span class=&#34;wk-desc&#34; hidden&gt;A 3-day residential camp where children explored the science, sociology, art and culture around one central theme, food. A trans-disciplinary approach.&lt;/span&gt;&#xA;&lt;/a&gt;&#xA;&#xA;&#xA;&lt;a class=&#34;wk-card&#34; href=&#34;https://www.instagram.com/p/Ct91MKxItVY/?img_index=1&#34; data-title=&#34;Voice of Vishwamitri&#34; data-kicker=&#34;Geo inquiry project, ages 15 to 18&#34; data-tags=&#34;Project based learning, Interdisciplinary learning, Inquiry based learning&#34;&gt;&#xA;  &lt;span class=&#34;wk-pic&#34;&gt;&lt;img src=&#34;http://localhost:1313/images/educator/work/vv.png&#34; alt=&#34;Voice of Vishwamitri&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/span&gt;&#xA;  &lt;span class=&#34;wk-name&#34;&gt;Voice of Vishwamitri&lt;/span&gt;&#xA;  &lt;span class=&#34;wk-desc&#34; hidden&gt;Teenagers did a three month geo inquiry on the Vishwamitri river in Vadodara, Gujarat, and presented it at the Climate Festival, Bengaluru. They met activists, scientists and communities living along the river, walked its banks, and tried to understand the system of river, pollution, development, human desire and ecology. With [Nidhi Pal](https://www.instagram.com/nidhi_pal16/).&lt;/span&gt;&#xA;&lt;/a&gt;&#xA;&#xA;&#xA;&lt;a class=&#34;wk-card&#34; href=&#34;https://medium.com/learningwala/filmwala-class-774fe659116f&#34; data-title=&#34;FilmWala Class&#34; data-kicker=&#34;watching film and doing community project&#34; data-tags=&#34;Project based learning, Trans-disciplinary approach, Inquiry based learning&#34;&gt;&#xA;  &lt;span class=&#34;wk-pic&#34;&gt;&lt;img src=&#34;http://localhost:1313/images/educator/work/film.webp&#34; alt=&#34;FilmWala Class&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/span&gt;&#xA;  &lt;span class=&#34;wk-name&#34;&gt;FilmWala Class&lt;/span&gt;&#xA;  &lt;span class=&#34;wk-desc&#34; hidden&gt;A film based sessions where children watch films, reflect, discuss through the lens of language, sociology, culture and more. At the end they do community project inspired by film. intensity and learning objectives will be different for different age groups&lt;/span&gt;&#xA;&lt;/a&gt;&#xA;&#xA;&#xA;&lt;a class=&#34;wk-card&#34; href=&#34;https://medium.com/learningwala/eco-buddy-film-making-workshop-b97818455b9a&#34; data-title=&#34;Eco film making&#34; data-kicker=&#34;Nature based / social issue based film making&#34; data-tags=&#34;Project based learning, Trans-disciplinary approach, Inquiry based learning&#34;&gt;&#xA;  &lt;span class=&#34;wk-pic&#34;&gt;&lt;img src=&#34;http://localhost:1313/images/educator/work/film-making.webp&#34; alt=&#34;Eco film making&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/span&gt;&#xA;  &lt;span class=&#34;wk-name&#34;&gt;Eco film making&lt;/span&gt;&#xA;  &lt;span class=&#34;wk-desc&#34; hidden&gt;Children find social issue / environmental issue around them. Film making as inquiry based journey to understand and take action on issues identified by them&lt;/span&gt;&#xA;&lt;/a&gt;&#xA;&#xA;&#xA;&#xA;  &lt;/div&gt;&#xA;&lt;/div&gt;&#xA;&lt;script&gt;&#xA;(function () {&#xA;  var cards = [].slice.call(document.querySelectorAll(&#39;.wk-card&#39;));&#xA;  if (!cards.length || typeof HTMLDialogElement === &#39;undefined&#39;) return;&#xA;&#xA;  var ARROW = &#39;&lt;svg viewBox=&#34;0 0 22 12&#34; aria-hidden=&#34;true&#34;&gt;&lt;path d=&#34;M1 6h19M15 1.2 20 6l-5 4.8&#34; fill=&#34;none&#34; stroke=&#34;currentColor&#34; stroke-width=&#34;1.7&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34;/&gt;&lt;/svg&gt;&#39;;&#xA;  var CROSS = &#39;&lt;svg viewBox=&#34;0 0 12 12&#34; aria-hidden=&#34;true&#34;&gt;&lt;path d=&#34;M1.5 1.5l9 9M10.5 1.5l-9 9&#34; fill=&#34;none&#34; stroke=&#34;currentColor&#34; stroke-width=&#34;1.8&#34; stroke-linecap=&#34;round&#34;/&gt;&lt;/svg&gt;&#39;;&#xA;&#xA;  var dlg = document.createElement(&#39;dialog&#39;);&#xA;  dlg.className = &#39;wkm&#39;;&#xA;  dlg.setAttribute(&#39;aria-labelledby&#39;, &#39;wkm-t&#39;);&#xA;  dlg.innerHTML =&#xA;    &#39;&lt;div class=&#34;wkm-card&#34;&gt;&#39; +&#xA;      &#39;&lt;button type=&#34;button&#34; class=&#34;wkm-x&#34; aria-label=&#34;Close&#34;&gt;close &#39; + CROSS + &#39;&lt;/button&gt;&#39; +&#xA;      &#39;&lt;div class=&#34;wkm-main&#34;&gt;&#39; +&#xA;        &#39;&lt;div class=&#34;wkm-pic&#34;&gt;&lt;img alt=&#34;&#34;&gt;&lt;/div&gt;&#39; +&#xA;        &#39;&lt;div class=&#34;wkm-txt&#34;&gt;&#39; +&#xA;          &#39;&lt;p class=&#34;wkm-kick&#34;&gt;&lt;/p&gt;&#39; +&#xA;          &#39;&lt;h2 class=&#34;wkm-t&#34; id=&#34;wkm-t&#34;&gt;&lt;/h2&gt;&#39; +&#xA;          &#39;&lt;p class=&#34;wkm-desc&#34;&gt;&lt;/p&gt;&#39; +&#xA;          &#39;&lt;p class=&#34;wkm-tags&#34;&gt;&lt;/p&gt;&#39; +&#xA;          &#39;&lt;a class=&#34;wkm-more&#34;&gt;More about this project&lt;/a&gt;&#39; +&#xA;        &#39;&lt;/div&gt;&#39; +&#xA;      &#39;&lt;/div&gt;&#39; +&#xA;      &#39;&lt;div class=&#34;wkm-nav&#34;&gt;&#39; +&#xA;        &#39;&lt;button type=&#34;button&#34; class=&#34;wkm-prev&#34;&gt;&#39; + ARROW + &#39; previous&lt;/button&gt;&#39; +&#xA;        &#39;&lt;span class=&#34;wkm-count&#34; aria-live=&#34;polite&#34;&gt;&lt;/span&gt;&#39; +&#xA;        &#39;&lt;button type=&#34;button&#34; class=&#34;wkm-next&#34;&gt;next &#39; + ARROW + &#39;&lt;/button&gt;&#39; +&#xA;      &#39;&lt;/div&gt;&#39; +&#xA;    &#39;&lt;/div&gt;&#39;;&#xA;  document.body.appendChild(dlg);&#xA;&#xA;  function q(s) { return dlg.querySelector(s); }&#xA;  var el = {&#xA;    card: q(&#39;.wkm-card&#39;), main: q(&#39;.wkm-main&#39;), pic: q(&#39;.wkm-pic&#39;), img: q(&#39;.wkm-pic img&#39;),&#xA;    kick: q(&#39;.wkm-kick&#39;), title: q(&#39;.wkm-t&#39;), desc: q(&#39;.wkm-desc&#39;), tags: q(&#39;.wkm-tags&#39;),&#xA;    more: q(&#39;.wkm-more&#39;), count: q(&#39;.wkm-count&#39;), prev: q(&#39;.wkm-prev&#39;), next: q(&#39;.wkm-next&#39;)&#xA;  };&#xA;&#xA;  var list = [], idx = 0, opener = null;&#xA;&#xA;  function show(n, animate) {&#xA;    idx = (n + list.length) % list.length;&#xA;    var c = list[idx], d = c.dataset;&#xA;    var im = c.querySelector(&#39;img&#39;);&#xA;    var note = c.querySelector(&#39;.wk-desc&#39;);&#xA;&#xA;    if (im) { el.img.src = im.currentSrc || im.src; el.img.alt = im.alt; }&#xA;    el.pic.style.setProperty(&#39;--tape&#39;, getComputedStyle(c).getPropertyValue(&#39;--tape&#39;));&#xA;&#xA;    el.kick.textContent = d.kicker || &#39;&#39;;&#xA;    el.kick.hidden = !d.kicker;&#xA;    el.title.textContent = d.title || &#39;&#39;;&#xA;    el.desc.textContent = note ? note.textContent.trim() : &#39;&#39;;&#xA;    el.desc.hidden = !el.desc.textContent;&#xA;&#xA;    var tags = (d.tags || &#39;&#39;).split(&#39;,&#39;).map(function (s) { return s.trim(); }).filter(Boolean);&#xA;    el.tags.textContent = tags.join(&#39; \u00b7 &#39;);&#xA;    el.tags.hidden = !tags.length;&#xA;&#xA;    var href = c.getAttribute(&#39;href&#39;);&#xA;    el.more.hidden = !href;&#xA;    if (href) {&#xA;      el.more.href = href;&#xA;      if (/^https?:/i.test(href) &amp;&amp; href.indexOf(location.origin) !== 0) {&#xA;        el.more.target = &#39;_blank&#39;;&#xA;        el.more.rel = &#39;noopener&#39;;&#xA;      } else {&#xA;        el.more.removeAttribute(&#39;target&#39;);&#xA;        el.more.removeAttribute(&#39;rel&#39;);&#xA;      }&#xA;    }&#xA;&#xA;    var single = list.length &lt; 2;&#xA;    el.count.textContent = (idx + 1) + &#39; of &#39; + list.length;&#xA;    el.count.hidden = el.prev.hidden = el.next.hidden = single;&#xA;&#xA;    el.card.scrollTop = 0;&#xA;    if (animate) {&#xA;      el.main.classList.remove(&#39;is-swap&#39;);&#xA;      void el.main.offsetWidth;&#xA;      el.main.classList.add(&#39;is-swap&#39;);&#xA;    }&#xA;  }&#xA;&#xA;  function open(c) {&#xA;    var group = c.closest(&#39;.wk&#39;);&#xA;    list = [].slice.call(group.querySelectorAll(&#39;.wk-card&#39;));&#xA;    opener = c;&#xA;    show(list.indexOf(c), false);&#xA;    dlg.showModal();&#xA;  }&#xA;&#xA;  cards.forEach(function (c) {&#xA;    c.addEventListener(&#39;click&#39;, function (e) {&#xA;      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button) return;&#xA;      e.preventDefault();&#xA;      open(c);&#xA;    });&#xA;    c.addEventListener(&#39;keydown&#39;, function (e) {&#xA;      if (c.hasAttribute(&#39;href&#39;)) return;&#xA;      if (e.key === &#39;Enter&#39; || e.key === &#39; &#39;) { e.preventDefault(); open(c); }&#xA;    });&#xA;  });&#xA;&#xA;  q(&#39;.wkm-x&#39;).addEventListener(&#39;click&#39;, function () { dlg.close(); });&#xA;  el.prev.addEventListener(&#39;click&#39;, function () { show(idx - 1, true); });&#xA;  el.next.addEventListener(&#39;click&#39;, function () { show(idx + 1, true); });&#xA;&#xA;  dlg.addEventListener(&#39;click&#39;, function (e) { if (e.target === dlg) dlg.close(); });&#xA;  dlg.addEventListener(&#39;keydown&#39;, function (e) {&#xA;    if (list.length &lt; 2) return;&#xA;    if (e.key === &#39;ArrowLeft&#39;) { e.preventDefault(); show(idx - 1, true); }&#xA;    if (e.key === &#39;ArrowRight&#39;) { e.preventDefault(); show(idx + 1, true); }&#xA;  });&#xA;  dlg.addEventListener(&#39;close&#39;, function () { if (opener) opener.focus(); });&#xA;})();&#xA;&lt;/script&gt;</description>
       <content:encoded><![CDATA[<p>I create <strong>transformative learning journeys</strong> for children, young adults and educators using experiential methodologies, including <strong>theater, nature and interdisciplinary projects.</strong></p>
 <p>For the last 13 years I have worked across formal and informal learning spaces. This page is an attempt to make a living portfolio of my educational work and offerings.</p>
-<div class="gal" data-gal data-auto="35">
-  <div class="gal-view">
-    <div class="gal-track" tabindex="0" role="group" aria-label="Places and communities I have worked with">
-
-<figure><a class="zoom" href="/journey/baxipanch.jpg"><img src="/journey/baxipanch_hu_a317669d72e247b4.jpg" alt="Baxipanch" loading="lazy" decoding="async" draggable="false"></a><figcaption>Baxipanch</figcaption></figure>
-<figure><a class="zoom" href="/journey/baxipanch2.jpg"><img src="/journey/baxipanch2_hu_780ee548daf7159d.jpg" alt="Baxipanch" loading="lazy" decoding="async" draggable="false"></a><figcaption>Baxipanch</figcaption></figure>
-<figure><a class="zoom" href="/journey/beme.webp"><img src="/journey/beme_hu_14331c4004b37a4e.webp" alt="Beme" loading="lazy" decoding="async" draggable="false"></a><figcaption>Beme</figcaption></figure>
-<figure><a class="zoom" href="/journey/bhuj1.jpg"><img src="/journey/bhuj1_hu_ae0db1d170daa4d7.jpg" alt="Bhuj" loading="lazy" decoding="async" draggable="false"></a><figcaption>Bhuj</figcaption></figure>
-<figure><a class="zoom" href="/journey/bhuj2.jpg"><img src="/journey/bhuj2_hu_ee07df3f3e8b64b2.jpg" alt="Bhuj" loading="lazy" decoding="async" draggable="false"></a><figcaption>Bhuj</figcaption></figure>
-<figure><a class="zoom" href="/journey/eef.webp"><img src="/journey/eef_hu_de0e22847daaaa3b.webp" alt="EEF" loading="lazy" decoding="async" draggable="false"></a><figcaption>EEF</figcaption></figure>
-<figure><a class="zoom" href="/journey/eef2.webp"><img src="/journey/eef2_hu_ba212776b9c64f4b.webp" alt="EEF" loading="lazy" decoding="async" draggable="false"></a><figcaption>EEF</figcaption></figure>
-<figure><a class="zoom" href="/journey/eklavya.jpg"><img src="/journey/eklavya_hu_a60cc20fb7f48589.jpg" alt="Eklavya" loading="lazy" decoding="async" draggable="false"></a><figcaption>Eklavya</figcaption></figure>
-<figure><a class="zoom" href="/journey/hbcse.jpg"><img src="/journey/hbcse_hu_26b9d97f01869f38.jpg" alt="HBCSE" loading="lazy" decoding="async" draggable="false"></a><figcaption>HBCSE</figcaption></figure>
-<figure><a class="zoom" href="/journey/moinee.jpg"><img src="/journey/moinee_hu_432f458fc2b672e3.jpg" alt="Moinee" loading="lazy" decoding="async" draggable="false"></a><figcaption>Moinee</figcaption></figure>
-<figure><a class="zoom" href="/journey/pindval.jpg"><img src="/journey/pindval_hu_3da50fd6b764d20f.jpg" alt="Pindval" loading="lazy" decoding="async" draggable="false"></a><figcaption>Pindval</figcaption></figure>
-<figure><a class="zoom" href="/journey/pindval2.jpg"><img src="/journey/pindval2_hu_9db5210e8b00d1f.jpg" alt="Pindval" loading="lazy" decoding="async" draggable="false"></a><figcaption>Pindval</figcaption></figure>
-<figure><a class="zoom" href="/journey/polymath.jpg"><img src="/journey/polymath_hu_9d1b30bcb3197cea.jpg" alt="Polymath" loading="lazy" decoding="async" draggable="false"></a><figcaption>Polymath</figcaption></figure>
-<figure><a class="zoom" href="/journey/sidsar.webp"><img src="/journey/sidsar_hu_8f9ceaa868e5fdb3.webp" alt="Sidsar" loading="lazy" decoding="async" draggable="false"></a><figcaption>Sidsar</figcaption></figure>
-
-      <span class="gal-end" aria-hidden="true"></span>
-    </div>
-  </div>
-  <div class="gal-nav">
-    <button type="button" class="gal-btn gal-prev" aria-label="Previous photos">&lsaquo;</button>
-    <button type="button" class="gal-btn gal-next" aria-label="Next photos">&rsaquo;</button>
-    <span class="gal-hint">swipe or use the arrows · tap a photo to enlarge</span>
-  </div>
-</div><script>
-(function () {
-  if (window.__lightbox) return;
-  window.__lightbox = true;
-
-  var reduce = matchMedia('(prefers-reduced-motion:reduce)').matches;
-
-   
-  var dlg, scroll, img, cap, prev, next, list = [], idx = 0, opener = null;
-
-  function build() {
-    dlg = document.createElement('dialog');
-    dlg.className = 'glb';
-    dlg.setAttribute('aria-label', 'Photo viewer');
-    dlg.innerHTML =
-      '<button type="button" class="glb-x">Close ✕</button>' +
-      '<button type="button" class="glb-nav glb-prev" aria-label="Previous photo">&lsaquo;</button>' +
-      '<div class="glb-scroll"><img alt=""></div>' +
-      '<button type="button" class="glb-nav glb-next" aria-label="Next photo">&rsaquo;</button>' +
-      '<p class="glb-cap"></p>';
-    document.body.appendChild(dlg);
-    scroll = dlg.querySelector('.glb-scroll');
-    img = dlg.querySelector('img');
-    cap = dlg.querySelector('.glb-cap');
-    prev = dlg.querySelector('.glb-prev');
-    next = dlg.querySelector('.glb-next');
-
-    dlg.querySelector('.glb-x').addEventListener('click', close);
-    prev.addEventListener('click', function () { go(-1); });
-    next.addEventListener('click', function () { go(1); });
-
-     
-    img.addEventListener('click', function (e) {
-      e.stopPropagation();
-      dlg.classList.toggle('is-full');
-      if (!dlg.classList.contains('is-full')) scroll.scrollTo(0, 0);
-    });
-    scroll.addEventListener('click', function (e) {
-      if (e.target === scroll) close();
-    });
-    dlg.addEventListener('click', function (e) {
-      if (e.target === dlg) close();
-    });
-
-    dlg.addEventListener('keydown', function (e) {
-      if (e.key === 'ArrowRight') { e.preventDefault(); go(1); }
-      else if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
-    });
-    dlg.addEventListener('close', function () {
-      dlg.classList.remove('is-full');
-      img.removeAttribute('src');
-      if (opener && opener.focus) opener.focus();
-    });
-
-     
-    var sx = 0, sy = 0;
-    scroll.addEventListener('touchstart', function (e) {
-      sx = e.touches[0].clientX; sy = e.touches[0].clientY;
-    }, { passive: true });
-    scroll.addEventListener('touchend', function (e) {
-      if (dlg.classList.contains('is-full')) return;
-      var dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
-      if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) go(dx < 0 ? 1 : -1);
-    }, { passive: true });
-  }
-
-  function show(i) {
-    idx = (i + list.length) % list.length;
-    var a = list[idx], t = a.querySelector('img'), fc = a.parentNode.querySelector('figcaption');
-    dlg.classList.remove('is-full');
-    scroll.scrollTo(0, 0);
-    img.src = a.getAttribute('href');
-    img.alt = t ? t.alt : '';
-    cap.textContent = fc ? fc.textContent : (t ? t.alt : '');
-    prev.hidden = next.hidden = list.length < 2;
-     
-    [idx - 1, idx + 1].forEach(function (k) {
-      if (list.length < 2) return;
-      var n = list[(k + list.length) % list.length];
-      new Image().src = n.getAttribute('href');
-    });
-  }
-  function go(d) { if (list.length > 1) show(idx + d); }
-
-  function open(a) {
-    if (!dlg) build();
-    opener = a;
-    var g = a.closest('.gal');
-    list = g ? [].slice.call(g.querySelectorAll('a.zoom')) : [a];
-    show(list.indexOf(a));
-    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
-  }
-  function close() {
-    if (dlg.close) dlg.close(); else dlg.removeAttribute('open');
-  }
-
-  document.addEventListener('click', function (e) {
-    if (e.ctrlKey || e.metaKey || e.shiftKey || e.button) return;
-    var a = e.target.closest && e.target.closest('a.zoom');
-    if (!a) return;
-    e.preventDefault();
-    open(a);
-  });
-
-   
-  function initGal(g) {
-    if (g.dataset.ready) return;
-    g.dataset.ready = '1';
-    var tr = g.querySelector('.gal-track'),
-        pv = g.querySelector('.gal-prev'),
-        nx = g.querySelector('.gal-next');
-    g.classList.add('is-js');
-
-    function max() { return Math.max(tr.scrollWidth - tr.clientWidth, 0); }
-    function edge() {
-      var l = tr.scrollLeft, m = max();
-      pv.disabled = l <= 4;
-      nx.disabled = l >= m - 4;
-      g.classList.toggle('at-end', l >= m - 4);
-    }
-    function step(d) {
-      tr.scrollBy({ left: d * Math.max(tr.clientWidth * 0.8, 200), behavior: reduce ? 'auto' : 'smooth' });
-    }
-    pv.addEventListener('click', function () { step(-1); });
-    nx.addEventListener('click', function () { step(1); });
-    tr.addEventListener('scroll', edge, { passive: true });
-    window.addEventListener('resize', edge);
-    window.addEventListener('load', edge);
-    edge();
-    tr.addEventListener('dragstart', function (e) { e.preventDefault(); });
-    tr.addEventListener('keydown', function (e) {
-      if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }
-      else if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
-    });
-
-     
-    var down = false, moved = false, x0 = 0, l0 = 0;
-    tr.addEventListener('pointerdown', function (e) {
-      if (e.pointerType !== 'mouse' || e.button !== 0) return;
-      down = true; moved = false; x0 = e.clientX; l0 = tr.scrollLeft;
-    });
-    window.addEventListener('pointermove', function (e) {
-      if (!down) return;
-      var dx = e.clientX - x0;
-      if (!moved && Math.abs(dx) > 5) { moved = true; tr.style.scrollSnapType = 'none'; tr.style.cursor = 'grabbing'; }
-      if (moved) tr.scrollLeft = l0 - dx;
-    });
-    function end() {
-      if (!down) return;
-      down = false;
-      tr.style.scrollSnapType = '';
-      tr.style.cursor = '';
-    }
-    window.addEventListener('pointerup', end);
-    window.addEventListener('pointercancel', end);
-    tr.addEventListener('click', function (e) {
-      if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; }
-    }, true);
-  }
-
-  function initAll() { [].slice.call(document.querySelectorAll('[data-gal]')).forEach(initGal); }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initAll);
-  else initAll();
-})();
-</script>
-
 <h2 id="selectedwork">Selected work</h2>
 <p>Projects, from age 3 to 18yrs. Pick a photo to read its story.</p>
 <div class="wk">
@@ -28357,6 +28169,199 @@ Where we share creative adventures, tools for reflection, and we embark on &lsqu
 <p>I am not interested in one of workshop or teacher training. I am more interested in long term, deeper engagement with children / educators where I can create dialogic space. let&rsquo;s have conversation beyond training, workshops, curriculum, marks and exams.</p>
 <p>Email is the best way to reach me -</p>
 <p><a href="mailto:learningwalamihir@gmail.com">learningwalamihir@gmail.com</a> | <a href="https://wa.me/919537068736?text=Hi%20Mihir%2C%20I%27d%20like%20to%20talk%20about%20working%20together.">WhatsApp</a> | +91 9537068736</p>
+<div class="gal" data-gal data-auto="35">
+  <div class="gal-view">
+    <div class="gal-track" tabindex="0" role="group" aria-label="Places and communities I have worked with">
+
+<figure><a class="zoom" href="/journey/baxipanch.jpg"><img src="/journey/baxipanch_hu_a317669d72e247b4.jpg" alt="Baxipanch" loading="lazy" decoding="async" draggable="false"></a><figcaption>Baxipanch</figcaption></figure>
+<figure><a class="zoom" href="/journey/baxipanch2.jpg"><img src="/journey/baxipanch2_hu_780ee548daf7159d.jpg" alt="Baxipanch" loading="lazy" decoding="async" draggable="false"></a><figcaption>Baxipanch</figcaption></figure>
+<figure><a class="zoom" href="/journey/beme.webp"><img src="/journey/beme_hu_14331c4004b37a4e.webp" alt="Beme" loading="lazy" decoding="async" draggable="false"></a><figcaption>Beme</figcaption></figure>
+<figure><a class="zoom" href="/journey/bhuj1.jpg"><img src="/journey/bhuj1_hu_ae0db1d170daa4d7.jpg" alt="Bhuj" loading="lazy" decoding="async" draggable="false"></a><figcaption>Bhuj</figcaption></figure>
+<figure><a class="zoom" href="/journey/bhuj2.jpg"><img src="/journey/bhuj2_hu_ee07df3f3e8b64b2.jpg" alt="Bhuj" loading="lazy" decoding="async" draggable="false"></a><figcaption>Bhuj</figcaption></figure>
+<figure><a class="zoom" href="/journey/eef.webp"><img src="/journey/eef_hu_de0e22847daaaa3b.webp" alt="EEF" loading="lazy" decoding="async" draggable="false"></a><figcaption>EEF</figcaption></figure>
+<figure><a class="zoom" href="/journey/eef2.webp"><img src="/journey/eef2_hu_ba212776b9c64f4b.webp" alt="EEF" loading="lazy" decoding="async" draggable="false"></a><figcaption>EEF</figcaption></figure>
+<figure><a class="zoom" href="/journey/eklavya.jpg"><img src="/journey/eklavya_hu_a60cc20fb7f48589.jpg" alt="Eklavya" loading="lazy" decoding="async" draggable="false"></a><figcaption>Eklavya</figcaption></figure>
+<figure><a class="zoom" href="/journey/hbcse.jpg"><img src="/journey/hbcse_hu_26b9d97f01869f38.jpg" alt="HBCSE" loading="lazy" decoding="async" draggable="false"></a><figcaption>HBCSE</figcaption></figure>
+<figure><a class="zoom" href="/journey/moinee.jpg"><img src="/journey/moinee_hu_432f458fc2b672e3.jpg" alt="Moinee" loading="lazy" decoding="async" draggable="false"></a><figcaption>Moinee</figcaption></figure>
+<figure><a class="zoom" href="/journey/pindval.jpg"><img src="/journey/pindval_hu_3da50fd6b764d20f.jpg" alt="Pindval" loading="lazy" decoding="async" draggable="false"></a><figcaption>Pindval</figcaption></figure>
+<figure><a class="zoom" href="/journey/pindval2.jpg"><img src="/journey/pindval2_hu_9db5210e8b00d1f.jpg" alt="Pindval" loading="lazy" decoding="async" draggable="false"></a><figcaption>Pindval</figcaption></figure>
+<figure><a class="zoom" href="/journey/polymath.jpg"><img src="/journey/polymath_hu_9d1b30bcb3197cea.jpg" alt="Polymath" loading="lazy" decoding="async" draggable="false"></a><figcaption>Polymath</figcaption></figure>
+<figure><a class="zoom" href="/journey/sidsar.webp"><img src="/journey/sidsar_hu_8f9ceaa868e5fdb3.webp" alt="Sidsar" loading="lazy" decoding="async" draggable="false"></a><figcaption>Sidsar</figcaption></figure>
+
+      <span class="gal-end" aria-hidden="true"></span>
+    </div>
+  </div>
+  <div class="gal-nav">
+    <button type="button" class="gal-btn gal-prev" aria-label="Previous photos">&lsaquo;</button>
+    <button type="button" class="gal-btn gal-next" aria-label="Next photos">&rsaquo;</button>
+    <span class="gal-hint">swipe or use the arrows · tap a photo to enlarge</span>
+  </div>
+</div><script>
+(function () {
+  if (window.__lightbox) return;
+  window.__lightbox = true;
+
+  var reduce = matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+   
+  var dlg, scroll, img, cap, prev, next, list = [], idx = 0, opener = null;
+
+  function build() {
+    dlg = document.createElement('dialog');
+    dlg.className = 'glb';
+    dlg.setAttribute('aria-label', 'Photo viewer');
+    dlg.innerHTML =
+      '<button type="button" class="glb-x">Close ✕</button>' +
+      '<button type="button" class="glb-nav glb-prev" aria-label="Previous photo">&lsaquo;</button>' +
+      '<div class="glb-scroll"><img alt=""></div>' +
+      '<button type="button" class="glb-nav glb-next" aria-label="Next photo">&rsaquo;</button>' +
+      '<p class="glb-cap"></p>';
+    document.body.appendChild(dlg);
+    scroll = dlg.querySelector('.glb-scroll');
+    img = dlg.querySelector('img');
+    cap = dlg.querySelector('.glb-cap');
+    prev = dlg.querySelector('.glb-prev');
+    next = dlg.querySelector('.glb-next');
+
+    dlg.querySelector('.glb-x').addEventListener('click', close);
+    prev.addEventListener('click', function () { go(-1); });
+    next.addEventListener('click', function () { go(1); });
+
+     
+    img.addEventListener('click', function (e) {
+      e.stopPropagation();
+      dlg.classList.toggle('is-full');
+      if (!dlg.classList.contains('is-full')) scroll.scrollTo(0, 0);
+    });
+    scroll.addEventListener('click', function (e) {
+      if (e.target === scroll) close();
+    });
+    dlg.addEventListener('click', function (e) {
+      if (e.target === dlg) close();
+    });
+
+    dlg.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight') { e.preventDefault(); go(1); }
+      else if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
+    });
+    dlg.addEventListener('close', function () {
+      dlg.classList.remove('is-full');
+      img.removeAttribute('src');
+      if (opener && opener.focus) opener.focus();
+    });
+
+     
+    var sx = 0, sy = 0;
+    scroll.addEventListener('touchstart', function (e) {
+      sx = e.touches[0].clientX; sy = e.touches[0].clientY;
+    }, { passive: true });
+    scroll.addEventListener('touchend', function (e) {
+      if (dlg.classList.contains('is-full')) return;
+      var dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+      if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) go(dx < 0 ? 1 : -1);
+    }, { passive: true });
+  }
+
+  function show(i) {
+    idx = (i + list.length) % list.length;
+    var a = list[idx], t = a.querySelector('img'), fc = a.parentNode.querySelector('figcaption');
+    dlg.classList.remove('is-full');
+    scroll.scrollTo(0, 0);
+    img.src = a.getAttribute('href');
+    img.alt = t ? t.alt : '';
+    cap.textContent = fc ? fc.textContent : (t ? t.alt : '');
+    prev.hidden = next.hidden = list.length < 2;
+     
+    [idx - 1, idx + 1].forEach(function (k) {
+      if (list.length < 2) return;
+      var n = list[(k + list.length) % list.length];
+      new Image().src = n.getAttribute('href');
+    });
+  }
+  function go(d) { if (list.length > 1) show(idx + d); }
+
+  function open(a) {
+    if (!dlg) build();
+    opener = a;
+    var g = a.closest('.gal');
+    list = g ? [].slice.call(g.querySelectorAll('a.zoom')) : [a];
+    show(list.indexOf(a));
+    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
+  }
+  function close() {
+    if (dlg.close) dlg.close(); else dlg.removeAttribute('open');
+  }
+
+  document.addEventListener('click', function (e) {
+    if (e.ctrlKey || e.metaKey || e.shiftKey || e.button) return;
+    var a = e.target.closest && e.target.closest('a.zoom');
+    if (!a) return;
+    e.preventDefault();
+    open(a);
+  });
+
+   
+  function initGal(g) {
+    if (g.dataset.ready) return;
+    g.dataset.ready = '1';
+    var tr = g.querySelector('.gal-track'),
+        pv = g.querySelector('.gal-prev'),
+        nx = g.querySelector('.gal-next');
+    g.classList.add('is-js');
+
+    function max() { return Math.max(tr.scrollWidth - tr.clientWidth, 0); }
+    function edge() {
+      var l = tr.scrollLeft, m = max();
+      pv.disabled = l <= 4;
+      nx.disabled = l >= m - 4;
+      g.classList.toggle('at-end', l >= m - 4);
+    }
+    function step(d) {
+      tr.scrollBy({ left: d * Math.max(tr.clientWidth * 0.8, 200), behavior: reduce ? 'auto' : 'smooth' });
+    }
+    pv.addEventListener('click', function () { step(-1); });
+    nx.addEventListener('click', function () { step(1); });
+    tr.addEventListener('scroll', edge, { passive: true });
+    window.addEventListener('resize', edge);
+    window.addEventListener('load', edge);
+    edge();
+    tr.addEventListener('dragstart', function (e) { e.preventDefault(); });
+    tr.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }
+      else if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
+    });
+
+     
+    var down = false, moved = false, x0 = 0, l0 = 0;
+    tr.addEventListener('pointerdown', function (e) {
+      if (e.pointerType !== 'mouse' || e.button !== 0) return;
+      down = true; moved = false; x0 = e.clientX; l0 = tr.scrollLeft;
+    });
+    window.addEventListener('pointermove', function (e) {
+      if (!down) return;
+      var dx = e.clientX - x0;
+      if (!moved && Math.abs(dx) > 5) { moved = true; tr.style.scrollSnapType = 'none'; tr.style.cursor = 'grabbing'; }
+      if (moved) tr.scrollLeft = l0 - dx;
+    });
+    function end() {
+      if (!down) return;
+      down = false;
+      tr.style.scrollSnapType = '';
+      tr.style.cursor = '';
+    }
+    window.addEventListener('pointerup', end);
+    window.addEventListener('pointercancel', end);
+    tr.addEventListener('click', function (e) {
+      if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; }
+    }, true);
+  }
+
+  function initAll() { [].slice.call(document.querySelectorAll('[data-gal]')).forEach(initGal); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initAll);
+  else initAll();
+})();
+</script>
+
 ]]></content:encoded>
     </item>
     <item>
@@ -30500,7 +30505,7 @@ My work includes Writing scripts, making videos and other digital content for to
       <link>http://localhost:1313/wiki/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/wiki/</guid>
-      <description>&lt;p&gt;&lt;strong&gt;Playground / digital garden / wiki - raw notes, side projects, etc.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;pages--projects&#34;&gt;Pages &amp;amp; Projects&lt;/h3&gt;&#xA;&lt;div class=&#34;wiki-grid&#34;&gt;&#xA;  &lt;a href=&#34;https://www.libib.com/u/learningwala&#34; class=&#34;wiki-card&#34;&gt;&#xA;    &lt;h3&gt;Book collection at home&lt;/h3&gt;&#xA;    &lt;p&gt;I use libib to catalog all my books at home.&lt;/p&gt;&#xA;  &lt;/a&gt;&#xA;  &lt;a href=&#34;http://localhost:1313/wiki/sketchbook/&#34; class=&#34;wiki-card&#34;&gt;&#xA;    &lt;h3&gt;Sketch Book&lt;/h3&gt;&#xA;    &lt;p&gt;Collection of my doodles, sketching, painting and handwritten notes.&lt;/p&gt;&#xA;  &lt;/a&gt;&#xA;  &lt;a href=&#34;http://localhost:1313/wiki/littlethings/&#34; class=&#34;wiki-card&#34;&gt;&#xA;    &lt;h3&gt;Little things I love&lt;/h3&gt;&#xA;    &lt;p&gt;A collection of small joys and inspirations.&lt;/p&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/div&gt;&#xA;&lt;h3 id=&#34;raw-notes&#34;&gt;Raw Notes&lt;/h3&gt;&#xA;&lt;div class=&#34;wiki-grid&#34;&gt;&#xA;  &lt;a href=&#34;http://simp.ly/p/x3bLyC&#34; class=&#34;wiki-card&#34;&gt;&#xA;    &lt;h3&gt;Simple Note Collection&lt;/h3&gt;&#xA;    &lt;p&gt;I use an app called &#39;Simple Note&#39; to write notes on my mobile + laptop. A collection of raw notes which might become blog posts someday, or may be not. They are good as it is.&lt;/p&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/div&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;Playground / digital garden / wiki - raw notes, side projects, etc.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;pages--projects&#34;&gt;Pages &amp;amp; Projects&lt;/h3&gt;&#xA;&lt;div class=&#34;wiki-grid&#34;&gt;&#xA;  &lt;a href=&#34;https://www.libib.com/u/learningwala&#34; class=&#34;wiki-card&#34;&gt;&#xA;    &lt;h3&gt;Book collection at home&lt;/h3&gt;&#xA;    &lt;p&gt;I use libib to catalog all my books at home.&lt;/p&gt;&#xA;  &lt;/a&gt;&#xA;  &lt;a href=&#34;http://localhost:1313/wiki/sketchbook/&#34; class=&#34;wiki-card&#34;&gt;&#xA;    &lt;h3&gt;Sketch Book&lt;/h3&gt;&#xA;    &lt;p&gt;Collection of my doodles, sketching, painting and handwritten notes.&lt;/p&gt;&#xA;  &lt;/a&gt;&#xA;  &lt;a href=&#34;http://localhost:1313/wiki/littlethings/&#34; class=&#34;wiki-card&#34;&gt;&#xA;    &lt;h3&gt;Little things I love&lt;/h3&gt;&#xA;    &lt;p&gt;A collection of small joys and inspirations.&lt;/p&gt;&#xA;  &lt;/a&gt;&#xA;  &lt;a href=&#34;http://localhost:1313/food.html&#34; class=&#34;wiki-card&#34;&gt;&#xA;    &lt;h3&gt;Food in Ahemdabad&lt;/h3&gt;&#xA;    &lt;p&gt;A collection of safe affordable food places&lt;/p&gt;&#xA;  &lt;/a&gt;&#xA;  &lt;a href=&#34;http://localhost:1313/worklog.html&#34; class=&#34;wiki-card&#34;&gt;&#xA;    &lt;h3&gt;Work log&lt;/h3&gt;&#xA;    &lt;p&gt;log of workshop and other facilitation work (it is not upto date. last updated on March 2026)&lt;/p&gt;&#xA;  &lt;/a&gt;&#xA;&lt;a href=&#34;http://localhost:1313/mihir-cv-2026.html&#34; class=&#34;wiki-card&#34;&gt;&#xA;    &lt;h3&gt;Mihir CV Feb 2026&lt;/h3&gt;&#xA;    &lt;p&gt;HTML CV - not upto date&lt;/p&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/div&gt;</description>
       <content:encoded><![CDATA[<p><strong>Playground / digital garden / wiki - raw notes, side projects, etc.</strong></p>
 <h3 id="pages--projects">Pages &amp; Projects</h3>
 <div class="wiki-grid">
@@ -30515,6 +30520,18 @@ My work includes Writing scripts, making videos and other digital content for to
   <a href="/wiki/littlethings/" class="wiki-card">
     <h3>Little things I love</h3>
     <p>A collection of small joys and inspirations.</p>
+  </a>
+  <a href="/food.html" class="wiki-card">
+    <h3>Food in Ahemdabad</h3>
+    <p>A collection of safe affordable food places</p>
+  </a>
+  <a href="/worklog.html" class="wiki-card">
+    <h3>Work log</h3>
+    <p>log of workshop and other facilitation work (it is not upto date. last updated on March 2026)</p>
+  </a>
+<a href="/mihir-cv-2026.html" class="wiki-card">
+    <h3>Mihir CV Feb 2026</h3>
+    <p>HTML CV - not upto date</p>
   </a>
 </div>
 <h3 id="raw-notes">Raw Notes</h3>

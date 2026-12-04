@@ -1,0 +1,2 @@
+{{- $id := printf "sn-%d" .Ordinal -}}
+<input type="checkbox" id="{{ $id }}" class="sn-toggle"><label for="{{ $id }}" class="sn-ref"></label><span class="sidenote"{{ with .Get "lang" }} lang="{{ . }}"{{ end }}>{{ .Inner | markdownify }}</span>
