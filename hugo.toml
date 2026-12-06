@@ -114,10 +114,17 @@ url = "/blog/"
 weight = 2
 
 [[menu.main]]
+name = "Notes"
+identifier = "Notes"
+url = "/notes/"
+weight = 3
+
+
+[[menu.main]]
 name = "Wiki"
 identifier = "wiki"
 url = "/wiki/"
-weight = 3
+weight = 4
 
 [taxonomies]
   tag = "tags"

@@ -1,0 +1,3 @@
+{{- /* Save as layouts/shortcodes/marginleft.html.
+       Use inside a paragraph: {{< marginleft by="Name, role" >}}Quote or aside{{< /marginleft >}} */ -}}
+<span class="margin-left">{{ .Inner | markdownify }}{{ with .Get "by" }}<span class="margin-by">{{ . | markdownify }}</span>{{ end }}</span>

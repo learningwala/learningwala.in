@@ -3,6 +3,7 @@ title: "Philosophy"
 menu:
 weight:
 ptoc: true
+layout : "Page"
 ---
 
 **Note :** *This page is live thesis, it is long read, Take time, come again. No hurry*

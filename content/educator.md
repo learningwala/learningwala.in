@@ -3,6 +3,7 @@ title: "Educator"
 menu:
 weight:
 ptoc: true
+layout : "Page"
 ---
 
 

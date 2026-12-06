@@ -146,7 +146,7 @@
       
         
           <li class="menu-item">
-            <a href="/wiki/">Wiki</a>
+            <a href="/notes/">Notes</a>
           </li>
         
       
@@ -156,34 +156,25 @@
           </li>
         
       
+        
+          <li class="menu-item">
+            <a href="/wiki/">Wiki</a>
+          </li>
+        
+      
       <li class="menu-item menu-search">
   <pagefind-modal-trigger compact hide-shortcut></pagefind-modal-trigger>
 </li>
     </ul>
   </nav>
 </header><main id="main-content">
-
-
-  <h1>What is in the name?</h1>
-
-  
-  
-    <p class="byline">
-      <time datetime='2026-11-22' pubdate>
-        2026-11-22
-      </time>
-       · Mihir Pathak
-    </p>
-  
-
-
-
 <article class="post">
-  
-  
 
+  <header class="post-head">
+    <time class="post-head-date" datetime="2026-11-22">November 22, 2026</time>
+    <h1 class="post-head-title">What is in the name?</h1>
+  </header>
 
-  
   <div class="post-content">
     <blockquote>
 <p>This post is inspired by prompt (pirated) from <a href="https://blr.indiewebclub.org/">indie web blr meetup</a>.</p>
@@ -215,28 +206,40 @@ It is very very funny to read my thoughts from decade ago. I was inspired by nam
 
   </div>
 
-  <footer class="post-footer">
-    
-    <a href="/" class="return-link">← Return to the main page</a>
+  
+  <footer class="post-tags">
+    <ul class="tag-list">
+      
+      <li><a class="tag" href="/tags/blog/">Blog</a></li>
+      
+      <li><a class="tag" href="/tags/personal/">Personal</a></li>
+      
+      <li><a class="tag" href="/tags/website-name/">Website-Name</a></li>
+      
+    </ul>
   </footer>
-</article>
-
-
-  <p>
-    
-      <a class="blog-tags" href="/tags/blog/">#blog</a>
-    
-      <a class="blog-tags" href="/tags/personal/">#personal</a>
-    
-      <a class="blog-tags" href="/tags/website-name/">#website-name</a>
-    
-  </p>
-
-
-
   
 
+</article>
 
+<style>
+.post-content hr {
+  border: 0 !important;
+  background: none !important;
+  height: auto;
+  margin: 2.5rem 0;
+  overflow: visible;
+  text-align: center;
+}
+
+.post-content hr::after {
+  content: "***";
+  display: block;
+  font-size: 1.6rem;
+  line-height: 1;
+  opacity: 0.7;
+}
+</style>
 
   </main>
 

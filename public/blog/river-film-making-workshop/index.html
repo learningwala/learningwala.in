@@ -61,7 +61,7 @@
 <meta itemprop="name" content="River Film Making Workshop">
 <meta itemprop="description" content="River film making workshop with sakha group"><meta itemprop="datePublished" content="2025-05-25T00:00:00+00:00" />
 <meta itemprop="dateModified" content="2025-05-25T00:00:00+00:00" />
-<meta itemprop="wordCount" content="386">
+<meta itemprop="wordCount" content="381">
 
 <meta itemprop="image" content="http://localhost:1313/images/social_card_bg_hu_44482b6a0e52ccff.webp"/>
 
@@ -146,7 +146,7 @@
       
         
           <li class="menu-item">
-            <a href="/wiki/">Wiki</a>
+            <a href="/notes/">Notes</a>
           </li>
         
       
@@ -156,34 +156,25 @@
           </li>
         
       
+        
+          <li class="menu-item">
+            <a href="/wiki/">Wiki</a>
+          </li>
+        
+      
       <li class="menu-item menu-search">
   <pagefind-modal-trigger compact hide-shortcut></pagefind-modal-trigger>
 </li>
     </ul>
   </nav>
 </header><main id="main-content">
-
-
-  <h1>River Film Making Workshop</h1>
-
-  
-  
-    <p class="byline">
-      <time datetime='2025-05-25' pubdate>
-        2025-05-25
-      </time>
-       · Mihir Pathak
-    </p>
-  
-
-
-
 <article class="post">
-  
-  
 
+  <header class="post-head">
+    <time class="post-head-date" datetime="2025-05-25">May 25, 2025</time>
+    <h1 class="post-head-title">River Film Making Workshop</h1>
+  </header>
 
-  
   <div class="post-content">
     <h3 id="inspiration-is-a-beautiful-cycle">Inspiration is a Beautiful Cycle</h3>
 <p>Note by Janantik Shukla</p>
@@ -195,7 +186,6 @@
 <p>Out of those four, they managed to shoot and edit two films. While the films are still in the first-cut stage, I’ll share them once they’re ready.</p>
 <p>Super proud of the Sakha Fellows!</p>
 <p>Thanks Mihir Pathak for wonderful opportunity.</p>
-<p>#Rang_Films #filmmaking #storytelling #workshop #shortfilm</p>
 <div class="img-grid">
   
 
@@ -350,31 +340,42 @@
 .img-grid {
   display: grid;
   gap: 1rem;
-  grid-template-columns: 1fr;  
-  margin-bottom: 2rem;
+  grid-template-columns: 1fr;           
+  align-items: start;
+  margin: 2rem 0;
 }
 
 @media (min-width: 600px) {
   .img-grid {
-    grid-template-columns: repeat(2, 1fr);  
+    grid-template-columns: repeat(2, 1fr);   
   }
 }
 
-@media (min-width: 1024px) {
-  .img-grid {
-    grid-template-columns: repeat(3, 1fr);  
-  }
-}
+ 
 
 .img-grid figure {
   margin: 0;
+  padding: 0;
+  height: auto !important;
+  border: 0;
+  box-shadow: none;
+  background: none;
 }
 
-.img-grid img {
+.img-grid figure img,
+.img-grid > img,
+.img-grid p img {
   width: 100%;
-  height: auto;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;       
   border-radius: 8px;
   display: block;
+}
+
+.img-grid p {
+  margin: 0;                
 }
 
 .img-grid figcaption {
@@ -384,19 +385,18 @@
   margin-top: 0.3rem;
 }
 </style>
-
 <hr>
-<p>Note by Mihir Pathak</p>
+<p><strong>Note by Mihir Pathak</strong></p>
 <p>We set out to explore our river — its deep connection with life, its biodiversity, and the rich socio-cultural stories that flow alongside it.</p>
 <p>Taking baby steps, we began this journey through the powerful medium of film making. With the amazing Janantik Shukla guiding us, we discovered new ways of seeing and storytelling.</p>
 <p>Film Making Workshop | 23rd to 25th May 2025</p>
 <hr>
-<p>Note by Suraj Kori</p>
+<p><strong>Note by Suraj Kori</strong></p>
 <p>The Sakha Fellowship volunteer group successfully hosted an inspiring 3-day Filmmaking Workshop, engaging 25 enthusiastic students from high school and college. Led by Janantik Shukla, the workshop began with an exciting day in Vadodara, followed by a two-day residential camp near the serene Narmada River.</p>
 <p>We extend our heartfelt gratitude to our incredible mentors - Ashish Bhangaokar, Rameshwari Gajjar, and Mihir Pathak - whose guidance made this journey truly transformative.</p>
 <p>From scripting and shooting to editing and storytelling, the workshop was a perfect blend of learning and fun, sparking creativity and collaboration among all participants.</p>
 <p>Thank you to everyone who made this experience unforgettable!</p>
-<p>Saurabh Raval Nidhi Pal Aniruddha Parasram</p>
+<p>Saurabh Raval, Nidhi Pal, Aniruddha Parasram</p>
 <blockquote
 	class="instagram-media"
 	data-instgrm-captioned
@@ -631,26 +631,38 @@
 
   </div>
 
-  <footer class="post-footer">
-    
-    <a href="/" class="return-link">← Return to the main page</a>
+  
+  <footer class="post-tags">
+    <ul class="tag-list">
+      
+      <li><a class="tag" href="/tags/blog/">Blog</a></li>
+      
+      <li><a class="tag" href="/tags/field-note/">Field-Note</a></li>
+      
+    </ul>
   </footer>
-</article>
-
-
-  <p>
-    
-      <a class="blog-tags" href="/tags/blog/">#blog</a>
-    
-      <a class="blog-tags" href="/tags/field-note/">#field-note</a>
-    
-  </p>
-
-
-
   
 
+</article>
 
+<style>
+.post-content hr {
+  border: 0 !important;
+  background: none !important;
+  height: auto;
+  margin: 2.5rem 0;
+  overflow: visible;
+  text-align: center;
+}
+
+.post-content hr::after {
+  content: "***";
+  display: block;
+  font-size: 1.6rem;
+  line-height: 1;
+  opacity: 0.7;
+}
+</style>
 
   </main>
 

@@ -1,8 +1,9 @@
 ---
 title: "Wiki"
+layout : "Page"
 ---
 
-**Playground / digital garden / wiki - raw notes, side projects, etc.**
+**Playground  - raw notes, side projects, etc.**
 
 ### Pages & Projects
 

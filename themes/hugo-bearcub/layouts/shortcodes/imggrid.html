@@ -6,42 +6,52 @@
 .img-grid {
   display: grid;
   gap: 1rem;
-  grid-template-columns: 1fr; /* Default: 1 column */
-  margin-bottom: 2rem;
+  grid-template-columns: 1fr;          /* Phones: 1 column */
+  align-items: start;
+  margin: 2rem 0;
 }
 
 @media (min-width: 600px) {
   .img-grid {
-    grid-template-columns: repeat(2, 1fr); /* Tablets: 2 columns */
+    grid-template-columns: repeat(2, 1fr);  /* Tablets and desktops: 2 columns */
   }
 }
 
-@media (min-width: 1024px) {
-  .img-grid {
-    grid-template-columns: repeat(3, 1fr); /* Desktops: 3 columns */
-  }
+/* Optional: 3 columns only on very wide screens (needs a wide content column)
+@media (min-width: 1400px) {
+  .img-grid { grid-template-columns: repeat(3, 1fr); }
 }
+*/
 
 .img-grid figure {
   margin: 0;
+  padding: 0;
+  height: auto !important;
+  border: 0;
+  box-shadow: none;
+  background: none;
 }
 
-/* zoom images inside the grid: no extra gaps above and below */
-.img-grid .gal-solo {
-  margin: 0;
-}
-
-.img-grid img {
+.img-grid figure img,
+.img-grid > img,
+.img-grid p img {
   width: 100%;
-  height: auto;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;      /* fills the frame; use "contain" to avoid any cropping */
   border-radius: 8px;
   display: block;
+}
+
+.img-grid p {
+  margin: 0;               /* markdown can wrap images in <p> */
 }
 
 .img-grid figcaption {
   font-size: 0.9rem;
   text-align: center;
-  color: var(--blockquote-color, #555);
-  margin: 0.3rem 0 0;
+  color: #555;
+  margin-top: 0.3rem;
 }
 </style>

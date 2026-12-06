@@ -2,6 +2,7 @@
 title: "Now"
 menu: "main"
 weight: 4
+layout : "Page"
 ---
 
 * I live in Ahmedabad, India with my partner [Nidhi](https://www.instagram.com/nidhi_pal16/). 

@@ -1,0 +1,8 @@
+{{/* Post header. Save as layouts/partials/post-head.html and call: {{ partial "post-head.html" . }}
+     Date above the title. Subtitle / description are not shown. */}}
+<header class="post-head">
+  {{ if not .Date.IsZero }}
+  <time class="post-head-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+  {{ end }}
+  <h1 class="post-head-title">{{ .Title }}</h1>
+</header>

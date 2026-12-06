@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="{{ site.LanguageCode | default "en" }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{ .Params.name | default site.Title }}{{ with .Params.tagline }} · {{ . }}{{ end }}</title>
+<meta name="description" content="{{ .Params.tagline }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#3a3732; --body:#5a564f; --soft:#9a948a; --accent:#5f8a6b; --paper:#fbfaf6;
+  --display:'Alegreya',Georgia,'Times New Roman',serif;
+  --text:'Alegreya',Georgia,'Times New Roman',serif;
+}
+*{box-sizing:border-box}
+html{min-height:100%;background:var(--paper)}
+html,body{margin:0;color:var(--ink)}
+body{min-height:100svh;display:flex;align-items:center;justify-content:center;
+  padding:max(24px,env(safe-area-inset-top)) clamp(16px,4vw,48px) max(24px,env(safe-area-inset-bottom));
+  background:radial-gradient(ellipse 80% 70% at 62% 48%,#fff 0%,var(--paper) 55%,#f4f2ea 100%) fixed;
+  font-family:var(--text);-webkit-tap-highlight-color:transparent}
+#peek{position:absolute;opacity:0;pointer-events:none}
+
+/* ---- layout: text on the left, picture on the right ---- */
+.wrap{width:100%;max-width:1240px;display:grid;gap:clamp(20px,4vw,56px);align-items:center;
+  grid-template-columns:minmax(17rem,24rem) minmax(0,1fr);
+  grid-template-areas:"intro stage" "close stage"}
+.intro{grid-area:intro;align-self:end}
+.close{grid-area:close;align-self:start}
+.stagecol{grid-area:stage;display:flex;flex-direction:column;align-items:center}
+
+/* ---- words ---- */
+.hi{margin:0 0 .1em;font:italic 400 clamp(1.2rem,2.8vw,1.45rem)/1.2 var(--display);color:var(--soft)}
+h1{margin:0;font:500 clamp(2.6rem,6.4vw,3.9rem)/1.02 var(--display);letter-spacing:-.01em;color:var(--ink)}
+.rule{display:block;width:44px;height:1.5px;margin:18px 0 20px;background:var(--accent);opacity:.7;border:0}
+.bio{color:var(--body);font-size:clamp(1.08rem,2.7vw,1.2rem);line-height:1.7}
+.bio p{margin:0 0 1em}
+.bio p:first-child{font:italic 400 clamp(1.4rem,3.7vw,1.7rem)/1.35 var(--display);color:var(--ink)}
+.bio a{color:var(--accent);text-decoration:underline dotted;text-decoration-thickness:1px;text-underline-offset:.24em;transition:color .3s}
+.bio a:hover,.bio a:focus-visible{color:var(--ink);text-decoration-style:solid}
+.welcome{margin:.4em 0 1.3em;font:italic 400 1.25rem/1.5 var(--display);color:var(--soft)}
+.enter{display:inline-flex;align-items:center;gap:.7em;padding:.8em 1.7em;border:1px solid var(--accent);border-radius:99px;
+  color:var(--ink);text-decoration:none;font:500 1.1rem/1 var(--text);letter-spacing:.06em;
+  transition:background .4s ease,color .4s ease,box-shadow .4s ease}
+.enter span{display:inline-block;transition:transform .4s ease}
+.enter:hover,.enter:focus-visible{background:var(--accent);color:#fff;box-shadow:0 6px 18px -8px rgba(60,100,70,.5);outline:none}
+.enter:hover span,.enter:focus-visible span{transform:translateX(5px)}
+
+/* ---- objects floating on the page ---- */
+.stage{position:relative;width:min(100%,calc((100svh - 90px) * var(--w) / var(--h)),820px);aspect-ratio:var(--w) / var(--h)}
+.stage img{position:absolute;inset:0;width:100%;height:100%;display:block;
+  filter:drop-shadow(0 10px 14px rgba(70,60,45,.16)) drop-shadow(0 2px 3px rgba(70,60,45,.10))}
+svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+svg a{cursor:pointer;outline:none}
+.hit{fill:rgba(95,138,107,0);stroke:rgba(95,138,107,0);stroke-width:2;stroke-dasharray:6 7;
+  vector-effect:non-scaling-stroke;stroke-linejoin:round;transition:fill .5s ease,stroke .5s ease}
+a:hover .hit,a:focus-visible .hit{fill:rgba(95,138,107,.12);stroke:rgba(95,138,107,.85)}
+.lbl{font:italic 500 50px var(--display);fill:var(--ink);text-anchor:middle;dominant-baseline:middle;letter-spacing:.01em;
+  stroke:var(--paper);stroke-width:9px;paint-order:stroke;stroke-linejoin:round;
+  opacity:0;transform:translateY(8px);transition:opacity .5s ease,transform .5s ease;pointer-events:none}
+a:hover .lbl,a:focus-visible .lbl,#peek:checked ~ .wrap .lbl{opacity:1;transform:none}
+.dot{fill:var(--paper);stroke:var(--accent);stroke-width:3;opacity:0;transition:opacity .4s;pointer-events:none}
+@media (hover:none){.dot{opacity:.8}}
+a:hover .dot,a:focus-visible .dot,#peek:checked ~ .wrap .dot{opacity:0}
+
+.hint{margin-top:12px;text-align:center;font:italic 400 1.1rem/1.4 var(--display);color:var(--soft)}
+.hint label{cursor:pointer;color:var(--accent);border-bottom:1px dotted currentColor;margin-left:.3em}
+#peek:focus-visible ~ .wrap .hint label{outline:2px solid var(--accent);outline-offset:3px}
+
+/* ---- slow, quiet motion ---- */
+@media (prefers-reduced-motion:no-preference){
+  .intro,.close,.stage img,.hint{animation:fade 1.6s ease both}
+  .intro{animation-delay:.1s} .stage img{animation-delay:.35s;animation-duration:2s}
+  .close{animation-delay:.9s} .hint{animation-delay:1.1s}
+  .lbl{animation:peek 4.2s ease backwards;animation-delay:calc(var(--i) * .22s + 1.8s)}
+  @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  @keyframes peek{0%{opacity:0;transform:translateY(8px)}16%,72%{opacity:1;transform:none}100%{opacity:0;transform:translateY(8px)}}
+}
+
+/* ---- phones and tablets: stack ---- */
+@media (max-width:899px){
+  body{align-items:flex-start}
+  .wrap{grid-template-columns:minmax(0,1fr);grid-template-areas:"intro" "stage" "close";gap:18px;text-align:center}
+  .intro,.close{align-self:auto}
+  .rule{margin-left:auto;margin-right:auto}
+  .stage{width:min(100%,640px)}
+  .bio{max-width:34rem;margin:0 auto}
+  .close{padding-bottom:10px}
+}
+</style>
+</head>
+<body>
+<input type="checkbox" id="peek" aria-label="Show all labels">
+
+<div class="wrap">
+  <section class="intro">
+    {{ with .Params.greeting }}<p class="hi">{{ . }}</p>{{ end }}
+    <h1>{{ .Params.name | default site.Title }}</h1>
+    <hr class="rule">
+    <div class="bio">{{ .Content }}</div>
+  </section>
+
+  <div class="stagecol">
+    <main class="stage" style="--w:{{ .Params.grid_w | default 1200 }};--h:{{ .Params.grid_h | default 1034 }}">
+      <img src="{{ .Params.image | relURL }}"
+           {{ with .Params.image_large }}srcset="{{ $.Params.image | relURL }} 900w, {{ . | relURL }} 1600w" sizes="(max-width:899px) 100vw, 820px"{{ end }}
+           alt="{{ .Params.alt }}">
+      <svg viewBox="0 0 {{ .Params.grid_w | default 1200 }} {{ .Params.grid_h | default 1034 }}" aria-label="Interactive map of my work">
+        {{- range $i, $h := .Params.hotspots }}
+        {{- $g := index hugo.Data.hotspots $h.object }}
+        {{- if $g }}
+        <a href="{{ $h.page | relURL }}" aria-label="{{ $h.label }}" style="--i:{{ $i }}">
+          {{- with $g.circle }}
+          <circle class="hit" cx="{{ index . 0 }}" cy="{{ index . 1 }}" r="{{ index . 2 }}"/>
+          {{- else }}
+          <polygon class="hit" points="{{ $g.points }}"/>
+          {{- end }}
+          <circle class="dot" cx="{{ index $g.pos 0 }}" cy="{{ index $g.pos 1 }}" r="9"/>
+          <text class="lbl" x="{{ index $g.pos 0 }}" y="{{ index $g.pos 1 }}">{{ $h.label }}</text>
+        </a>
+        {{- end }}
+        {{- end }}
+      </svg>
+    </main>
+    <p class="hint">{{ with .Params.hint }}{{ . }} ·{{ end }} <label for="peek">show all labels</label></p>
+  </div>
+
+  <section class="close">
+    {{ with .Params.welcome }}<p class="welcome">{{ . }}</p>{{ end }}
+    {{ with .Params.enter }}<a class="enter" href="{{ .page | relURL }}">{{ .label }} <span aria-hidden="true">→</span></a>{{ end }}
+  </section>
+</div>
+</body>
+</html>

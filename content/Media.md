@@ -2,6 +2,7 @@
 title: "Media"
 menu: 
 weight: 4
+layout : "Page"
 ---
 
 ### Media coverage about my work

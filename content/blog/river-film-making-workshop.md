@@ -10,7 +10,7 @@ tags = ["Blog", "Field Note"]
 
 Note by Janantik Shukla
 
----
+***
 
 101: 3-Day Mobile Filmmaking Workshop with Sakha Fellows at Vadodara and Nareshwar.
 
@@ -26,9 +26,6 @@ Super proud of the Sakha Fellows!
 
 Thanks Mihir Pathak for wonderful opportunity. 
 
-#Rang_Films #filmmaking #storytelling #workshop #shortfilm
-
-
 {{< imggrid >}}
 {{< img src="/river-film-making-workshop/filmmaking1.png">}}
 {{< img src="/river-film-making-workshop/filmmaking2.png">}}
@@ -39,7 +36,7 @@ Thanks Mihir Pathak for wonderful opportunity.
 
 ---
 
-Note by Mihir Pathak 
+**Note by Mihir Pathak**
 
 We set out to explore our river — its deep connection with life, its biodiversity, and the rich socio-cultural stories that flow alongside it.
 
@@ -49,7 +46,7 @@ Film Making Workshop | 23rd to 25th May 2025
 
 ----
 
-Note by Suraj Kori
+**Note by Suraj Kori**
 
 The Sakha Fellowship volunteer group successfully hosted an inspiring 3-day Filmmaking Workshop, engaging 25 enthusiastic students from high school and college. Led by Janantik Shukla, the workshop began with an exciting day in Vadodara, followed by a two-day residential camp near the serene Narmada River.
 
@@ -59,6 +56,6 @@ From scripting and shooting to editing and storytelling, the workshop was a perf
 
 Thank you to everyone who made this experience unforgettable!
 
-Saurabh Raval Nidhi Pal Aniruddha Parasram
+Saurabh Raval, Nidhi Pal, Aniruddha Parasram
 
 {{< instagram DKgY-Kpx8Vy >}}

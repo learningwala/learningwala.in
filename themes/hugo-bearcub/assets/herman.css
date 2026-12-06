@@ -1,20 +1,24 @@
-@import 'https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+Devanagari:wght@400;600&family=Noto+Serif+Gujarati:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans+Gujarati:wght@400;600&family=JetBrains+Mono:wght@400;500&display=swap';
+@import 'https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+Devanagari:wght@400;600&family=Noto+Serif+Gujarati:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans+Gujarati:wght@400;600&family=Courier+Prime:wght@400;700&family=JetBrains+Mono:wght@400;500&display=swap';
 
 /* =========================================================
-   LORA EDITORIAL SYSTEM — Calm, breathing reading spec
-   Display + Body : Lora
-   UI / Chrome    : Source Sans 3
+   ALEGREYA EDITORIAL SYSTEM — Book-like, calm reading spec
+   Display + Body : Alegreya, medium (500) as the regular weight
+   UI / Notes     : Source Sans 3  (menus, captions, sidenotes, small print)
+   Print labels   : Courier Prime  (typewriter labels on taped prints)
    Meta / Code    : JetBrains Mono
    Indic          : Noto Serif Devanagari / Gujarati
    Drop cap       : Removed for clarity and breathability
 
    Reading constraints
    - Base: 17px (phones) → 19px (laptop) → 20px (large monitors)
-   - Prose bump: +6% on paragraphs (Option C) → ~20–21px
-   - Measure: 32 × base size, so the column grows with the type and
-     stays ≈ 58–62 characters per line on every screen
-     (≈ 544px phones/tablets · 608px laptops · 640px large monitors)
-   - Line-height: 1.68 body, 1.22 headings
+   - Prose bump: +12% on paragraphs and list items (Alegreya has a modest
+     x-height) → ≈ 19px phones · 21px laptops · 22px large monitors
+   - Measure: 26 × base size, so the column grows with the type and
+     stays ≈ 55–60 characters per line on every screen
+     (≈ 442px phones/tablets · 494px laptops · 520px large monitors)
+   - Weights: 500 body · 700 bold and headings (a clear step apart)
+   - Figures: old-style in running text, lining in headings, tables, notes
+   - Line-height: 1.6 body, 1.22 headings
    - Scale: minor third (1.2), with H1 clamped independently
    - Left-aligned, no forced justification, no auto-hyphenation
 
@@ -35,12 +39,15 @@
      Tied to the font size: bigger type gets a proportionally wider column,
      so characters-per-line stays constant. On narrow screens the column is
      simply limited by the viewport (body max-width + side padding). */
-  --measure: 32;
+  --measure: 26;
   --width: calc(var(--fs-base) * var(--measure));
 
   /* --- ROLE-BOUND FAMILIES --- */
-  --font-display:  'Lora', 'Noto Serif Devanagari', 'Noto Serif Gujarati', Georgia, serif;
-  --font-body:     'Lora', 'Noto Serif Devanagari', 'Noto Serif Gujarati', Georgia, serif;
+  /* Licensed fonts (Register*, New Transport, Advocat, Berkeley Mono): self-host them,
+     then put their family names first in these stacks. The free fonts stay as fallback. */
+  --font-display:  'Alegreya', 'Noto Serif Devanagari', 'Noto Serif Gujarati', Georgia, serif;
+  --font-body:     'Alegreya', 'Noto Serif Devanagari', 'Noto Serif Gujarati', Georgia, serif;
+  --font-note:     'Courier Prime', 'Noto Serif Devanagari', 'Noto Serif Gujarati', 'Courier New', monospace;
   --font-ui:       'Source Sans 3', 'Noto Sans Devanagari', 'Noto Sans Gujarati', system-ui, sans-serif;
   --font-meta:     'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
   --font-indic:    'Noto Serif Devanagari', 'Noto Serif Gujarati', serif;
@@ -54,7 +61,7 @@
   --font-brand-name: var(--font-display);
 
   --font-weight-main: 400;
-  --font-weight-secondary: 400;
+  --font-weight-secondary: 450;   /* medium is the regular weight: darker text colour on the page */
 
   /* --- MODULAR SCALE — fluid base, minor third --- */
   --fs-base:  clamp(1.0625rem, 1.0rem + 0.25vw, 1.25rem);    /* 17px phones → 19px @1200 → 20px @1600+ */
@@ -69,10 +76,10 @@
   --fs-code: 0.875rem;
 
   /* Prose bump — Option C */
-  --prose-scale: 1.06;
+  --prose-scale: 1.12;
 
   /* Reading rhythm */
-  --lh-body: 1.68;
+  --lh-body: 1.6;
   --lh-head: 1.22;
   --space-p: 1.45rem;
 
@@ -183,7 +190,7 @@ body {
 
 ::selection { background: color-mix(in srgb, var(--accent-blue) 24%, transparent); color: inherit; }
 
-/* Indic override — optical balance with Lora */
+/* Indic override — optical balance with Alegreya */
 :lang(hi), :lang(gu) {
   font-family: var(--font-indic) !important;
   font-size: 1.02em;
@@ -194,12 +201,13 @@ body {
   font-family: var(--font-indic) !important;
 }
 
-strong, b { font-weight: 600; }
+strong, b { font-weight: 700; }
 
-/* --- Headings: Lora, quiet editorial scale --- */
+/* --- Headings: Alegreya bold, quiet editorial scale --- */
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-display);
-  font-weight: 600;
+  font-weight: 700;
+  font-variant-numeric: lining-nums proportional-nums;
   color: var(--heading-color);
   line-height: var(--lh-head);
   letter-spacing: -0.01em;
@@ -209,17 +217,17 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 h1 {
-  font-size: clamp(1.65rem, 1.35rem + 1.1vw, 2.15rem);
-  font-weight: 700;
-  line-height: 1.16;
-  letter-spacing: -0.02em;
+  font-size: calc(var(--fs-0) * 1.45);
+  font-weight: 500;
+  line-height: 1.22;
+  letter-spacing: -0.012em;
   margin-top: 0.6rem;
   margin-bottom: 1.25rem;
 }
 
 h2 { font-size: calc(var(--fs-1) * 1.14); margin-top: 2.6rem;  letter-spacing: -0.015em; }
 h3 { font-size: calc(var(--fs-0) * 1.2);  margin-top: 2rem;    letter-spacing: -0.008em; }
-h4 { font-size: calc(var(--fs-0) * 1.08); margin-top: 1.65rem; font-style: italic; font-weight: 600; }
+h4 { font-size: calc(var(--fs-0) * 1.08); margin-top: 1.65rem; font-style: italic; font-weight: 700; }
 
 h5, h6 {
   font-family: var(--font-ui);
@@ -246,7 +254,9 @@ main > p,
 .abstract li,
 .article li,
 main > ul > li,
-main > ol > li {
+main > ol > li,
+:where(main, article, content, .e-content) p:not(blockquote p),
+:where(main, article, content, .e-content) li {
   font-size: calc(var(--fs-0) * var(--prose-scale));
   line-height: var(--lh-body);
   font-optical-sizing: auto;
@@ -311,7 +321,7 @@ pre {
 }
 pre code { background: none; padding: 0; font-size: inherit; }
 
-/* --- Blockquote: Lora italic, thin blue rule --- */
+/* --- Blockquote: Alegreya italic, thin blue rule --- */
 blockquote {
   border-left: 2px solid var(--accent-blue);
   padding: 0.15rem 0 0.15rem 1.5rem;
@@ -411,7 +421,7 @@ figure.img-small img { border-radius: 12px; box-shadow: 0 8px 28px -14px rgba(0,
 .brand-en {
   font-family: var(--font-display);
   font-style: italic;
-  font-weight: 600;
+  font-weight: 700;
   font-size: var(--fs-1);
   letter-spacing: -0.01em;
 }
@@ -481,7 +491,7 @@ figure.img-small img { border-radius: 12px; box-shadow: 0 8px 28px -14px rgba(0,
   margin: 0;
   font-family: var(--font-display);
   font-size: var(--fs-2);
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: -0.015em;
   color: var(--heading-color);
 }
@@ -510,7 +520,7 @@ figure.img-small img { border-radius: 12px; box-shadow: 0 8px 28px -14px rgba(0,
 .pill:hover { border-color: var(--heading-color); color: var(--heading-color); }
 .pill.active { background: var(--heading-color); color: var(--background-color); border-color: var(--heading-color); }
 
-/* Year & Month — ghosted Lora numerals + mono labels */
+/* Year & Month — ghosted Alegreya numerals + mono labels */
 .year-group { position: relative; margin: 0 0 3rem; }
 .year-head { position: absolute; top: 0; bottom: 0; right: calc(100% + 1.75rem); width: max-content; pointer-events: none; }
 .year-label {
@@ -569,7 +579,7 @@ figure.img-small img { border-radius: 12px; box-shadow: 0 8px 28px -14px rgba(0,
 .post-list .post-title {
   font-family: var(--font-display);
   font-size: var(--fs-1);
-  font-weight: 600;
+  font-weight: 700;
   color: var(--heading-color);
   text-decoration: none;
   border: none;
@@ -643,7 +653,7 @@ a.wk-card:focus-visible { outline: 2px dashed var(--heading-color); outline-offs
   display: block;
   padding: 0.45rem 0.25rem 0.6rem;
   text-align: center;
-  font: 600 var(--fs--1)/1.3 var(--font-display);
+  font: 400 var(--fs--1)/1.35 var(--font-note);
   letter-spacing: 0;
   text-wrap: balance;
 }
@@ -685,7 +695,7 @@ html:has(dialog.wkm[open]) { overflow: hidden; }
 .wkm-kick { margin: 0; font-family: var(--font-meta); font-size: var(--fs--2); line-height: 1.5; color: var(--blockquote-color); }
 .wkm-t {
   margin: 0.15rem 0 0.7rem;
-  font: 600 var(--fs-2)/1.2 var(--font-display);
+  font: 700 var(--fs-2)/1.2 var(--font-display);
   letter-spacing: -0.005em;
   color: var(--heading-color);
   text-wrap: balance;
@@ -775,7 +785,7 @@ html:has(dialog.wkm[open]) { overflow: hidden; }
 .ab-card:hover .ab-s0, .ab-card:focus-visible .ab-s0 { transform: translateY(-6px) rotate(0deg); }
 .ab-card:hover .ab-s1, .ab-card:focus-visible .ab-s1 { transform: translate(13%, -3%) rotate(8deg); }
 .ab-card:hover .ab-s2, .ab-card:focus-visible .ab-s2 { transform: translate(-13%, 1%) rotate(-9deg); }
-.ab-name { display: block; margin-top: 1.4rem; font: 600 var(--fs-0)/1.3 var(--font-display); color: var(--heading-color); text-wrap: balance; }
+.ab-name { display: block; margin-top: 1.4rem; font: 400 var(--fs--1)/1.35 var(--font-note); color: var(--heading-color); text-wrap: balance; }
 .ab-card:hover .ab-name { color: var(--link-color); }
 .ab-n { display: block; margin-top: 0.15rem; font: 500 var(--fs--2)/1.4 var(--font-meta); color: var(--nav-text); }
 .ab-home[hidden], .ab-album[hidden] { display: none; }
@@ -857,8 +867,8 @@ html:has(dialog.glb[open]), html:has(dialog.ab-box[open]) { overflow: hidden; }
 
 .abstract { text-wrap: pretty; }
 .abstract p { margin: 0 0 var(--space-p); text-align: left; hyphens: manual; -webkit-hyphens: manual; line-height: var(--lh-body); }
-.abstract h3 { margin: 2.5rem 0 0.9rem 0; font-family: var(--font-display); font-size: var(--fs-1); font-weight: 600; }
-.abstract strong { font-family: var(--font-display); font-weight: 600; color: var(--heading-color); }
+.abstract h3 { margin: 2.5rem 0 0.9rem 0; font-family: var(--font-display); font-size: var(--fs-1); font-weight: 700; }
+.abstract strong { font-family: var(--font-display); font-weight: 700; color: var(--heading-color); }
 .asterisks { text-align: center; margin: 2.5rem 0; color: var(--blockquote-color); letter-spacing: 0.4em; font-family: var(--font-meta); opacity: 0.5; }
 .abstract ol { padding-left: 1.4rem; margin: 1.5rem 0; }
 .abstract ol li { margin-bottom: 1rem; padding-left: 0.4rem; line-height: var(--lh-body); }
@@ -869,7 +879,7 @@ html:has(dialog.glb[open]), html:has(dialog.ab-box[open]) { overflow: hidden; }
 .post-content p { text-align: left; hyphens: manual; -webkit-hyphens: manual; text-wrap: pretty; }
 .post-footer { margin-top: 4rem; padding-top: 2rem; border-top: 1px dashed var(--soft-border); }
 .return-link { font-family: var(--font-meta); font-size: var(--fs--2); font-weight: 500; border-bottom: none !important; }
-.amp { font-family: var(--font-display); font-style: italic; font-weight: 400; }
+.amp { font-family: var(--font-display); font-style: italic; font-weight: 500; }
 
 /* =========================================================
    FOOTER — JetBrains Mono (metadata)
@@ -1047,7 +1057,7 @@ main h2 { scroll-margin-top: 4.5rem; }
   --pf-result-excerpt-font-size: var(--fs--1);
 }
 pagefind-modal input { font-family: var(--font-meta); font-weight: 500; }
-pagefind-modal .pf-result-title { font-family: var(--font-display); font-weight: 600; }
+pagefind-modal .pf-result-title { font-family: var(--font-display); font-weight: 700; }
 pagefind-modal mark { background: var(--nav-background); color: var(--accent-blue); padding: 0 3px; border-radius: 3px; }
 .menu-search pagefind-modal-trigger { --pf-border: transparent; --pf-background: transparent; --pf-hover: transparent; --pf-text: var(--nav-text); }
 
@@ -1286,7 +1296,7 @@ html:has(.ptoc) { scroll-padding-top: 4.5rem; }
 /* The note itself — hidden until tapped on small screens */
 .sidenote {
   display: none;
-  font-family: var(--font-ui);          /* Source Sans 3: clear at small sizes, clearly different from Lora */
+  font-family: var(--font-ui);          /* Source Sans 3: clear at small sizes, clearly different from Alegreya */
   font-size: var(--fs--1);              /* ≥15px, never smaller than UI text */
   font-weight: 400;
   font-style: normal;
@@ -1375,4 +1385,228 @@ sup a.footnote-ref, a.footnote-ref { text-decoration: none; padding: 0 0.1em; }
 
 @media print {
   .sidenote { display: block !important; float: none !important; margin: 0.4rem 0 0.6rem 1rem !important; }
+}
+
+
+/* =========================================================
+   TYPOGRAPHY DETAILS (Alegreya system)
+   - Old-style figures in running prose, lining everywhere else
+   - Typewriter labels (Courier Prime) on scrapbook captions
+========================================================= */
+.post-content > p, .post-content li,
+.abstract > p, .abstract li,
+.article > p, .article li,
+main > p, main > ul > li, main > ol > li {
+  font-variant-numeric: oldstyle-nums proportional-nums;
+}
+.sidenote, .footnotes, .footnotes li, .post-content .footnotes li,
+table, .post-list, .toc, .ptoc {
+  font-variant-numeric: lining-nums proportional-nums;
+}
+table { font-variant-numeric: lining-nums tabular-nums; }
+
+.gal--scrap figcaption {
+  font-family: var(--font-note);
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+
+/* =========================================================
+   BOOK-STYLE POSTS & CONTENTS-PAGE LISTS
+   - Post header: medium roman title + italic subtitle
+   - Margin notes: numbered sidenotes on the right (above),
+     free-standing quotes/asides on the left (.margin-left)
+   - Section lists laid out like a book's table of contents
+========================================================= */
+
+/* Prose alignment.
+   Like a printed book: justified with automatic hyphenation on screens wide enough
+   for it, left-aligned on phones where lines are too short to justify well.
+   Justified text only looks good when ALL of these are true:
+     1. hyphenation is on, which needs a language on the page (<html lang="en">)
+     2. the column is long enough (about 55+ characters per line)
+     3. text-wrap: pretty is on (already set)
+   To turn it off everywhere, set the two values to: left / manual. */
+:root {
+  --prose-align: justify;
+  --prose-hyphens: auto;
+}
+@media (max-width: 735px) {
+  :root {
+    --prose-align: left;
+    --prose-hyphens: manual;
+  }
+}
+.post-content p, .abstract p,
+:where(main, article, content, .e-content) p:not(blockquote p) {
+  text-align: var(--prose-align);
+  text-justify: inter-word;
+  hyphens: var(--prose-hyphens);
+  -webkit-hyphens: var(--prose-hyphens);
+  hyphenate-limit-chars: 6 3 3;   /* only hyphenate words of 6+ letters, 3 on each side */
+}
+/* Never justify or hyphenate: notes, quotes, captions, and Hindi/Gujarati paragraphs */
+.sidenote, .margin-left, .footnotes, .footnotes p, figcaption,
+.post-content blockquote p, blockquote p,
+p:lang(hi), p:lang(gu) {
+  text-align: left;
+  hyphens: manual;
+  -webkit-hyphens: manual;
+}
+
+/* --- Post header --- */
+.post-head { margin: clamp(2rem, 7vw, 4.5rem) 0 clamp(2.25rem, 6vw, 3.5rem); }
+.post-head-title,
+.post-head-sub {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: calc(var(--fs-0) * 1.45);
+  font-weight: 500;
+  line-height: 1.22;
+  letter-spacing: -0.012em;
+  color: var(--heading-color);
+  text-wrap: balance;
+  font-variant-numeric: lining-nums proportional-nums;
+}
+.post-head-sub {
+  margin-top: 0.5rem;
+  font-style: italic;
+  font-size: calc(var(--fs-0) * 1.12);   /* a step smaller than the title */
+  font-weight: 400;                       /* lighter than the title (500) */
+  line-height: 1.35;
+  letter-spacing: 0;
+  color: var(--blockquote-color);         /* a touch softer than the title */
+}
+
+/* --- Left margin note: a quote or aside beside the text --- */
+.margin-left {
+  display: block;
+  margin: 1rem 0 1.2rem;
+  padding-left: 0.9rem;
+  border-left: 1px solid var(--rule-color);
+  font-family: var(--font-body);
+  font-size: calc(var(--fs-0) * 0.95);
+  font-weight: 500;
+  font-style: normal;
+  line-height: 1.5;
+  text-align: left;
+  color: var(--text-color);
+  text-wrap: pretty;
+  font-variant-numeric: lining-nums proportional-nums;
+}
+.margin-left .margin-by { display: block; margin-top: 0.35rem; color: var(--muted-color); }
+.margin-left .margin-by::before { content: "\2014\00a0"; }
+.margin-left em, .margin-left i { font-style: italic !important; }
+
+@media (min-width: 1280px) {
+  .margin-left {
+    float: left;
+    clear: left;
+    position: relative;
+    width: 16rem;
+    margin: 0.2rem 2.25rem 1.1rem -18.25rem;   /* margin box nets to zero width */
+    padding-left: 0;
+    border-left: 0;
+  }
+  /* The floating table of contents also lives in the left margin */
+  body:has(.margin-left) .ptoc { display: none; }
+}
+
+/* --- Contents-page list (section index) --- */
+.idx-head { margin: clamp(1.5rem, 5vw, 3.5rem) 0 clamp(2.5rem, 7vw, 4.5rem); text-align: center; }
+.idx-head h1 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--fs-1);
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.idx-list { list-style: none; margin: 0; padding: 0; }
+.idx-item { position: relative; margin: 0 0 1.75rem; padding: 0; }
+.idx-link, .idx-link:visited {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas: "t t" "s n";
+  column-gap: 1.5rem;
+  align-items: baseline;
+  color: var(--heading-color);
+  text-decoration: none;
+  font-variant-numeric: lining-nums proportional-nums;
+}
+.idx-link:not(:has(.idx-sub)) { grid-template-areas: "t n"; }
+.idx-t   { grid-area: t; font-size: calc(var(--fs-0) * 1.1);  font-weight: 500; line-height: 1.3; text-wrap: pretty; transition: color 0.2s ease; }
+.idx-sub { grid-area: s; padding-left: 1.6em; font-size: calc(var(--fs-0) * 1.05); font-style: italic; font-weight: 500; line-height: 1.3; text-wrap: pretty; }
+.idx-n   { grid-area: n; font-size: calc(var(--fs-0) * 1.05); font-weight: 500; line-height: 1.3; font-variant-numeric: lining-nums tabular-nums; color: var(--heading-color); }
+.idx-link:hover .idx-t { color: var(--link-color); }
+.idx-link:focus-visible { outline: 2px dashed var(--heading-color); outline-offset: 4px; border-radius: 2px; }
+.idx-item.is-new::before {
+  content: "\2733";
+  position: absolute;
+  left: -1.4rem;
+  top: 0.12em;
+  font-family: var(--font-ui);
+  font-size: 0.95rem;
+  line-height: 1.3;
+  color: var(--muted-color);
+}
+@media (max-width: 560px) {
+  .idx-item { margin-bottom: 1.5rem; }
+  .idx-item.is-new::before { left: -1rem; font-size: 0.8rem; }
+  .idx-sub { padding-left: 1.1em; }
+}
+
+
+/* --- Post pages: calm title, quiet date (works with any post template) --- */
+:where(main, article, content) > h1,
+:where(main, article, content) > header > h1 {
+  margin-top: clamp(1.5rem, 5vw, 3rem);
+  margin-bottom: 0.4rem;
+  text-wrap: balance;
+}
+:where(main, article, content) time {
+  font-family: var(--font-meta);
+  font-size: var(--fs--2);
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  color: var(--muted-color);
+  font-variant-numeric: lining-nums;
+}
+
+/* --- Date above the post title --- */
+.post-head-date {
+  display: block;
+  margin-bottom: 0.9rem;
+}
+
+.post-tags {
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid currentColor; /* swap for your site's rule colour, e.g. var(--border) */
+}
+
+.tag-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tag {
+  display: inline-block;
+  padding: 0.15rem 0.7rem;
+  font-size: 0.85em;
+  text-decoration: none;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  opacity: 0.75;
+}
+
+.tag:hover {
+  opacity: 1;
 }

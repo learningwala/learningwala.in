@@ -2,6 +2,7 @@
 title: "Artist"
 weight:
 ptoc: true
+layout : "Page"
 ---
 
 I write, I sing, I tell stories through puppets. Most of the time my creative practice get intertwined with my educational practice.

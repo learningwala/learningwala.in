@@ -1,0 +1,42 @@
+{{/* Save as layouts/_default/page.html
+     Use it by adding `layout: "page"` to the front matter of Philosophy, Educator, Journey and Artist.
+     Front matter it reads:
+       title:     the page title
+       subtitle:  (or description:) one italic line under the title
+       kicker:    optional small label above the title; defaults to the parent section's title
+       ptoc:      set to true to show the table of contents (uses the ptoc partial)
+     The "last updated" line appears only when the page has been edited after its date. */}}
+{{ define "main" }}
+<article class="page">
+
+  <header class="page-head">
+    {{ with .Params.kicker }}
+      <p class="page-kicker">{{ . }}</p>
+    {{ else }}
+      {{ with .Parent }}{{ if not .IsHome }}<p class="page-kicker">{{ .Title }}</p>{{ end }}{{ end }}
+    {{ end }}
+
+    <h1 class="page-title">{{ .Title }}</h1>
+
+    <div class="page-ornament" aria-hidden="true">&#10035;</div>
+
+    {{ $sub := or .Params.subtitle .Description }}
+    {{ with $sub }}<p class="page-sub">{{ . }}</p>{{ end }}
+  </header>
+
+  {{ if .Params.ptoc }}
+    {{ partial "ptoc.html" . }}
+  {{ end }}
+
+  <div class="post-content page-content">
+    {{ .Content }}
+  </div>
+
+  {{ if .Lastmod.After .Date }}
+  <footer class="page-foot">
+    <time datetime="{{ .Lastmod.Format "2006-01-02" }}">Last updated {{ .Lastmod.Format "January 2, 2006" }}</time>
+  </footer>
+  {{ end }}
+
+</article>
+{{ end }}

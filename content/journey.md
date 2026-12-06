@@ -3,6 +3,7 @@ title: "Journey"
 menu:
 weight:
 ptoc: true
+layout : "Page"
 ---
 
 {{< gallery style="scrap" label="Childhood photos" >}}
