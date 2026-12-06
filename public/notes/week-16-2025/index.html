@@ -248,31 +248,42 @@
 .img-grid {
   display: grid;
   gap: 1rem;
-  grid-template-columns: 1fr;  
-  margin-bottom: 2rem;
+  grid-template-columns: 1fr;           
+  align-items: start;
+  margin: 2rem 0;
 }
 
 @media (min-width: 600px) {
   .img-grid {
-    grid-template-columns: repeat(2, 1fr);  
+    grid-template-columns: repeat(2, 1fr);   
   }
 }
 
-@media (min-width: 1024px) {
-  .img-grid {
-    grid-template-columns: repeat(3, 1fr);  
-  }
-}
+ 
 
 .img-grid figure {
   margin: 0;
+  padding: 0;
+  height: auto !important;
+  border: 0;
+  box-shadow: none;
+  background: none;
 }
 
-.img-grid img {
+.img-grid figure img,
+.img-grid > img,
+.img-grid p img {
   width: 100%;
-  height: auto;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;       
   border-radius: 8px;
   display: block;
+}
+
+.img-grid p {
+  margin: 0;                
 }
 
 .img-grid figcaption {
@@ -282,7 +293,6 @@
   margin-top: 0.3rem;
 }
 </style>
-
 <p>Nidhi made a bandhanwar.</p>
 <p>Our Activa wasn’t starting. We tried repeatedly and finally went to a nearby garage. The mechanic put in a new battery, serviced the brakes, and changed the engine oil. Now it’s running very smoothly.</p>
 <p>In the evening, we went to CEE. We visited a new shop called InStore and tried to visit CEE’s nature shop, but it was closed. We went to Aarambh Cafe and had hibiscus tea, dosa, and uttapam.</p>
@@ -357,31 +367,42 @@
 .img-grid {
   display: grid;
   gap: 1rem;
-  grid-template-columns: 1fr;  
-  margin-bottom: 2rem;
+  grid-template-columns: 1fr;           
+  align-items: start;
+  margin: 2rem 0;
 }
 
 @media (min-width: 600px) {
   .img-grid {
-    grid-template-columns: repeat(2, 1fr);  
+    grid-template-columns: repeat(2, 1fr);   
   }
 }
 
-@media (min-width: 1024px) {
-  .img-grid {
-    grid-template-columns: repeat(3, 1fr);  
-  }
-}
+ 
 
 .img-grid figure {
   margin: 0;
+  padding: 0;
+  height: auto !important;
+  border: 0;
+  box-shadow: none;
+  background: none;
 }
 
-.img-grid img {
+.img-grid figure img,
+.img-grid > img,
+.img-grid p img {
   width: 100%;
-  height: auto;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;       
   border-radius: 8px;
   display: block;
+}
+
+.img-grid p {
+  margin: 0;                
 }
 
 .img-grid figcaption {
@@ -391,7 +412,6 @@
   margin-top: 0.3rem;
 }
 </style>
-
 <p>I like the sambar from this place. The hibiscus tea was costly but we enjoyed it. We ate out a lot last week, so we decided to work on getting back into our cooking rhythm.</p>
 <p>InStore’s curation was super cool; I really liked their collection of origami lamps, ceramic wind chimes, and other items. I was amazed at how “eco-friendly,” “organic,” and “sustainable life” products have been commercialized. Nidhi mentioned after seeing the products that we could make these at home. But do we have the time? Do we have the skills? And again, do we have time to invest in developing these skills?</p>
 <p>On Saturday, we conducted a natural color-making workshop with children at the Tatvic office. Nidhi led the session. It was fun!</p>
@@ -520,31 +540,42 @@
 .img-grid {
   display: grid;
   gap: 1rem;
-  grid-template-columns: 1fr;  
-  margin-bottom: 2rem;
+  grid-template-columns: 1fr;           
+  align-items: start;
+  margin: 2rem 0;
 }
 
 @media (min-width: 600px) {
   .img-grid {
-    grid-template-columns: repeat(2, 1fr);  
+    grid-template-columns: repeat(2, 1fr);   
   }
 }
 
-@media (min-width: 1024px) {
-  .img-grid {
-    grid-template-columns: repeat(3, 1fr);  
-  }
-}
+ 
 
 .img-grid figure {
   margin: 0;
+  padding: 0;
+  height: auto !important;
+  border: 0;
+  box-shadow: none;
+  background: none;
 }
 
-.img-grid img {
+.img-grid figure img,
+.img-grid > img,
+.img-grid p img {
   width: 100%;
-  height: auto;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;       
   border-radius: 8px;
   display: block;
+}
+
+.img-grid p {
+  margin: 0;                
 }
 
 .img-grid figcaption {
@@ -554,7 +585,6 @@
   margin-top: 0.3rem;
 }
 </style>
-
 <p>I cleaned my laptop with isopropyl alcohol. It looks nice now, and I enjoy working on it more.</p>
 <p>We went out to find materials for Sunday’s workshop. We wanted plastic straws for making “toys from trash” (Arvind Gupta toys). Surprisingly, we didn’t find plastic straws in stationery shops, Mr. DIY, or shops selling disposable items. Everyone is selling steel or paper straws. We couldn’t find plastic straws at all, which was interesting! Anyway, we only checked around the Thaltej area, so geography matters.</p>
 <p>On Sunday, we conducted another workshop on “Fun with Science”/toys from trash with children at the Tatvic office. We made a balloon rocket, which didn’t work for some reason. We did two more interesting experiments that amazed the children. They shared lots of ideas about how those particular things work. I’ll try to write a detailed post about this.</p>
@@ -741,31 +771,42 @@
 .img-grid {
   display: grid;
   gap: 1rem;
-  grid-template-columns: 1fr;  
-  margin-bottom: 2rem;
+  grid-template-columns: 1fr;           
+  align-items: start;
+  margin: 2rem 0;
 }
 
 @media (min-width: 600px) {
   .img-grid {
-    grid-template-columns: repeat(2, 1fr);  
+    grid-template-columns: repeat(2, 1fr);   
   }
 }
 
-@media (min-width: 1024px) {
-  .img-grid {
-    grid-template-columns: repeat(3, 1fr);  
-  }
-}
+ 
 
 .img-grid figure {
   margin: 0;
+  padding: 0;
+  height: auto !important;
+  border: 0;
+  box-shadow: none;
+  background: none;
 }
 
-.img-grid img {
+.img-grid figure img,
+.img-grid > img,
+.img-grid p img {
   width: 100%;
-  height: auto;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;       
   border-radius: 8px;
   display: block;
+}
+
+.img-grid p {
+  margin: 0;                
 }
 
 .img-grid figcaption {
@@ -775,7 +816,6 @@
   margin-top: 0.3rem;
 }
 </style>
-
 <p>We ordered a helmet from Amazon—a Vega Atom. It’s a nice, compact, lightweight helmet. I like it. Now I can drive more confidently.</p>
 <p>we are now using AC on daily basis. We are getting habitual, which we don’t want for multiple reasons.. environment, money, health.. we are thinking to buy small cooler.</p>
 <p>The situation at home is bad again. I get anxious whenever someone calls me from there. I really don’t know how to handle this. I feel helpless. Last week everything was ok, suddenly things changed.</p>
@@ -898,31 +938,42 @@
 .img-grid {
   display: grid;
   gap: 1rem;
-  grid-template-columns: 1fr;  
-  margin-bottom: 2rem;
+  grid-template-columns: 1fr;           
+  align-items: start;
+  margin: 2rem 0;
 }
 
 @media (min-width: 600px) {
   .img-grid {
-    grid-template-columns: repeat(2, 1fr);  
+    grid-template-columns: repeat(2, 1fr);   
   }
 }
 
-@media (min-width: 1024px) {
-  .img-grid {
-    grid-template-columns: repeat(3, 1fr);  
-  }
-}
+ 
 
 .img-grid figure {
   margin: 0;
+  padding: 0;
+  height: auto !important;
+  border: 0;
+  box-shadow: none;
+  background: none;
 }
 
-.img-grid img {
+.img-grid figure img,
+.img-grid > img,
+.img-grid p img {
   width: 100%;
-  height: auto;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;       
   border-radius: 8px;
   display: block;
+}
+
+.img-grid p {
+  margin: 0;                
 }
 
 .img-grid figcaption {
@@ -932,7 +983,6 @@
   margin-top: 0.3rem;
 }
 </style>
-
 
   </div>
 
@@ -949,6 +999,25 @@
   
 
 </article>
+
+<style>
+.post-content hr {
+  border: 0 !important;
+  background: none !important;
+  height: auto;
+  margin: 2.5rem 0;
+  overflow: visible;
+  text-align: center;
+}
+
+.post-content hr::after {
+  content: "***";
+  display: block;
+  font-size: 1.6rem;
+  line-height: 1;
+  opacity: 0.7;
+}
+</style>
 
   </main>
 

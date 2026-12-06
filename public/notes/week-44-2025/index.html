@@ -283,31 +283,42 @@
 .img-grid {
   display: grid;
   gap: 1rem;
-  grid-template-columns: 1fr;  
-  margin-bottom: 2rem;
+  grid-template-columns: 1fr;           
+  align-items: start;
+  margin: 2rem 0;
 }
 
 @media (min-width: 600px) {
   .img-grid {
-    grid-template-columns: repeat(2, 1fr);  
+    grid-template-columns: repeat(2, 1fr);   
   }
 }
 
-@media (min-width: 1024px) {
-  .img-grid {
-    grid-template-columns: repeat(3, 1fr);  
-  }
-}
+ 
 
 .img-grid figure {
   margin: 0;
+  padding: 0;
+  height: auto !important;
+  border: 0;
+  box-shadow: none;
+  background: none;
 }
 
-.img-grid img {
+.img-grid figure img,
+.img-grid > img,
+.img-grid p img {
   width: 100%;
-  height: auto;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;       
   border-radius: 8px;
   display: block;
+}
+
+.img-grid p {
+  margin: 0;                
 }
 
 .img-grid figcaption {
@@ -317,7 +328,6 @@
   margin-top: 0.3rem;
 }
 </style>
-
 <hr>
 <p>Friday - It was Sardar Patel Jayanti, it was a holiday at my office so it became a long weekend.</p>
 <p>On Thursday we saw a film till late night called &lsquo;Rani &amp; Rocky Ki Prem Kahani&rsquo; just for fun.</p>
@@ -378,31 +388,42 @@ In December I want to visit Kutch also&hellip; hazaaron khwaishein aisi&hellip;<
 .img-grid {
   display: grid;
   gap: 1rem;
-  grid-template-columns: 1fr;  
-  margin-bottom: 2rem;
+  grid-template-columns: 1fr;           
+  align-items: start;
+  margin: 2rem 0;
 }
 
 @media (min-width: 600px) {
   .img-grid {
-    grid-template-columns: repeat(2, 1fr);  
+    grid-template-columns: repeat(2, 1fr);   
   }
 }
 
-@media (min-width: 1024px) {
-  .img-grid {
-    grid-template-columns: repeat(3, 1fr);  
-  }
-}
+ 
 
 .img-grid figure {
   margin: 0;
+  padding: 0;
+  height: auto !important;
+  border: 0;
+  box-shadow: none;
+  background: none;
 }
 
-.img-grid img {
+.img-grid figure img,
+.img-grid > img,
+.img-grid p img {
   width: 100%;
-  height: auto;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;       
   border-radius: 8px;
   display: block;
+}
+
+.img-grid p {
+  margin: 0;                
 }
 
 .img-grid figcaption {
@@ -412,7 +433,6 @@ In December I want to visit Kutch also&hellip; hazaaron khwaishein aisi&hellip;<
   margin-top: 0.3rem;
 }
 </style>
-
 <p>Today Rajesh bhai from Eklavya sent us fresh editions of Chakmak and Sandarbh magazine. You can&rsquo;t imagine how happy both of us were while receiving this. I feel belongingness, loved and inspired&hellip; very grateful for this gesture. Thank you.</p>
 <hr>
 <h3 id="other-photos">Other Photos</h3>
@@ -518,31 +538,42 @@ In December I want to visit Kutch also&hellip; hazaaron khwaishein aisi&hellip;<
 .img-grid {
   display: grid;
   gap: 1rem;
-  grid-template-columns: 1fr;  
-  margin-bottom: 2rem;
+  grid-template-columns: 1fr;           
+  align-items: start;
+  margin: 2rem 0;
 }
 
 @media (min-width: 600px) {
   .img-grid {
-    grid-template-columns: repeat(2, 1fr);  
+    grid-template-columns: repeat(2, 1fr);   
   }
 }
 
-@media (min-width: 1024px) {
-  .img-grid {
-    grid-template-columns: repeat(3, 1fr);  
-  }
-}
+ 
 
 .img-grid figure {
   margin: 0;
+  padding: 0;
+  height: auto !important;
+  border: 0;
+  box-shadow: none;
+  background: none;
 }
 
-.img-grid img {
+.img-grid figure img,
+.img-grid > img,
+.img-grid p img {
   width: 100%;
-  height: auto;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;       
   border-radius: 8px;
   display: block;
+}
+
+.img-grid p {
+  margin: 0;                
 }
 
 .img-grid figcaption {
@@ -552,7 +583,6 @@ In December I want to visit Kutch also&hellip; hazaaron khwaishein aisi&hellip;<
   margin-top: 0.3rem;
 }
 </style>
-
 
   </div>
 
@@ -569,6 +599,25 @@ In December I want to visit Kutch also&hellip; hazaaron khwaishein aisi&hellip;<
   
 
 </article>
+
+<style>
+.post-content hr {
+  border: 0 !important;
+  background: none !important;
+  height: auto;
+  margin: 2.5rem 0;
+  overflow: visible;
+  text-align: center;
+}
+
+.post-content hr::after {
+  content: "***";
+  display: block;
+  font-size: 1.6rem;
+  line-height: 1;
+  opacity: 0.7;
+}
+</style>
 
   </main>
 

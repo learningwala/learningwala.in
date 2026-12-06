@@ -23,20 +23,20 @@ image_large: "images/home-1600.webp"
 hotspots:
   - {object: sketchbook,    label: "Sketchbook",            page: "sketchbook/"}
   - {object: paints,        label: "Watercolours",          page: "sketchbook/"}
-  - {object: magazine,      label: "Children's Literature", page: "children-literature/"}
+  - {object: magazine,      label: "Children's Literature", page: "/artist/#books/"}
   - {object: optimist-book, label: "Philosophy",            page: "philosophy/"}
-  - {object: hindi-book,    label: "Pedagogy",              page: "pedagogy/"}
-  - {object: ant-puppet,    label: "Puppets",               page: "puppets/"}
-  - {object: zhola,         label: "Zhola",                 page: "zhola/"}
-  - {object: binoculars,    label: "Bird Watching",         page: "bird-watching/"}
-  - {object: thinkpad,      label: "Writing",               page: "writing/"}
-  - {object: rewild-badge,  label: "Storytelling",          page: "storytelling/"}
-  - {object: harmonica,     label: "Music",                 page: "storytelling/"}
-  - {object: seed-pod,      label: "Nature Education",      page: "nature-education/"}
-  - {object: dried-fruit,   label: "Nature Education",      page: "nature-education/"}
-  - {object: my-clock,      label: "My Clock Zine",         page: "my-clock/"}
-  - {object: toy-car,       label: "Play",                  page: "play/"}
-  - {object: notebook,      label: "Notebook",              page: "notebook/"}
+  - {object: hindi-book,    label: "Pedagogy",              page: "educator/"}
+  - {object: ant-puppet,    label: "Puppets",               page: "artist/#puppet/"}
+  - {object: zhola,         label: "Zhola",                 page: "blog/"}
+  - {object: binoculars,    label: "Bird Watching",         page: "educator/#selectedwork/"}
+  - {object: thinkpad,      label: "Writing",               page: "/artist/#articles/"}
+  - {object: rewild-badge,  label: "Storytelling",          page: "artist/#books/"}
+  - {object: harmonica,     label: "Music",                 page: "artist/#music/"}
+  - {object: seed-pod,      label: "Nature Education",      page: "educator/#selectedwork//"}
+  - {object: dried-fruit,   label: "Nature Education",      page: "educator/#selectedwork//"}
+  - {object: my-clock,      label: "My Clock Zine",         page: "artist/#books//"}
+  - {object: toy-car,       label: "Play",                  page: "wiki/"}
+  - {object: notebook,      label: "Notebook",              page: "notes/"}
 ---
 
 I am an educator with specific interest in ‘Relationality in Education’.

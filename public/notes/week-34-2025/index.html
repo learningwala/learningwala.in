@@ -258,31 +258,42 @@
 .img-grid {
   display: grid;
   gap: 1rem;
-  grid-template-columns: 1fr;  
-  margin-bottom: 2rem;
+  grid-template-columns: 1fr;           
+  align-items: start;
+  margin: 2rem 0;
 }
 
 @media (min-width: 600px) {
   .img-grid {
-    grid-template-columns: repeat(2, 1fr);  
+    grid-template-columns: repeat(2, 1fr);   
   }
 }
 
-@media (min-width: 1024px) {
-  .img-grid {
-    grid-template-columns: repeat(3, 1fr);  
-  }
-}
+ 
 
 .img-grid figure {
   margin: 0;
+  padding: 0;
+  height: auto !important;
+  border: 0;
+  box-shadow: none;
+  background: none;
 }
 
-.img-grid img {
+.img-grid figure img,
+.img-grid > img,
+.img-grid p img {
   width: 100%;
-  height: auto;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;       
   border-radius: 8px;
   display: block;
+}
+
+.img-grid p {
+  margin: 0;                
 }
 
 .img-grid figcaption {
@@ -292,7 +303,6 @@
   margin-top: 0.3rem;
 }
 </style>
-
 <p>I was looking for a good stationery shop. A colleague from the office suggested <a href="https://skyblue.in/pages/ahmedabad-thaltej?srsltid=AfmBOoq689QOkn7sn-GS-qCheuZnGrPEJ9G8SQQ4b4ra5F0Zvm8FdaJv">&lsquo;Sky Blue&rsquo;</a>. One of the stores is very near my house, so I went there. I was about to go for an exploration ride but at that time the shopkeeper asked, &ldquo;What do you want sir?&rdquo; I said ink. &ldquo;What brand?&rdquo; Parker. &ldquo;Blue or Black?&rdquo; Black&hellip; &ldquo;90 rupees sir.&rdquo; That&rsquo;s it. I came back with the ink bottle. I am happy that I didn&rsquo;t go for exploration&hellip; otherwise my monthly budget would have gone out of the way&hellip;</p>
 <hr>
 <p><strong>Saturday</strong> morning I had a Sanjhe Sapne team learning call. This time we talked about &lsquo;Health and wellbeing for team and students&rsquo;. After that we went to the naturopathy center. The doctor gave me a new diet plan which I need to follow from now onwards. Some medications are also there + I did mud pack and ghee massage treatment over there. I hope I get the strength to go through this journey. Outside food is so tempting - pani puri, ghughra, tea, sweets&hellip; but I will hold myself back. I will track it every day.</p>
@@ -338,31 +348,42 @@
 .img-grid {
   display: grid;
   gap: 1rem;
-  grid-template-columns: 1fr;  
-  margin-bottom: 2rem;
+  grid-template-columns: 1fr;           
+  align-items: start;
+  margin: 2rem 0;
 }
 
 @media (min-width: 600px) {
   .img-grid {
-    grid-template-columns: repeat(2, 1fr);  
+    grid-template-columns: repeat(2, 1fr);   
   }
 }
 
-@media (min-width: 1024px) {
-  .img-grid {
-    grid-template-columns: repeat(3, 1fr);  
-  }
-}
+ 
 
 .img-grid figure {
   margin: 0;
+  padding: 0;
+  height: auto !important;
+  border: 0;
+  box-shadow: none;
+  background: none;
 }
 
-.img-grid img {
+.img-grid figure img,
+.img-grid > img,
+.img-grid p img {
   width: 100%;
-  height: auto;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;       
   border-radius: 8px;
   display: block;
+}
+
+.img-grid p {
+  margin: 0;                
 }
 
 .img-grid figcaption {
@@ -372,7 +393,6 @@
   margin-top: 0.3rem;
 }
 </style>
-
 <div class="img-grid">
   
 
@@ -469,31 +489,42 @@
 .img-grid {
   display: grid;
   gap: 1rem;
-  grid-template-columns: 1fr;  
-  margin-bottom: 2rem;
+  grid-template-columns: 1fr;           
+  align-items: start;
+  margin: 2rem 0;
 }
 
 @media (min-width: 600px) {
   .img-grid {
-    grid-template-columns: repeat(2, 1fr);  
+    grid-template-columns: repeat(2, 1fr);   
   }
 }
 
-@media (min-width: 1024px) {
-  .img-grid {
-    grid-template-columns: repeat(3, 1fr);  
-  }
-}
+ 
 
 .img-grid figure {
   margin: 0;
+  padding: 0;
+  height: auto !important;
+  border: 0;
+  box-shadow: none;
+  background: none;
 }
 
-.img-grid img {
+.img-grid figure img,
+.img-grid > img,
+.img-grid p img {
   width: 100%;
-  height: auto;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;       
   border-radius: 8px;
   display: block;
+}
+
+.img-grid p {
+  margin: 0;                
 }
 
 .img-grid figcaption {
@@ -503,7 +534,6 @@
   margin-top: 0.3rem;
 }
 </style>
-
 <hr>
 <h4 id="my-zine--other-art">My zine &amp; other art</h4>
 <div class="img-grid">
@@ -689,31 +719,42 @@
 .img-grid {
   display: grid;
   gap: 1rem;
-  grid-template-columns: 1fr;  
-  margin-bottom: 2rem;
+  grid-template-columns: 1fr;           
+  align-items: start;
+  margin: 2rem 0;
 }
 
 @media (min-width: 600px) {
   .img-grid {
-    grid-template-columns: repeat(2, 1fr);  
+    grid-template-columns: repeat(2, 1fr);   
   }
 }
 
-@media (min-width: 1024px) {
-  .img-grid {
-    grid-template-columns: repeat(3, 1fr);  
-  }
-}
+ 
 
 .img-grid figure {
   margin: 0;
+  padding: 0;
+  height: auto !important;
+  border: 0;
+  box-shadow: none;
+  background: none;
 }
 
-.img-grid img {
+.img-grid figure img,
+.img-grid > img,
+.img-grid p img {
   width: 100%;
-  height: auto;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;       
   border-radius: 8px;
   display: block;
+}
+
+.img-grid p {
+  margin: 0;                
 }
 
 .img-grid figcaption {
@@ -723,7 +764,6 @@
   margin-top: 0.3rem;
 }
 </style>
-
 <blockquote>
 <p>The zine is based on my poem - <a href="https://www.instagram.com/p/Cx8E9jwoWq1/">My Clock</a></p>
 </blockquote>
@@ -795,31 +835,42 @@
 .img-grid {
   display: grid;
   gap: 1rem;
-  grid-template-columns: 1fr;  
-  margin-bottom: 2rem;
+  grid-template-columns: 1fr;           
+  align-items: start;
+  margin: 2rem 0;
 }
 
 @media (min-width: 600px) {
   .img-grid {
-    grid-template-columns: repeat(2, 1fr);  
+    grid-template-columns: repeat(2, 1fr);   
   }
 }
 
-@media (min-width: 1024px) {
-  .img-grid {
-    grid-template-columns: repeat(3, 1fr);  
-  }
-}
+ 
 
 .img-grid figure {
   margin: 0;
+  padding: 0;
+  height: auto !important;
+  border: 0;
+  box-shadow: none;
+  background: none;
 }
 
-.img-grid img {
+.img-grid figure img,
+.img-grid > img,
+.img-grid p img {
   width: 100%;
-  height: auto;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;       
   border-radius: 8px;
   display: block;
+}
+
+.img-grid p {
+  margin: 0;                
 }
 
 .img-grid figcaption {
@@ -829,7 +880,6 @@
   margin-top: 0.3rem;
 }
 </style>
-
 <hr>
 <p><strong>Sunday</strong> morning we had a call with our friends who are looking for jobs or feeling stuck in their career. It is like a sangha. We help each other, share tools, ideas, opportunities. Help each other to identify their strengths, vision and clarity of thought. We call this group &lsquo;Kam-Kaj&rsquo;.</p>
 <p>Nishtha went back to Goa. We couldn&rsquo;t spend much time because she went to meet another friend in the town. Saturday she was super tired and Sunday she was not feeling well so we just had lunch together and did a send-off to the airport.</p>
@@ -887,31 +937,42 @@
 .img-grid {
   display: grid;
   gap: 1rem;
-  grid-template-columns: 1fr;  
-  margin-bottom: 2rem;
+  grid-template-columns: 1fr;           
+  align-items: start;
+  margin: 2rem 0;
 }
 
 @media (min-width: 600px) {
   .img-grid {
-    grid-template-columns: repeat(2, 1fr);  
+    grid-template-columns: repeat(2, 1fr);   
   }
 }
 
-@media (min-width: 1024px) {
-  .img-grid {
-    grid-template-columns: repeat(3, 1fr);  
-  }
-}
+ 
 
 .img-grid figure {
   margin: 0;
+  padding: 0;
+  height: auto !important;
+  border: 0;
+  box-shadow: none;
+  background: none;
 }
 
-.img-grid img {
+.img-grid figure img,
+.img-grid > img,
+.img-grid p img {
   width: 100%;
-  height: auto;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;       
   border-radius: 8px;
   display: block;
+}
+
+.img-grid p {
+  margin: 0;                
 }
 
 .img-grid figcaption {
@@ -921,7 +982,6 @@
   margin-top: 0.3rem;
 }
 </style>
-
 <hr>
 <h4 id="reading">Reading</h4>
 <p>I have started reading a book called &lsquo;Gurudev Amara Aangne&rsquo;. It is going well.</p>
@@ -999,31 +1059,42 @@
 .img-grid {
   display: grid;
   gap: 1rem;
-  grid-template-columns: 1fr;  
-  margin-bottom: 2rem;
+  grid-template-columns: 1fr;           
+  align-items: start;
+  margin: 2rem 0;
 }
 
 @media (min-width: 600px) {
   .img-grid {
-    grid-template-columns: repeat(2, 1fr);  
+    grid-template-columns: repeat(2, 1fr);   
   }
 }
 
-@media (min-width: 1024px) {
-  .img-grid {
-    grid-template-columns: repeat(3, 1fr);  
-  }
-}
+ 
 
 .img-grid figure {
   margin: 0;
+  padding: 0;
+  height: auto !important;
+  border: 0;
+  box-shadow: none;
+  background: none;
 }
 
-.img-grid img {
+.img-grid figure img,
+.img-grid > img,
+.img-grid p img {
   width: 100%;
-  height: auto;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;       
   border-radius: 8px;
   display: block;
+}
+
+.img-grid p {
+  margin: 0;                
 }
 
 .img-grid figcaption {
@@ -1033,7 +1104,6 @@
   margin-top: 0.3rem;
 }
 </style>
-
 <hr>
 <h4 id="music">Music</h4>
 <ul>
@@ -1060,6 +1130,25 @@
   
 
 </article>
+
+<style>
+.post-content hr {
+  border: 0 !important;
+  background: none !important;
+  height: auto;
+  margin: 2.5rem 0;
+  overflow: visible;
+  text-align: center;
+}
+
+.post-content hr::after {
+  content: "***";
+  display: block;
+  font-size: 1.6rem;
+  line-height: 1;
+  opacity: 0.7;
+}
+</style>
 
   </main>
 

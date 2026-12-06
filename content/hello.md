@@ -1,7 +1,6 @@
 ---
 title: "Hello"
 tagline:
-photo: "/index/mihirprofile.png"
 photo_caption:
 lang: "en"
 layout : "page"

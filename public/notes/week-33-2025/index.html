@@ -311,31 +311,42 @@
 .img-grid {
   display: grid;
   gap: 1rem;
-  grid-template-columns: 1fr;  
-  margin-bottom: 2rem;
+  grid-template-columns: 1fr;           
+  align-items: start;
+  margin: 2rem 0;
 }
 
 @media (min-width: 600px) {
   .img-grid {
-    grid-template-columns: repeat(2, 1fr);  
+    grid-template-columns: repeat(2, 1fr);   
   }
 }
 
-@media (min-width: 1024px) {
-  .img-grid {
-    grid-template-columns: repeat(3, 1fr);  
-  }
-}
+ 
 
 .img-grid figure {
   margin: 0;
+  padding: 0;
+  height: auto !important;
+  border: 0;
+  box-shadow: none;
+  background: none;
 }
 
-.img-grid img {
+.img-grid figure img,
+.img-grid > img,
+.img-grid p img {
   width: 100%;
-  height: auto;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;       
   border-radius: 8px;
   display: block;
+}
+
+.img-grid p {
+  margin: 0;                
 }
 
 .img-grid figcaption {
@@ -345,7 +356,6 @@
   margin-top: 0.3rem;
 }
 </style>
-
 <hr>
 <p>Saturday morning, as usual, I attended my Indian Knowledge System online course. I am enjoying it. <a href="blog/iks/">Here</a> I made some basic notes about my understanding.</p>
 <p>I am working on one project with <a href="https://www.sriviliveshere.com/">Srivi</a>, which is around Indian Aesthetics and education. I need to give more time to reading and researching for the same.</p>
@@ -422,31 +432,42 @@
 .img-grid {
   display: grid;
   gap: 1rem;
-  grid-template-columns: 1fr;  
-  margin-bottom: 2rem;
+  grid-template-columns: 1fr;           
+  align-items: start;
+  margin: 2rem 0;
 }
 
 @media (min-width: 600px) {
   .img-grid {
-    grid-template-columns: repeat(2, 1fr);  
+    grid-template-columns: repeat(2, 1fr);   
   }
 }
 
-@media (min-width: 1024px) {
-  .img-grid {
-    grid-template-columns: repeat(3, 1fr);  
-  }
-}
+ 
 
 .img-grid figure {
   margin: 0;
+  padding: 0;
+  height: auto !important;
+  border: 0;
+  box-shadow: none;
+  background: none;
 }
 
-.img-grid img {
+.img-grid figure img,
+.img-grid > img,
+.img-grid p img {
   width: 100%;
-  height: auto;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;       
   border-radius: 8px;
   display: block;
+}
+
+.img-grid p {
+  margin: 0;                
 }
 
 .img-grid figcaption {
@@ -456,7 +477,6 @@
   margin-top: 0.3rem;
 }
 </style>
-
 <hr>
 <p>We also visited the very interesting <a href="https://www.instagram.com/reel/DNfxMKkv7Vc/?utm_source=ig_web_copy_link&amp;igsh=MzRlODBiNWFlZA==">analog photography exhibition</a> at the same place.</p>
 <p>I have realized that I am more drawn to poems, essays, and short stories or character sketches. I am not able to finish novels or long-form writing.</p>
@@ -535,31 +555,42 @@
 .img-grid {
   display: grid;
   gap: 1rem;
-  grid-template-columns: 1fr;  
-  margin-bottom: 2rem;
+  grid-template-columns: 1fr;           
+  align-items: start;
+  margin: 2rem 0;
 }
 
 @media (min-width: 600px) {
   .img-grid {
-    grid-template-columns: repeat(2, 1fr);  
+    grid-template-columns: repeat(2, 1fr);   
   }
 }
 
-@media (min-width: 1024px) {
-  .img-grid {
-    grid-template-columns: repeat(3, 1fr);  
-  }
-}
+ 
 
 .img-grid figure {
   margin: 0;
+  padding: 0;
+  height: auto !important;
+  border: 0;
+  box-shadow: none;
+  background: none;
 }
 
-.img-grid img {
+.img-grid figure img,
+.img-grid > img,
+.img-grid p img {
   width: 100%;
-  height: auto;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;       
   border-radius: 8px;
   display: block;
+}
+
+.img-grid p {
+  margin: 0;                
 }
 
 .img-grid figcaption {
@@ -569,7 +600,6 @@
   margin-top: 0.3rem;
 }
 </style>
-
 <hr>
 <p>Nowadays I am only able to focus on my full-time work plus some research on IKS. All the other projects are kind of paused. I am taking it slowly. I am actually enjoying the work I am doing with children at my office. I am seriously thinking of shifting my focus to early childhood education and working more deeply in that area. Let&rsquo;s see.</p>
 <hr>
@@ -597,6 +627,25 @@
   
 
 </article>
+
+<style>
+.post-content hr {
+  border: 0 !important;
+  background: none !important;
+  height: auto;
+  margin: 2.5rem 0;
+  overflow: visible;
+  text-align: center;
+}
+
+.post-content hr::after {
+  content: "***";
+  display: block;
+  font-size: 1.6rem;
+  line-height: 1;
+  opacity: 0.7;
+}
+</style>
 
   </main>
 

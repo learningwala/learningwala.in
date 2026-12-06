@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Field-Note on Mihir Pathak | મિહિર પાઠક</title>
+    <title>Field Note on Mihir Pathak | મિહિર પાઠક</title>
     <link>http://localhost:1313/tags/field-note/</link>
-    <description>Recent content in Field-Note on Mihir Pathak | મિહિર પાઠક</description>
+    <description>Recent content in Field Note on Mihir Pathak | મિહિર પાઠક</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-US</language>
     <copyright>Mihir Pathak (CC BY-NC-SA 4.0)</copyright>
@@ -253,31 +253,42 @@ They shape how we see the world — and how we treat it.</p>
 .img-grid {
   display: grid;
   gap: 1rem;
-  grid-template-columns: 1fr;  
-  margin-bottom: 2rem;
+  grid-template-columns: 1fr;           
+  align-items: start;
+  margin: 2rem 0;
 }
 
 @media (min-width: 600px) {
   .img-grid {
-    grid-template-columns: repeat(2, 1fr);  
+    grid-template-columns: repeat(2, 1fr);   
   }
 }
 
-@media (min-width: 1024px) {
-  .img-grid {
-    grid-template-columns: repeat(3, 1fr);  
-  }
-}
+ 
 
 .img-grid figure {
   margin: 0;
+  padding: 0;
+  height: auto !important;
+  border: 0;
+  box-shadow: none;
+  background: none;
 }
 
-.img-grid img {
+.img-grid figure img,
+.img-grid > img,
+.img-grid p img {
   width: 100%;
-  height: auto;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;       
   border-radius: 8px;
   display: block;
+}
+
+.img-grid p {
+  margin: 0;                
 }
 
 .img-grid figcaption {
@@ -287,7 +298,6 @@ They shape how we see the world — and how we treat it.</p>
   margin-top: 0.3rem;
 }
 </style>
-
 ]]></content:encoded>
     </item>
     <item>
@@ -315,7 +325,6 @@ They shape how we see the world — and how we treat it.</p>
 <p>Out of those four, they managed to shoot and edit two films. While the films are still in the first-cut stage, I’ll share them once they’re ready.</p>
 <p>Super proud of the Sakha Fellows!</p>
 <p>Thanks Mihir Pathak for wonderful opportunity.</p>
-<p>#Rang_Films #filmmaking #storytelling #workshop #shortfilm</p>
 <div class="img-grid">
   
 
@@ -470,31 +479,42 @@ They shape how we see the world — and how we treat it.</p>
 .img-grid {
   display: grid;
   gap: 1rem;
-  grid-template-columns: 1fr;  
-  margin-bottom: 2rem;
+  grid-template-columns: 1fr;           
+  align-items: start;
+  margin: 2rem 0;
 }
 
 @media (min-width: 600px) {
   .img-grid {
-    grid-template-columns: repeat(2, 1fr);  
+    grid-template-columns: repeat(2, 1fr);   
   }
 }
 
-@media (min-width: 1024px) {
-  .img-grid {
-    grid-template-columns: repeat(3, 1fr);  
-  }
-}
+ 
 
 .img-grid figure {
   margin: 0;
+  padding: 0;
+  height: auto !important;
+  border: 0;
+  box-shadow: none;
+  background: none;
 }
 
-.img-grid img {
+.img-grid figure img,
+.img-grid > img,
+.img-grid p img {
   width: 100%;
-  height: auto;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;       
   border-radius: 8px;
   display: block;
+}
+
+.img-grid p {
+  margin: 0;                
 }
 
 .img-grid figcaption {
@@ -504,19 +524,18 @@ They shape how we see the world — and how we treat it.</p>
   margin-top: 0.3rem;
 }
 </style>
-
 <hr>
-<p>Note by Mihir Pathak</p>
+<p><strong>Note by Mihir Pathak</strong></p>
 <p>We set out to explore our river — its deep connection with life, its biodiversity, and the rich socio-cultural stories that flow alongside it.</p>
 <p>Taking baby steps, we began this journey through the powerful medium of film making. With the amazing Janantik Shukla guiding us, we discovered new ways of seeing and storytelling.</p>
 <p>Film Making Workshop | 23rd to 25th May 2025</p>
 <hr>
-<p>Note by Suraj Kori</p>
+<p><strong>Note by Suraj Kori</strong></p>
 <p>The Sakha Fellowship volunteer group successfully hosted an inspiring 3-day Filmmaking Workshop, engaging 25 enthusiastic students from high school and college. Led by Janantik Shukla, the workshop began with an exciting day in Vadodara, followed by a two-day residential camp near the serene Narmada River.</p>
 <p>We extend our heartfelt gratitude to our incredible mentors - Ashish Bhangaokar, Rameshwari Gajjar, and Mihir Pathak - whose guidance made this journey truly transformative.</p>
 <p>From scripting and shooting to editing and storytelling, the workshop was a perfect blend of learning and fun, sparking creativity and collaboration among all participants.</p>
 <p>Thank you to everyone who made this experience unforgettable!</p>
-<p>Saurabh Raval Nidhi Pal Aniruddha Parasram</p>
+<p>Saurabh Raval, Nidhi Pal, Aniruddha Parasram</p>
 <blockquote
 	class="instagram-media"
 	data-instgrm-captioned
@@ -755,7 +774,7 @@ They shape how we see the world — and how we treat it.</p>
       <link>http://localhost:1313/blog/summerworkshopattatvic/</link>
       <pubDate>Sun, 20 Apr 2025 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/blog/summerworkshopattatvic/</guid>
-      <description>&lt;p&gt;Day 1 | Natural Color Making&lt;/p&gt;&#xA;&lt;div class=&#34;img-grid&#34;&gt;&#xA;  &#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;  &#xA;  &#xA;&#xA;  &lt;figure class=&#34;img-responsive&#34;&gt;&#xA;    &lt;picture&gt;&#xA;      &lt;source srcset=&#34;http://localhost:1313/w16.2025/color1_hu_118d730a89af3acc.webp&#34; type=&#34;image/webp&#34;&gt;&#xA;      &lt;source srcset=&#34;http://localhost:1313/w16.2025/color1_hu_e90f3bdbb7d8927e.jpeg&#34; type=&#34;image/jpeg&#34;&gt;&#xA;      &lt;img&#xA;        src=&#34;http://localhost:1313/w16.2025/color1_hu_e90f3bdbb7d8927e.jpeg&#34;&#xA;        alt=&#34;&#34;&#xA;        loading=&#34;lazy&#34;&#xA;        decoding=&#34;async&#34;&#xA;        width=&#34;800&#34;&#xA;      /&gt;&#xA;    &lt;/picture&gt;&#xA;    &#xA;  &lt;/figure&gt;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;  &#xA;  &#xA;&#xA;  &lt;figure class=&#34;img-responsive&#34;&gt;&#xA;    &lt;picture&gt;&#xA;      &lt;source srcset=&#34;http://localhost:1313/w16.2025/color2_hu_a6f47257b3dce653.webp&#34; type=&#34;image/webp&#34;&gt;&#xA;      &lt;source srcset=&#34;http://localhost:1313/w16.2025/color2_hu_a12feaf266d7d3c0.jpeg&#34; type=&#34;image/jpeg&#34;&gt;&#xA;      &lt;img&#xA;        src=&#34;http://localhost:1313/w16.2025/color2_hu_a12feaf266d7d3c0.jpeg&#34;&#xA;        alt=&#34;&#34;&#xA;        loading=&#34;lazy&#34;&#xA;        decoding=&#34;async&#34;&#xA;        width=&#34;800&#34;&#xA;      /&gt;&#xA;    &lt;/picture&gt;&#xA;    &#xA;  &lt;/figure&gt;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;  &#xA;  &#xA;&#xA;  &lt;figure class=&#34;img-responsive&#34;&gt;&#xA;    &lt;picture&gt;&#xA;      &lt;source srcset=&#34;http://localhost:1313/w16.2025/color3_hu_c83f77928844695e.webp&#34; type=&#34;image/webp&#34;&gt;&#xA;      &lt;source srcset=&#34;http://localhost:1313/w16.2025/color3_hu_d5b485a37f72f915.jpeg&#34; type=&#34;image/jpeg&#34;&gt;&#xA;      &lt;img&#xA;        src=&#34;http://localhost:1313/w16.2025/color3_hu_d5b485a37f72f915.jpeg&#34;&#xA;        alt=&#34;&#34;&#xA;        loading=&#34;lazy&#34;&#xA;        decoding=&#34;async&#34;&#xA;        width=&#34;800&#34;&#xA;      /&gt;&#xA;    &lt;/picture&gt;&#xA;    &#xA;  &lt;/figure&gt;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;  &#xA;  &#xA;&#xA;  &lt;figure class=&#34;img-responsive&#34;&gt;&#xA;    &lt;picture&gt;&#xA;      &lt;source srcset=&#34;http://localhost:1313/w16.2025/color4_hu_1765369bb9fbd92b.webp&#34; type=&#34;image/webp&#34;&gt;&#xA;      &lt;source srcset=&#34;http://localhost:1313/w16.2025/color4_hu_b6729e81c7fe7801.jpeg&#34; type=&#34;image/jpeg&#34;&gt;&#xA;      &lt;img&#xA;        src=&#34;http://localhost:1313/w16.2025/color4_hu_b6729e81c7fe7801.jpeg&#34;&#xA;        alt=&#34;&#34;&#xA;        loading=&#34;lazy&#34;&#xA;        decoding=&#34;async&#34;&#xA;        width=&#34;800&#34;&#xA;      /&gt;&#xA;    &lt;/picture&gt;&#xA;    &#xA;  &lt;/figure&gt;&#xA;&#xA;&#xA;&#xA;&#xA;&lt;/div&gt;&#xA;&#xA;&lt;style&gt;&#xA;.img-grid {&#xA;  display: grid;&#xA;  gap: 1rem;&#xA;  grid-template-columns: 1fr;  &#xA;  margin-bottom: 2rem;&#xA;}&#xA;&#xA;@media (min-width: 600px) {&#xA;  .img-grid {&#xA;    grid-template-columns: repeat(2, 1fr);  &#xA;  }&#xA;}&#xA;&#xA;@media (min-width: 1024px) {&#xA;  .img-grid {&#xA;    grid-template-columns: repeat(3, 1fr);  &#xA;  }&#xA;}&#xA;&#xA;.img-grid figure {&#xA;  margin: 0;&#xA;}&#xA;&#xA;.img-grid img {&#xA;  width: 100%;&#xA;  height: auto;&#xA;  border-radius: 8px;&#xA;  display: block;&#xA;}&#xA;&#xA;.img-grid figcaption {&#xA;  font-size: 0.9rem;&#xA;  text-align: center;&#xA;  color: #555;&#xA;  margin-top: 0.3rem;&#xA;}&#xA;&lt;/style&gt;&#xA;&#xA;&lt;p&gt;Day 2 | Fun with science / Arvind Gupta Toys&lt;/p&gt;</description>
+      <description>&lt;p&gt;Day 1 | Natural Color Making&lt;/p&gt;&#xA;&lt;div class=&#34;img-grid&#34;&gt;&#xA;  &#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;  &#xA;  &#xA;&#xA;  &lt;figure class=&#34;img-responsive&#34;&gt;&#xA;    &lt;picture&gt;&#xA;      &lt;source srcset=&#34;http://localhost:1313/w16.2025/color1_hu_118d730a89af3acc.webp&#34; type=&#34;image/webp&#34;&gt;&#xA;      &lt;source srcset=&#34;http://localhost:1313/w16.2025/color1_hu_e90f3bdbb7d8927e.jpeg&#34; type=&#34;image/jpeg&#34;&gt;&#xA;      &lt;img&#xA;        src=&#34;http://localhost:1313/w16.2025/color1_hu_e90f3bdbb7d8927e.jpeg&#34;&#xA;        alt=&#34;&#34;&#xA;        loading=&#34;lazy&#34;&#xA;        decoding=&#34;async&#34;&#xA;        width=&#34;800&#34;&#xA;      /&gt;&#xA;    &lt;/picture&gt;&#xA;    &#xA;  &lt;/figure&gt;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;  &#xA;  &#xA;&#xA;  &lt;figure class=&#34;img-responsive&#34;&gt;&#xA;    &lt;picture&gt;&#xA;      &lt;source srcset=&#34;http://localhost:1313/w16.2025/color2_hu_a6f47257b3dce653.webp&#34; type=&#34;image/webp&#34;&gt;&#xA;      &lt;source srcset=&#34;http://localhost:1313/w16.2025/color2_hu_a12feaf266d7d3c0.jpeg&#34; type=&#34;image/jpeg&#34;&gt;&#xA;      &lt;img&#xA;        src=&#34;http://localhost:1313/w16.2025/color2_hu_a12feaf266d7d3c0.jpeg&#34;&#xA;        alt=&#34;&#34;&#xA;        loading=&#34;lazy&#34;&#xA;        decoding=&#34;async&#34;&#xA;        width=&#34;800&#34;&#xA;      /&gt;&#xA;    &lt;/picture&gt;&#xA;    &#xA;  &lt;/figure&gt;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;  &#xA;  &#xA;&#xA;  &lt;figure class=&#34;img-responsive&#34;&gt;&#xA;    &lt;picture&gt;&#xA;      &lt;source srcset=&#34;http://localhost:1313/w16.2025/color3_hu_c83f77928844695e.webp&#34; type=&#34;image/webp&#34;&gt;&#xA;      &lt;source srcset=&#34;http://localhost:1313/w16.2025/color3_hu_d5b485a37f72f915.jpeg&#34; type=&#34;image/jpeg&#34;&gt;&#xA;      &lt;img&#xA;        src=&#34;http://localhost:1313/w16.2025/color3_hu_d5b485a37f72f915.jpeg&#34;&#xA;        alt=&#34;&#34;&#xA;        loading=&#34;lazy&#34;&#xA;        decoding=&#34;async&#34;&#xA;        width=&#34;800&#34;&#xA;      /&gt;&#xA;    &lt;/picture&gt;&#xA;    &#xA;  &lt;/figure&gt;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;  &#xA;  &#xA;&#xA;  &lt;figure class=&#34;img-responsive&#34;&gt;&#xA;    &lt;picture&gt;&#xA;      &lt;source srcset=&#34;http://localhost:1313/w16.2025/color4_hu_1765369bb9fbd92b.webp&#34; type=&#34;image/webp&#34;&gt;&#xA;      &lt;source srcset=&#34;http://localhost:1313/w16.2025/color4_hu_b6729e81c7fe7801.jpeg&#34; type=&#34;image/jpeg&#34;&gt;&#xA;      &lt;img&#xA;        src=&#34;http://localhost:1313/w16.2025/color4_hu_b6729e81c7fe7801.jpeg&#34;&#xA;        alt=&#34;&#34;&#xA;        loading=&#34;lazy&#34;&#xA;        decoding=&#34;async&#34;&#xA;        width=&#34;800&#34;&#xA;      /&gt;&#xA;    &lt;/picture&gt;&#xA;    &#xA;  &lt;/figure&gt;&#xA;&#xA;&#xA;&#xA;&#xA;&lt;/div&gt;&#xA;&#xA;&lt;style&gt;&#xA;.img-grid {&#xA;  display: grid;&#xA;  gap: 1rem;&#xA;  grid-template-columns: 1fr;           &#xA;  align-items: start;&#xA;  margin: 2rem 0;&#xA;}&#xA;&#xA;@media (min-width: 600px) {&#xA;  .img-grid {&#xA;    grid-template-columns: repeat(2, 1fr);   &#xA;  }&#xA;}&#xA;&#xA; &#xA;&#xA;.img-grid figure {&#xA;  margin: 0;&#xA;  padding: 0;&#xA;  height: auto !important;&#xA;  border: 0;&#xA;  box-shadow: none;&#xA;  background: none;&#xA;}&#xA;&#xA;.img-grid figure img,&#xA;.img-grid &gt; img,&#xA;.img-grid p img {&#xA;  width: 100%;&#xA;  height: auto !important;&#xA;  max-height: none !important;&#xA;  aspect-ratio: 4 / 3;&#xA;  object-fit: cover;       &#xA;  border-radius: 8px;&#xA;  display: block;&#xA;}&#xA;&#xA;.img-grid p {&#xA;  margin: 0;                &#xA;}&#xA;&#xA;.img-grid figcaption {&#xA;  font-size: 0.9rem;&#xA;  text-align: center;&#xA;  color: #555;&#xA;  margin-top: 0.3rem;&#xA;}&#xA;&lt;/style&gt;&#xA;&lt;p&gt;Day 2 | Fun with science / Arvind Gupta Toys&lt;/p&gt;</description>
       <content:encoded><![CDATA[<p>Day 1 | Natural Color Making</p>
 <div class="img-grid">
   
@@ -882,31 +901,42 @@ They shape how we see the world — and how we treat it.</p>
 .img-grid {
   display: grid;
   gap: 1rem;
-  grid-template-columns: 1fr;  
-  margin-bottom: 2rem;
+  grid-template-columns: 1fr;           
+  align-items: start;
+  margin: 2rem 0;
 }
 
 @media (min-width: 600px) {
   .img-grid {
-    grid-template-columns: repeat(2, 1fr);  
+    grid-template-columns: repeat(2, 1fr);   
   }
 }
 
-@media (min-width: 1024px) {
-  .img-grid {
-    grid-template-columns: repeat(3, 1fr);  
-  }
-}
+ 
 
 .img-grid figure {
   margin: 0;
+  padding: 0;
+  height: auto !important;
+  border: 0;
+  box-shadow: none;
+  background: none;
 }
 
-.img-grid img {
+.img-grid figure img,
+.img-grid > img,
+.img-grid p img {
   width: 100%;
-  height: auto;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;       
   border-radius: 8px;
   display: block;
+}
+
+.img-grid p {
+  margin: 0;                
 }
 
 .img-grid figcaption {
@@ -916,7 +946,6 @@ They shape how we see the world — and how we treat it.</p>
   margin-top: 0.3rem;
 }
 </style>
-
 <p>Day 2 | Fun with science / Arvind Gupta Toys</p>
 <div class="img-grid">
   
@@ -1101,31 +1130,42 @@ They shape how we see the world — and how we treat it.</p>
 .img-grid {
   display: grid;
   gap: 1rem;
-  grid-template-columns: 1fr;  
-  margin-bottom: 2rem;
+  grid-template-columns: 1fr;           
+  align-items: start;
+  margin: 2rem 0;
 }
 
 @media (min-width: 600px) {
   .img-grid {
-    grid-template-columns: repeat(2, 1fr);  
+    grid-template-columns: repeat(2, 1fr);   
   }
 }
 
-@media (min-width: 1024px) {
-  .img-grid {
-    grid-template-columns: repeat(3, 1fr);  
-  }
-}
+ 
 
 .img-grid figure {
   margin: 0;
+  padding: 0;
+  height: auto !important;
+  border: 0;
+  box-shadow: none;
+  background: none;
 }
 
-.img-grid img {
+.img-grid figure img,
+.img-grid > img,
+.img-grid p img {
   width: 100%;
-  height: auto;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;       
   border-radius: 8px;
   display: block;
+}
+
+.img-grid p {
+  margin: 0;                
 }
 
 .img-grid figcaption {
@@ -1135,7 +1175,6 @@ They shape how we see the world — and how we treat it.</p>
   margin-top: 0.3rem;
 }
 </style>
-
 <p>Summer Workshop | Vijaya Foundation, Ahemdabad | 19th &amp; 20th April 2025</p>
 ]]></content:encoded>
     </item>
