@@ -1610,3 +1610,10 @@ p:lang(hi), p:lang(gu) {
 .tag:hover {
   opacity: 1;
 }
+
+/* keep title and menu on one row on desktop */
+@media (min-width: 769px) {
+  .site-header { flex-wrap: nowrap; gap: 1rem; }
+  .brand { flex: 0 0 auto; white-space: nowrap; }
+  .menu { gap: 1rem; }
+}
