@@ -109,7 +109,7 @@ a:hover .dot,a:focus-visible .dot,#peek:checked ~ .wrap .dot{opacity:0}
            alt="{{ .Params.alt }}">
       <svg viewBox="0 0 {{ .Params.grid_w | default 1200 }} {{ .Params.grid_h | default 1034 }}" aria-label="Interactive map of my work">
         {{- range $i, $h := .Params.hotspots }}
-        {{- $g := index hugo.Data.hotspots $h.object }}
+        {{- $g := index site.Data.hotspots $h.object }}
         {{- if $g }}
         <a href="{{ $h.page | relURL }}" aria-label="{{ $h.label }}" style="--i:{{ $i }}">
           {{- with $g.circle }}
