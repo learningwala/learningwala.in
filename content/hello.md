@@ -28,7 +28,14 @@ As an artist I am interested in writing, theater and multi sensorial storytellin
 ### How do I use this space :
 
 1. I use this space as living portfolio of my practice and philosophy. Where I share selected work as an [Educator](/educator), [Artist](/artist) and [Philosopher](/philosophy).
-2. I use this space to write and share blog posts and weekly notes. I write posts related to - my work with children & educators ([Field Notes](/tags/field-notes)), philosophy & pedagogy ([learning resources](/tags/learning-resources)), my musings, [weekly notes](/tags/weekly-notes) and more ([Personal](/tags/personal/)).
+2. I use this space to **write & reflect :** 
+
+- [Blog](/blog/) - reflective notes on work with children and educators, collection of essays - resources on educational philosophy and pedagogy.
+- [Notes](/notes/) - musings, weekly notes, bookmarks, short note about anything and everything
+- [Raw Notes](http://simp.ly/p/x3bLyC) - collection of raw notes stored on my simple note app
+- [Old blog (From 2014 to 2024)](https://medium.com/learningwala)
+
+
 3. Read my [journey](/journey), [CV](/mihir-cv/) and my current life update on page called '[Now](/now)'
 4. You can find my raw now notes, side projects, experiments on page called ['wiki'](/wiki)
 5. You can use [rss feed](/index.xml) to get regular update from this website directly in your feed reader.
