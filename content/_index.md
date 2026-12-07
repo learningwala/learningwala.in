@@ -21,8 +21,8 @@ image_large: "images/home-1600.webp"
 #               ant-puppet, zhola, binoculars, thinkpad, rewild-badge,
 #               harmonica, seed-pod, dried-fruit, notebook, my-clock, toy-car
 hotspots:
-  - {object: sketchbook,    label: "Sketchbook",            page: "sketchbook"}
-  - {object: paints,        label: "Watercolours",          page: "sketchbook"}
+  - {object: sketchbook,    label: "Sketchbook",            page: "wiki/sketchbook"}
+  - {object: paints,        label: "Watercolours",          page: "wiki/sketchbook"}
   - {object: magazine,      label: "Children's Literature", page: "artist/#books"}
   - {object: optimist-book, label: "Philosophy",            page: "philosophy"}
   - {object: hindi-book,    label: "Pedagogy",              page: "educator/"}
