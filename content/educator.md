@@ -152,7 +152,9 @@ I am not interested in one of workshop or teacher training. I am more interested
 
 Email is the best way to reach me - 
 
-[learningwalamihir@gmail.com](mailto:learningwalamihir@gmail.com) | [WhatsApp](https://wa.me/919537068736?text=Hi%20Mihir%2C%20I%27d%20like%20to%20talk%20about%20working%20together.) | +91 9537068736
+[learningwalamihir@gmail.com](mailto:learningwalamihir@gmail.com)
+
+[WhatsApp](https://wa.me/919537068736?text=Hi%20Mihir%2C%20I%27d%20like%20to%20talk%20about%20working%20together.)| +91 9537068736
 
 {{< gallery label="Places and communities I have worked with" auto="true" >}}
 {{< gimg src="/journey/baxipanch.jpg" alt="Baxipanch" caption="Baxipanch" >}}

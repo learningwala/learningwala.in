@@ -20,7 +20,8 @@
    - Figures: old-style in running text, lining in headings, tables, notes
    - Line-height: 1.6 body, 1.22 headings
    - Scale: minor third (1.2), with H1 clamped independently
-   - Left-aligned, no forced justification, no auto-hyphenation
+   - Prose: justified with auto-hyphenation on wide screens, left-aligned
+     on phones (see "Prose alignment" near the end of this file)
 
    Palette (3 values, calm paperwhite)
    - Paper : #FCFBF8
@@ -1081,157 +1082,109 @@ pagefind-modal mark { background: var(--nav-background); color: var(--accent-blu
 .swatch-label { font-size: var(--fs--2); color: var(--text-color); font-weight: 500; }
 
 /* =========================================================
-   SMOOTH TABLE OF CONTENTS (ptoc)
+   CONTENTS BAR (ptoc) — one dropdown bar on every screen size
+   Opt-in per page with `ptoc: true` in front matter.
+   - Fixed to the top, fades in after the reader scrolls a little
+   - Shows the current section; tap/click to open the full list
+   - Bar text lines up with the reading column on wide screens
 ========================================================= */
 html:has(.ptoc) { scroll-padding-top: 4.5rem; }
 :is(h2, h3)[id] { scroll-margin-top: 4.5rem; }
 
 .ptoc {
-  --ptoc-w: 205px;
+  --ptoc-gutter: max(1rem, calc(50% - var(--width) / 2));
   position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
   z-index: 30;
   opacity: 0;
   visibility: hidden;
   transition: opacity 0.4s ease, visibility 0.4s ease;
 }
-.ptoc.is-visible { opacity: 0.78; visibility: visible; }
+.ptoc.is-visible { opacity: 0.94; visibility: visible; }
 .ptoc.is-visible:hover,
 .ptoc.is-visible:focus-within,
 .ptoc.is-open { opacity: 1; }
 
-.ptoc-title {
-  margin: 0 0 0.85rem;
-  font: 600 var(--fs--2)/1 var(--font-meta);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: color-mix(in srgb, var(--muted-color) 82%, transparent);
+/* The old sidebar title and sliding marker are not used any more */
+.ptoc-title, .ptoc-marker { display: none; }
+
+.ptoc-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  width: 100%;
+  height: 2.75rem;
+  margin: 0;
+  padding: 0 var(--ptoc-gutter);
+  border: 0;
+  border-bottom: 1px solid var(--soft-border);
+  background: color-mix(in srgb, var(--background-color) 94%, transparent);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  color: var(--text-color);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
 }
-.ptoc-progress { display: none; }
+.ptoc-label { flex: none; font: 600 var(--fs--2)/1 var(--font-meta); letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted-color); }
+.ptoc-current { flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font: 400 var(--fs--1)/1.2 var(--font-ui); color: var(--text-color); }
+.ptoc-chev { flex: none; color: var(--muted-color); transition: transform 0.25s ease; }
+.ptoc.is-open .ptoc-chev { transform: rotate(180deg); }
+
+.ptoc-progress {
+  display: block;
+  position: absolute;
+  left: 0;
+  top: calc(2.75rem - 1px);
+  width: 100%;
+  height: 1px;
+  background: color-mix(in srgb, var(--link-color) 40%, transparent);
+  transform-origin: left;
+  transform: scaleX(var(--p, 0));
+}
+
+.ptoc-panel {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  max-height: min(65vh, 26rem);
+  overflow-y: auto;
+  padding: 0.5rem var(--ptoc-gutter) 1rem;
+  background: var(--background-color);
+  border-bottom: 1px solid var(--soft-border);
+  box-shadow: 0 14px 28px -20px rgba(0, 0, 0, 0.28);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-6px);
+  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+}
+.ptoc.is-open .ptoc-panel { opacity: 1; visibility: visible; transform: none; }
+
+/* The list inside the dropdown */
 .ptoc #TableOfContents ul { list-style: none; margin: 0; padding: 0; }
 .ptoc #TableOfContents li { margin: 0; line-height: 1.35; }
 .ptoc #TableOfContents a {
   display: block;
-  padding: 0.28rem 0;
+  padding: 0.42rem 0;
   font: 400 var(--fs--1)/1.38 var(--font-ui);
   color: color-mix(in srgb, var(--muted-color) 88%, transparent);
   border: none;
-  transition: color 0.25s ease, transform 0.25s ease;
+  transition: color 0.25s ease;
 }
 .ptoc #TableOfContents a:hover { color: var(--text-color); border: none; }
 .ptoc #TableOfContents li.is-current > a { color: var(--text-color); }
-.ptoc #TableOfContents a.is-active {
-  color: color-mix(in srgb, var(--heading-color) 82%, var(--link-color) 18%);
-  font-weight: 500;
-  transform: translateX(2px);
-}
+.ptoc #TableOfContents a.is-active { color: var(--heading-color); font-weight: 500; }
 .ptoc #TableOfContents a:focus-visible { outline: 1px dashed var(--muted-color); outline-offset: 3px; }
 
-.ptoc-sub-in ul { padding-left: 0.85rem; }
-.ptoc-sub-in a { font-size: var(--fs--2); }
-.ptoc.is-enhanced .ptoc-sub { display: grid; grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows 0.35s ease, opacity 0.3s ease; }
-.ptoc.is-enhanced .ptoc-sub.is-open { grid-template-rows: 1fr; opacity: 1; }
+/* Sub-sections stay open inside the dropdown */
+.ptoc.is-enhanced .ptoc-sub { display: grid; grid-template-rows: 1fr; opacity: 1; }
 .ptoc-sub-in { min-height: 0; overflow: hidden; }
-.ptoc-marker {
-  position: absolute;
-  left: 0;
-  top: 0;
-  width: 2px;
-  border-radius: 2px;
-  background: color-mix(in srgb, var(--link-color) 50%, var(--rule-color));
-  opacity: 0;
-  pointer-events: none;
-  transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), height 0.3s ease, opacity 0.25s ease;
-}
-
-@media (min-width: 1241px) {
-  .ptoc { top: 7rem; left: calc(50% - (var(--width) / 2) - 1.75rem - var(--ptoc-w)); width: var(--ptoc-w); }
-  .ptoc.is-over-wk { opacity: 0 !important; visibility: hidden !important; pointer-events: none; }
-  .ptoc-bar { display: none; }
-  .ptoc-panel {
-    position: relative;
-    max-height: calc(100vh - 11rem);
-    overflow-y: auto;
-    padding: 0 0 0.5rem 1.1rem;
-    scrollbar-width: none;
-    overscroll-behavior: contain;
-  }
-  .ptoc-panel::-webkit-scrollbar { display: none; }
-  .ptoc-panel::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 1px; background: var(--soft-border); }
-  .ptoc-panel::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    top: 0;
-    bottom: 0;
-    width: 1px;
-    background: var(--link-color);
-    opacity: 0.22;
-    transform-origin: top;
-    transform: scaleY(var(--p, 0));
-  }
-}
-
-@media (max-width: 1240px) {
-  .ptoc { top: 0; left: 0; right: 0; width: auto; }
-  .ptoc.is-visible { opacity: 0.94; }
-  .ptoc-title, .ptoc-marker { display: none; }
-  .ptoc-bar {
-    display: flex;
-    align-items: center;
-    gap: 0.7rem;
-    width: 100%;
-    height: 2.75rem;
-    margin: 0;
-    padding: 0 1rem;
-    border: 0;
-    border-bottom: 1px solid var(--soft-border);
-    background: color-mix(in srgb, var(--background-color) 94%, transparent);
-    -webkit-backdrop-filter: blur(6px);
-    backdrop-filter: blur(6px);
-    color: var(--text-color);
-    font: inherit;
-    text-align: left;
-    cursor: pointer;
-  }
-  .ptoc-label { flex: none; font: 600 var(--fs--2)/1 var(--font-meta); letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted-color); }
-  .ptoc-current { flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font: 400 var(--fs--1)/1.2 var(--font-ui); color: var(--text-color); }
-  .ptoc-chev { flex: none; color: var(--muted-color); transition: transform 0.25s ease; }
-  .ptoc.is-open .ptoc-chev { transform: rotate(180deg); }
-  .ptoc-progress {
-    display: block;
-    position: absolute;
-    left: 0;
-    top: calc(2.75rem - 1px);
-    width: 100%;
-    height: 1px;
-    background: color-mix(in srgb, var(--link-color) 40%, transparent);
-    transform-origin: left;
-    transform: scaleX(var(--p, 0));
-  }
-  .ptoc-panel {
-    position: absolute;
-    top: 100%;
-    left: 0;
-    right: 0;
-    max-height: min(65vh, 26rem);
-    overflow-y: auto;
-    padding: 0.5rem 1rem 1rem;
-    background: var(--background-color);
-    border-bottom: 1px solid var(--soft-border);
-    box-shadow: 0 14px 28px -20px rgba(0, 0, 0, 0.28);
-    opacity: 0;
-    visibility: hidden;
-    transform: translateY(-6px);
-    transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
-  }
-  .ptoc.is-open .ptoc-panel { opacity: 1; visibility: visible; transform: none; }
-  .ptoc #TableOfContents a { padding: 0.42rem 0; font-size: var(--fs--1); }
-  .ptoc #TableOfContents a.is-active { transform: none; font-weight: 500; color: var(--heading-color); }
-  .ptoc.is-enhanced .ptoc-sub { grid-template-rows: 1fr; opacity: 1; }
-}
 
 @media (prefers-reduced-motion: reduce) {
-  .ptoc, .ptoc-sub, .ptoc-marker, .ptoc-panel, .ptoc-chev, .ptoc #TableOfContents a { transition: none !important; }
+  .ptoc, .ptoc-panel, .ptoc-chev, .ptoc #TableOfContents a { transition: none !important; }
 }
 @media print { .ptoc { display: none; } }
 
@@ -1266,7 +1219,6 @@ html:has(.ptoc) { scroll-padding-top: 4.5rem; }
    SIDENOTES & FOOTNOTES
    - Sidenotes: numbered notes in the right margin on wide screens;
      on narrower screens the number becomes a tap-to-reveal inline note.
-     (Right side is used because the table of contents lives on the left.)
    - Footnotes: Hugo's built-in [^1] notes, quietly styled at the end.
 ========================================================= */
 .post-content, main { counter-reset: sidenote; }
@@ -1510,8 +1462,6 @@ p:lang(hi), p:lang(gu) {
     padding-left: 0;
     border-left: 0;
   }
-  /* The floating table of contents also lives in the left margin */
-  body:has(.margin-left) .ptoc { display: none; }
 }
 
 /* --- Contents-page list (section index) --- */
@@ -1576,44 +1526,169 @@ p:lang(hi), p:lang(gu) {
   font-variant-numeric: lining-nums;
 }
 
-/* --- Date above the post title --- */
+/* --- Date above the post title (Alegreya) --- */
 .post-head-date {
   display: block;
   margin-bottom: 0.9rem;
+  font-family: "Alegreya", Georgia, serif;
 }
 
+/* --- Post tags: plain text with a # in front --- */
 .post-tags {
-  margin-top: 2.5rem;
-  padding-top: 1.25rem;
-  border-top: 1px solid currentColor; /* swap for your site's rule colour, e.g. var(--border) */
+  margin-top: 2rem;
 }
 
 .tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
   list-style: none;
   margin: 0;
   padding: 0;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
 }
 
 .tag {
-  display: inline-block;
-  padding: 0.15rem 0.7rem;
-  font-size: 0.85em;
+  background: none;
+  border: 0;
+  padding: 0;
+  font-size: 0.95rem;
   text-decoration: none;
-  border: 1px solid currentColor;
-  border-radius: 999px;
   opacity: 0.75;
+}
+
+.tag::before {
+  content: "#";
 }
 
 .tag:hover {
   opacity: 1;
+  text-decoration: underline;
 }
 
-/* keep title and menu on one row on desktop */
-@media (min-width: 769px) {
-  .site-header { flex-wrap: nowrap; gap: 1rem; }
-  .brand { flex: 0 0 auto; white-space: nowrap; }
-  .menu { gap: 1rem; }
+/* --- "Back to all posts" link at the end of every post --- */
+.post-back {
+  margin: 2.5rem 0 0;
+  font-size: 0.95rem;
 }
+
+.post-back a {
+  text-decoration: none;
+  opacity: 0.8;
+}
+
+.post-back a:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+/* Add to the end of style.css */
+
+/* --- Tags page (/tags/) --- */
+.tags-index { list-style: none; margin: 0; padding: 0; }
+.tags-index li { margin: 0 0 1.75rem; padding: 0; }
+
+.tags-index a,
+.tags-index a:visited {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1.5rem;
+  color: var(--heading-color);
+  text-decoration: none;
+}
+
+.tags-index-name {
+  font-size: calc(var(--fs-0) * 1.1);
+  font-weight: 500;
+  line-height: 1.3;
+  transition: color 0.2s ease;
+}
+.tags-index-name::before { content: "#"; color: var(--muted-color); }
+
+.tags-index-count {
+  font-size: calc(var(--fs-0) * 1.05);
+  font-weight: 500;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.tags-index a:hover .tags-index-name { color: var(--link-color); }
+
+/* =========================================================
+   SIDE LABEL: "Browse by tag"
+   A small vertical label in the right margin, like the running
+   label on the edge of a book page. It stays in view while you
+   scroll the list. Same font as the list titles, smaller.
+   Replaces the old .tags-link rules (delete those).
+   Add to the end of style.css.
+========================================================= */
+.idx-body { position: relative; }
+
+.tags-side {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(100% + 1.75rem);
+  width: max-content;
+  pointer-events: none;
+}
+
+.tags-side a,
+.tags-side a:visited {
+  position: sticky;
+  top: 2rem;
+  display: inline-block;
+  writing-mode: vertical-rl;          /* reads top to bottom, like a book spine label */
+  font-family: var(--font-display);   /* Alegreya, same as the list */
+  font-size: var(--fs--1);
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  color: var(--muted-color);
+  text-decoration: none;
+  pointer-events: auto;
+  transition: color 0.2s ease;
+}
+.tags-side a:hover { color: var(--link-color); }
+
+/* Narrow screens have no margin to sit in: show it quietly under the heading */
+@media (max-width: 760px) {
+  .tags-side {
+    position: static;
+    width: auto;
+    margin: -1.75rem 0 2rem;
+    text-align: center;
+    pointer-events: auto;
+  }
+  .tags-side a,
+  .tags-side a:visited {
+    position: static;
+    writing-mode: horizontal-tb;
+  }
+}
+
+
+/* --- "See more" under the list --- */
+.idx-item[hidden] { display: none; }
+
+.idx-more {
+  margin: 2.5rem 0 0;
+  text-align: center;
+}
+.idx-more[hidden] { display: none; }
+
+.idx-more-btn {
+  margin: 0;
+  padding: 0.3rem 0.2rem;
+  border: 0;
+  background: none;
+  font-family: var(--font-display);   /* Alegreya, same as the list */
+  font-size: var(--fs-0);
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--muted-color);
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+.idx-more-btn::after { content: " \2193"; }
+.idx-more-btn:hover { color: var(--link-color); }
+.idx-more-btn:focus-visible { outline: 2px dashed var(--heading-color); outline-offset: 4px; border-radius: 2px; }

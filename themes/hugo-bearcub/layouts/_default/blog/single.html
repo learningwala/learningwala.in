@@ -2,6 +2,7 @@
      Date stays above the title. Subtitle / description are not shown here.
      Tags (from the `tags` front matter) are listed at the end of the post.
      A `***` (horizontal rule) in markdown is shown as a centered asterisk instead of a line.
+     A "Back to all posts" link is shown at the end of every post.
      This version uses the classes in style.css. */}}
 {{ define "main" }}
 <article class="post">
@@ -24,6 +25,10 @@
     </ul>
   </footer>
   {{ end }}
+
+  <p class="post-back">
+    <a href="/blog">&larr; Back to all posts</a>
+  </p>
 
 </article>
 

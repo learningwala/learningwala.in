@@ -1,6 +1,11 @@
 {{/* Section list laid out like a book's table of contents.
      Save as layouts/_default/list.html (or layouts/<section>/list.html for one section).
-     Subtitle / description are not shown here. */}}
+     Subtitle / description are not shown here.
+     - Shows the first 10 entries, then a "See more" button reveals 10 more each time.
+       (Change data-page-size below. Without JavaScript, all entries are shown.)
+     - A vertical "Browse by tag" label sits in the right margin (like a book's side label) on the
+       sections named below, and on tag pages. On narrow screens it moves under the heading.
+       To add another section, add its folder name to the slice, e.g. (slice "blog" "notes" "wiki"). */}}
 {{ define "main" }}
 <header class="idx-head">
   <h1>{{ .Title }}</h1>
@@ -8,14 +13,44 @@
 
 {{ $pages := .RegularPages.ByDate.Reverse }}
 {{ $total := len $pages }}
-<ol class="idx-list">
-  {{ range $i, $p := $pages }}
-  <li class="idx-item{{ if or (eq $i 0) $p.Params.star }} is-new{{ end }}">
-    <a class="idx-link" href="{{ $p.RelPermalink }}">
-      <span class="idx-t">{{ $p.Title }}</span>
-      <span class="idx-n" aria-hidden="true">{{ sub $total $i }}</span>
-    </a>
-  </li>
+<div class="idx-body">
+  {{ if or (in (slice "blog" "notes") .Section) (eq .Kind "term") }}
+  <div class="tags-side"><a href="{{ "tags/" | relURL }}">Browse by tag</a></div>
   {{ end }}
-</ol>
+
+  <ol class="idx-list" data-page-size="10">
+    {{ range $i, $p := $pages }}
+    <li class="idx-item{{ if or (eq $i 0) $p.Params.star }} is-new{{ end }}">
+      <a class="idx-link" href="{{ $p.RelPermalink }}">
+        <span class="idx-t">{{ $p.Title }}</span>
+        <span class="idx-n" aria-hidden="true">{{ sub $total $i }}</span>
+      </a>
+    </li>
+    {{ end }}
+  </ol>
+
+  <p class="idx-more" hidden><button type="button" class="idx-more-btn">See more</button></p>
+</div>
+
+<script>
+(function () {
+  var list = document.querySelector('.idx-list');
+  var more = document.querySelector('.idx-more');
+  if (!list || !more) return;
+  var size = parseInt(list.getAttribute('data-page-size'), 10) || 10;
+  var items = [].slice.call(list.children);
+  if (items.length <= size) return;
+
+  var shown = size;
+  items.forEach(function (li, i) { if (i >= size) li.hidden = true; });
+  more.hidden = false;
+
+  more.querySelector('button').addEventListener('click', function () {
+    var next = Math.min(shown + size, items.length);
+    for (var i = shown; i < next; i++) items[i].hidden = false;
+    shown = next;
+    if (shown >= items.length) more.hidden = true;
+  });
+})();
+</script>
 {{ end }}
