@@ -59,7 +59,7 @@ Articles and other published work.
 - [Gamle Mein Jungle by Vinod Kumar Shukla](https://drive.google.com/file/d/1sKkTLxn8O14zU0wGwDa0jjtNTq_o6eVs/view): book review, The Book Review Magazine
 - [How to develop imagination skill](https://balmurtionline.com/2020/12/01/december2020-issue1-ank6/): article, Balmurti Online
 - [Science of learning](https://medium.com/learningwala/%E0%AA%85%E0%AA%A7%E0%AB%8D%E0%AA%AF%E0%AA%BE%E0%AA%AA%E0%AA%A8-%E0%AA%95%E0%AA%B0%E0%AA%A4%E0%AA%AE%E0%AA%BE%E0%AA%82-%E0%AA%85%E0%AA%A7%E0%AB%8D%E0%AA%AF%E0%AA%AF%E0%AA%A8-%E0%AA%AE%E0%AA%B9%E0%AA%A4%E0%AB%8D%E0%AA%B5%E0%AA%A8%E0%AB%81-%E0%AA%9B%E0%AB%87-85593922eff8): article, Mid Day Gujarati
-- [बच्चों की कल्पनाशीलता को फिर से जगाना: जानदारों की दुनिया के साथ बच्चों का रिश्ता उन्हें कैसे ढालता है? - मिहिर पाठक](https://www.eklavya.in/pdfs/Sandarbh/Sandarbh_167/35-50_Cultivating_STEM_Habits_Part_1.pdf) : Article published in sandarbh magazine
+- [बच्चों की कल्पनाशीलता को फिर से जगाना: जानदारों की दुनिया के साथ बच्चों का रिश्ता उन्हें कैसे ढालता है? - मिहिर पाठक](https://drive.google.com/file/d/1_GjCzrEUYLN5sAfvQF4jY4pbHMZhdtM1/view?usp=sharing) : Article published in sandarbh magazine
 - [Pimple written and illustrated by Nandini Lal ](https://drive.google.com/file/d/12PwbawcXjEv6MiWpto7xaeHyJAfDTutJ/view?usp=sharing) : book review, The Book Review Magazine - Nov 2026
 
 ## Poems {#poems}

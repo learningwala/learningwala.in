@@ -3,9 +3,12 @@
      Tags (from the `tags` front matter) are listed at the end of the post.
      A `***` (horizontal rule) in markdown is shown as a centered asterisk instead of a line.
      A "Back to all posts" link is shown at the end of every post.
+     The Contents bar (ptoc) is shown only on posts with `ptoc: true` in their front matter.
      This version uses the classes in style.css. */}}
 {{ define "main" }}
 <article class="post">
+
+  {{ partial "ptoc.html" . }}
 
   <header class="post-head">
     <time class="post-head-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>

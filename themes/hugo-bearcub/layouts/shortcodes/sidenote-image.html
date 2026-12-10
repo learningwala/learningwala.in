@@ -1,0 +1,25 @@
+{{/* layouts/shortcodes/sidenote-image.html */}}
+{{/* Usage: {{< sidenote-image src="my-sketch.png" >}} (looks in assets/) */}}
+{{/* Or: {{< sidenote-image src="/images/my-sketch.png" >}} (looks in static/) */}}
+
+{{ $src := .Get "src" }}
+{{ $alt := .Get "alt" | default "Rough work sketch" }}
+{{ $finalSrc := $src }}
+
+{{/* Check if the image exists in the assets folder */}}
+{{ $resource := resources.Get $src }}
+
+{{ if $resource }}
+  {{/* If found in assets, resize it to max 400px wide and convert to webp */}}
+  {{ $resized := $resource.Resize "400x webp" }}
+  {{ $finalSrc = $resized.RelPermalink }}
+{{ else }}
+  {{/* If NOT found in assets, keep the original path (for static folder) */}}
+  {{ $finalSrc = $src }}
+{{ end }}
+
+<input type="checkbox" id="sn-img-{{ .Ordinal }}" class="sn-toggle">
+<label for="sn-img-{{ .Ordinal }}" class="sn-ref"></label>
+<aside class="sidenote sidenote-image">
+  <img src="{{ $finalSrc }}" alt="{{ $alt }}" loading="lazy">
+</aside>

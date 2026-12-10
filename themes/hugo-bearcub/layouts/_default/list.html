@@ -1,21 +1,33 @@
-{{/* Section list laid out like a book's table of contents.
-     Save as layouts/_default/list.html (or layouts/<section>/list.html for one section).
-     Subtitle / description are not shown here.
-     - Shows the first 10 entries, then a "See more" button reveals 10 more each time.
-       (Change data-page-size below. Without JavaScript, all entries are shown.)
-     - A vertical "Browse by tag" label sits in the right margin (like a book's side label) on the
-       sections named below, and on tag pages. On narrow screens it moves under the heading.
-       To add another section, add its folder name to the slice, e.g. (slice "blog" "notes" "wiki"). */}}
+{{/* Section list laid out like a book's table of contents. */}}
 {{ define "main" }}
+{{ $sideLinks := slice
+  (dict "label" "Old blog"       "url" "https://medium.com/learningwala")
+  (dict "label" "Published work" "url" "/artist/#articles")
+}}
+{{ $showTags  := or (in (slice "blog" "notes") .Section) (eq .Kind "term") }}
+{{ $showLinks := eq .Section "blog" }}
+
+{{ $pages := .RegularPages.ByDate.Reverse }}
+{{ $total := len $pages }}
+
 <header class="idx-head">
   <h1>{{ .Title }}</h1>
 </header>
 
-{{ $pages := .RegularPages.ByDate.Reverse }}
-{{ $total := len $pages }}
 <div class="idx-body">
-  {{ if or (in (slice "blog" "notes") .Section) (eq .Kind "term") }}
-  <div class="tags-side"><a href="{{ "tags/" | relURL }}">Browse by tag</a></div>
+  {{ if or $showTags $showLinks }}
+  <div class="idx-aux">
+    {{ if $showTags }}
+    <div class="tags-side"><a href="{{ "tags/" | relURL }}">Browse by tag</a></div>
+    {{ end }}
+    {{ if $showLinks }}
+    <div class="links-side">
+      <div class="links-side-in">
+        {{ range $sideLinks }}<a href="{{ .url }}">{{ .label }}</a>{{ end }}
+      </div>
+    </div>
+    {{ end }}
+  </div>
   {{ end }}
 
   <ol class="idx-list" data-page-size="10">
