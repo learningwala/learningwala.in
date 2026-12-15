@@ -1,15 +1,20 @@
-{{/* Save as layouts/_default/single.html (or layouts/blog/single.html for the blog only).
-     Date stays above the title. Subtitle / description are not shown here.
-     Tags (from the `tags` front matter) are listed at the end of the post.
-     A `***` (horizontal rule) in markdown is shown as a centered asterisk instead of a line.
-     A "Back to all posts" link is shown at the end of every post.
-     This version uses the classes in style.css. */}}
+{{/* Save as layouts/_default/single.html
+     Date above title. Optional subtitle below.
+     Tags listed at the end. Centered *** for section breaks.
+     Dynamic back link for Blog / Notes. */}}
 {{ define "main" }}
 <article class="post">
 
+  {{ partial "ptoc.html" . }}
+
   <header class="post-head">
-    <time class="post-head-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+    <time class="post-head-date" datetime="{{ .Date.Format "2006-01-02" }}">
+      {{ .Date.Format "January 2, 2006" }}
+    </time>
     <h1 class="post-head-title">{{ .Title }}</h1>
+    {{ with .Params.subtitle }}
+      <p class="post-head-sub">{{ . }}</p>
+    {{ end }}
   </header>
 
   <div class="post-content">
@@ -20,19 +25,26 @@
   <footer class="post-tags">
     <ul class="tag-list">
       {{ range . }}
-      <li><a class="tag" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
+      <li><a class="tag" href="{{ .RelPermalink }}">#{{ .LinkTitle }}</a></li>
       {{ end }}
     </ul>
   </footer>
   {{ end }}
 
+  {{/* Dynamic back link based on section */}}
+  {{ $section := .Section }}
+  {{ $sectionTitle := "posts" }}
+  {{ if eq $section "notes" }}{{ $sectionTitle = "notes" }}{{ end }}
+  {{ if eq $section "blog" }}{{ $sectionTitle = "posts" }}{{ end }}
+
   <p class="post-back">
-    <a href="/notes">&larr; Back to all notes</a>
+    <a href="/{{ $section }}/">&larr; Back to all {{ $sectionTitle }}</a>
   </p>
 
 </article>
 
 <style>
+/* Centered *** section breaks */
 .post-content hr {
   border: 0 !important;
   background: none !important;
@@ -48,6 +60,7 @@
   font-size: 1.6rem;
   line-height: 1;
   opacity: 0.7;
+  letter-spacing: 0.3em;
 }
 </style>
 {{ end }}

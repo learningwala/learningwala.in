@@ -1,0 +1,143 @@
+{{ define "main" }}
+<article class="page">
+
+  <header class="page-head page-head--with-tabs">
+    <nav class="sub-nav">
+      <ul>
+        <li><a href="/blog/">blog</a></li>
+        <li><a href="/notes/">notes</a></li>
+        <li><a href="/old-blog/">old blog</a></li>
+        <li><a href="/archive/" class="active">archive</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="post-content page-content">
+    {{ with .Content }}<div class="section-intro">{{ . }}</div>{{ end }}
+
+    {{ $blogPages := where site.RegularPages "Section" "blog" }}
+    {{ $notesPages := where site.RegularPages "Section" "notes" }}
+    {{ $allPosts := $blogPages | append $notesPages }}
+    {{ $allPosts = $allPosts.ByDate.Reverse }}
+
+    {{/* FILTERS */}}
+    <div class="archive-filters">
+
+      <div class="filter-group">
+        <span class="filter-label">Type</span>
+        <button class="filter-btn active" data-filter="type" data-value="all">All ({{ len $allPosts }})</button>
+        <button class="filter-btn" data-filter="type" data-value="blog">Blog ({{ len $blogPages }})</button>
+        <button class="filter-btn" data-filter="type" data-value="notes">Notes ({{ len $notesPages }})</button>
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label">Year</span>
+        <button class="filter-btn active" data-filter="year" data-value="all">All</button>
+        {{ range $allPosts.GroupByDate "2006" }}
+          <button class="filter-btn" data-filter="year" data-value="{{ .Key }}">{{ .Key }} ({{ len .Pages }})</button>
+        {{ end }}
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label">Month</span>
+        <button class="filter-btn active" data-filter="month" data-value="all">All</button>
+        {{ range $allPosts.GroupByDate "January" }}
+          <button class="filter-btn" data-filter="month" data-value="{{ .Key }}">{{ .Key }} ({{ len .Pages }})</button>
+        {{ end }}
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label">Tag</span>
+        <button class="filter-btn active" data-filter="tag" data-value="all">All</button>
+        {{ range $name, $taxonomy := site.Taxonomies.tags }}
+          <button class="filter-btn" data-filter="tag" data-value="{{ $name | urlize }}">#{{ $name }} ({{ len $taxonomy }})</button>
+        {{ end }}
+      </div>
+
+    </div>
+
+    {{/* LIVE COUNT */}}
+    <p class="archive-status" id="archive-status">
+      Showing <strong id="archive-count">{{ len $allPosts }}</strong> posts
+    </p>
+
+    {{/* LIST */}}
+    {{ range $allPosts.GroupByDate "2006" }}
+      <section class="archive-year" data-year="{{ .Key }}">
+        <h2 class="archive-year-label">{{ .Key }} ({{ len .Pages }})</h2>
+        <ul class="archive-list">
+          {{ range .Pages }}
+            {{ $tags := "" }}
+            {{ range .GetTerms "tags" }}{{ $tags = printf "%s %s" $tags (.LinkTitle | urlize) }}{{ end }}
+            <li class="archive-item"
+                data-year="{{ .Date.Format "2006" }}"
+                data-month="{{ .Date.Format "January" }}"
+                data-tags="{{ $tags }}"
+                data-type="{{ .Section }}">
+              <span class="archive-date">{{ .Date.Format "Jan 2" }}</span>
+              <a class="archive-link" href="{{ .RelPermalink }}">{{ .Title }}</a>
+              {{ with .Params.subtitle }}<span class="archive-sub">{{ . }}</span>{{ end }}
+              {{ with .GetTerms "tags" }}
+                <span class="archive-tags">({{ range $i, $t := . }}{{ if $i }}, {{ end }}{{ $t.LinkTitle }}{{ end }})</span>
+              {{ end }}
+            </li>
+          {{ end }}
+        </ul>
+      </section>
+    {{ end }}
+
+  </div>
+</article>
+
+<script>
+(function() {
+  const btns = document.querySelectorAll('.filter-btn');
+  const items = document.querySelectorAll('.archive-item');
+  const years = document.querySelectorAll('.archive-year');
+  const countEl = document.getElementById('archive-count');
+  const statusEl = document.getElementById('archive-status');
+
+  const active = { type: 'all', year: 'all', month: 'all', tag: 'all' };
+
+  function apply() {
+    let visibleCount = 0;
+
+    items.forEach(item => {
+      let show = true;
+      if (active.type !== 'all' && item.dataset.type !== active.type) show = false;
+      if (active.year !== 'all' && item.dataset.year !== active.year) show = false;
+      if (active.month !== 'all' && item.dataset.month !== active.month) show = false;
+      if (active.tag !== 'all' && !(item.dataset.tags || '').split(/\s+/).includes(active.tag)) show = false;
+      item.style.display = show ? '' : 'none';
+      if (show) visibleCount++;
+    });
+
+    years.forEach(y => {
+      const has = Array.from(y.querySelectorAll('.archive-item')).some(i => i.style.display !== 'none');
+      y.style.display = has ? '' : 'none';
+    });
+
+    // Update live status
+    countEl.textContent = visibleCount;
+    const parts = [];
+    if (active.type !== 'all') parts.push(active.type);
+    if (active.year !== 'all') parts.push(active.year);
+    if (active.month !== 'all') parts.push(active.month);
+    if (active.tag !== 'all') parts.push('#' + active.tag);
+    statusEl.innerHTML = 'Showing <strong>' + visibleCount + '</strong> posts' + (parts.length ? ' · ' + parts.join(' · ') : '');
+  }
+
+  btns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const f = btn.dataset.filter;
+      document.querySelectorAll(`.filter-btn[data-filter="${f}"]`).forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      active[f] = btn.dataset.value;
+      apply();
+    });
+  });
+
+  apply();
+})();
+</script>
+{{ end }}

@@ -1,0 +1,28 @@
+{{ define "main" }}
+<article class="page">
+
+  <header class="page-head page-head--with-tabs">
+    <nav class="sub-nav">
+      <ul>
+        <li>
+          <a href="{{ .RelPermalink }}" class="active">
+            /{{ .Title | lower }}
+          </a>
+        </li>
+        {{ range .Pages }}
+        <li>
+          <a href="{{ .RelPermalink }}">
+            {{ .Title | lower }}
+          </a>
+        </li>
+        {{ end }}
+      </ul>
+    </nav>
+  </header>
+
+  <div class="post-content page-content">
+    {{ .Content }}
+  </div>
+
+</article>
+{{ end }}

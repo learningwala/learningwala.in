@@ -39,6 +39,14 @@ layout : "Page"
   </a>
 </div>
 
+<a href="/wiki/kobacourseoutline" class="wiki-card">
+    <h3>Children lit, theater & alied arts | elective course - Dec 2026</h3>
+    <p>Koba PTC Collage</p>
+  </a>
+</div>
+
+
+
 ### Raw Notes
 
 <div class="wiki-grid">

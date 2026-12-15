@@ -1,0 +1,107 @@
+{{ define "main" }}
+<article class="page">
+
+  <header class="page-head page-head--with-tabs">
+    <nav class="sub-nav">
+      <ul>
+        <li><a href="{{ .RelPermalink }}" class="active">/{{ .Title | lower }}</a></li>
+        {{ if ne .Section "blog" }}<li><a href="/blog/">blog</a></li>{{ end }}
+        {{ if ne .Section "notes" }}<li><a href="/notes/">notes</a></li>{{ end }}
+        {{ if ne .Section "old-blog" }}<li><a href="https://medium.com/learningwala/">old blog</a></li>{{ end }}
+        {{ if ne .Section "artist" }}<li><a href="/artist/#articles">published work</a></li>{{ end }}
+        <li><a href="/archive/">archive</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  {{ if eq .Section "old-blog" }}
+    <div class="post-content page-content">
+      <div class="idx-body">
+        {{ $stories := hugo.Data.medium | default slice }}
+        {{ $untitled_data := hugo.Data.medium_untitled | default slice }}
+        {{ $untitled_clean := slice }}
+        {{ range $untitled_data }}
+          {{ $untitled_clean = $untitled_clean | append (dict "title" .title "date" .date "url" .url "lang" .lang) }}
+        {{ end }}
+        {{ $all_posts := $stories | append $untitled_clean }}
+        {{ $all_posts = sort $all_posts "date" "desc" }}
+
+        <ol class="idx-list" data-pagefind-body>
+          {{ $prev := "" }}
+          {{ range $all_posts }}
+            {{ $d := time .date }}
+            {{ $y := $d.Format "2006" }}
+            {{ if ne $y $prev }}
+            <li class="idx-year" aria-hidden="true">{{ $y }}</li>
+            {{ $prev = $y }}
+            {{ end }}
+            <li class="idx-item">
+              <a class="idx-link" href="{{ .url }}" rel="noopener">
+                <span class="idx-t" {{ if .lang }}lang="{{ .lang }}"{{ end }}>{{ .title }}</span>
+                <span class="idx-n">{{ $d.Format "2 Jan" }}</span>
+              </a>
+            </li>
+          {{ end }}
+        </ol>
+      </div>
+    </div>
+
+  {{ else }}
+    <div class="post-content page-content">
+      {{ with .Content }}<div class="section-intro">{{ . }}</div>{{ end }}
+
+      <ol class="idx-list" data-page-size="10">
+        {{ range $p := .RegularPages.ByDate.Reverse }}
+        <li class="idx-item">
+          <div class="idx-meta-top">
+            <span class="idx-date">{{ $p.Date.Format "2 Jan 2006" }}</span>
+            {{ with $p.GetTerms "tags" }}
+              <span class="idx-tags">
+                {{ range $i, $t := . }}
+                  {{ if $i }} · {{ end }}
+                  <a href="{{ $t.RelPermalink }}" class="idx-tag-link">#{{ $t.LinkTitle }}</a>
+                {{ end }}
+              </span>
+            {{ end }}
+          </div>
+          
+          <a class="idx-link" href="{{ $p.RelPermalink }}">
+            <span class="idx-t">{{ $p.Title }}</span>
+            {{ with $p.Params.subtitle }}
+              <span class="idx-sub">{{ . }}</span>
+            {{ end }}
+          </a>
+        </li>
+        {{ end }}
+      </ol>
+
+      <p class="idx-more" hidden><button type="button" class="idx-more-btn">See more</button></p>
+    </div>
+  {{ end }}
+
+</article>
+
+<script>
+(function () {
+  var list = document.querySelector('.idx-list');
+  var more = document.querySelector('.idx-more');
+  if (!list || !more) return;
+  var size = parseInt(list.getAttribute('data-page-size'), 10) || 10;
+  var items = [].slice.call(list.children);
+  if (items.length <= size) return;
+
+  var shown = size;
+  items.forEach(function (li, i) { if (i >= size) li.hidden = true; });
+  more.hidden = false;
+
+  more.querySelector('button').addEventListener('click', function () {
+    var next = Math.min(shown + size, items.length);
+    for (var i = shown; i < next; i++) items[i].hidden = false;
+    shown = next;
+    if (shown >= items.length) more.hidden = true;
+  });
+})();
+</script>
+{{ end }}
+
+

@@ -1,0 +1,41 @@
+{{/* Save as layouts/_default/medium.html */}}
+{{ define "main" }}
+<header class="idx-head">
+  <h1>{{ .Title }}</h1>
+</header>
+
+{{ with .Content }}
+<div class="post-content old-blog-intro">{{ . }}</div>
+{{ end }}
+
+{{/* 1. Safely load the main data */}}
+{{ $stories := hugo.Data.medium | default slice }}
+
+{{/* 2. Safely load the untitled data (if it exists) */}}
+{{ $untitled_data := hugo.Data.medium_untitled | default slice }}
+
+{{/* 3. Merge and sort */}}
+{{ $all_posts := $stories | append $untitled_data }}
+{{ $all_posts = sort $all_posts "date" "desc" }}
+
+{{/* 4. Mark this list for Pagefind to index everything inside it */}}
+<ol class="idx-list" data-pagefind-body>
+  {{ $prev := "" }}
+  {{ range $all_posts }}
+    {{ $d := time .date }}
+    {{ $y := $d.Format "2006" }}
+    
+    {{ if ne $y $prev }}
+    <li class="idx-year" aria-hidden="true">{{ $y }}</li>
+    {{ $prev = $y }}
+    {{ end }}
+    
+    <li class="idx-item">
+      <a class="idx-link" href="{{ .url }}" rel="noopener">
+        <span class="idx-t" {{ if .lang }}lang="{{ .lang }}"{{ end }}>{{ .title }}</span>
+        <span class="idx-n">{{ $d.Format "2 Jan" }}</span>
+      </a>
+    </li>
+  {{ end }}
+</ol>
+{{ end }}

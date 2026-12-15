@@ -1,0 +1,8 @@
+{{/* layouts/shortcodes/sidenote.html */}}
+{{/* Usage: {{< sidenote >}}Your note here.{{< /sidenote >}} */}}
+
+<input type="checkbox" id="sn-{{ .Ordinal }}" class="sn-toggle">
+<label for="sn-{{ .Ordinal }}" class="sn-ref"></label>
+<aside class="sidenote">
+  {{ .Inner | markdownify }}
+</aside>

@@ -1,10 +1,4 @@
-{{/* Save as layouts/_default/single.html (or layouts/blog/single.html for the blog only).
-     Date stays above the title. Subtitle / description are not shown here.
-     Tags (from the `tags` front matter) are listed at the end of the post.
-     A `***` (horizontal rule) in markdown is shown as a centered asterisk instead of a line.
-     A "Back to all posts" link is shown at the end of every post.
-     The Contents bar (ptoc) is shown only on posts with `ptoc: true` in their front matter.
-     This version uses the classes in style.css. */}}
+{{/* Save as layouts/_default/single.html */}}
 {{ define "main" }}
 <article class="post">
 
@@ -12,30 +6,42 @@
 
   <header class="post-head">
     <time class="post-head-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+    
     <h1 class="post-head-title">{{ .Title }}</h1>
+    
+    {{/* Subtitle */}}
+    {{ with .Params.subtitle }}
+      <p class="post-head-sub">{{ . }}</p>
+    {{ end }}
+
+    {{/* Tags under the title */}}
+    {{ with .GetTerms "tags" }}
+    <ul class="post-head-tags">
+      {{ range . }}
+      <li><a class="post-head-tag" href="{{ .RelPermalink }}">#{{ .LinkTitle }}</a></li>
+      {{ end }}
+    </ul>
+    {{ end }}
   </header>
 
   <div class="post-content">
     {{ .Content }}
   </div>
 
-  {{ with .GetTerms "tags" }}
-  <footer class="post-tags">
-    <ul class="tag-list">
-      {{ range . }}
-      <li><a class="tag" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
-      {{ end }}
-    </ul>
-  </footer>
-  {{ end }}
-
+  {{/* Dynamic Back to Section Link */}}
+  {{ $section := .Section }}
+  {{ $sectionTitle := "posts" }}
+  {{ if eq $section "notes" }}{{ $sectionTitle = "notes" }}{{ end }}
+  {{ if eq $section "blog" }}{{ $sectionTitle = "posts" }}{{ end }}
+  
   <p class="post-back">
-    <a href="/blog">&larr; Back to all posts</a>
+    <a href="/{{ $section }}/">&larr; Back to all {{ $sectionTitle }}</a>
   </p>
 
 </article>
 
 <style>
+/* Tufte-style section breaks (***) */
 .post-content hr {
   border: 0 !important;
   background: none !important;
@@ -51,6 +57,47 @@
   font-size: 1.6rem;
   line-height: 1;
   opacity: 0.7;
+  letter-spacing: 0.3em;
+}
+
+/* Sidenote styling for mobile to ensure it displays cleanly */
+.sidenote {
+  font-family: var(--font-ui);
+  font-size: var(--fs--1);
+  line-height: 1.55;
+}
+
+/* Ensure the subtitle uses your Alegreya italic */
+.post-head-sub {
+  margin-top: 0.5rem;
+  font-style: italic;
+  font-size: calc(var(--fs-0) * 1.12);
+  color: var(--blockquote-color);
+  font-weight: 400;
+}
+
+/* Tags under the title */
+.post-head-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+}
+
+.post-head-tag {
+  font-family: var(--font-meta);
+  font-size: 0.75rem;
+  color: var(--muted-color);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.post-head-tag:hover {
+  color: var(--link-color);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
 }
 </style>
 {{ end }}

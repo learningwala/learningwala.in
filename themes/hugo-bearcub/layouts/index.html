@@ -1,50 +1,122 @@
 {{ define "main" }}
-<section class="intro">
-  <div class="intro-text">
-    {{ with .Params.tagline }}<p class="hero-line">{{ . }}</p>{{ end }}
-    <div class="abstract">{{ .Content }}</div>
-  </div>
-  {{ with .Params.photo }}{{ with resources.Get . }}
-    {{ $img := .Fill "480x640 webp" }}
-    <figure class="intro-pic">
-      <img src="{{ $img.RelPermalink }}" width="240" height="320" alt="{{ $.Params.photo_alt }}">
-      {{ with $.Params.photo_caption }}<figcaption>{{ . }}</figcaption>{{ end }}
-    </figure>
-  {{ end }}{{ end }}
-</section>
-{{ with site.Data.chapters }}
-<section class="contents" id="contents" aria-labelledby="contents-h">
-  <h2 class="contents-head" id="contents-h">Contents</h2>
-  <ol class="contents-list">
-    {{ range . }}
-    <li>
-      <a class="contents-row" href="{{ .url | relURL }}">
-        <span class="cl-num">{{ if .num }}{{ printf "%02d" .num }}{{ else }}App.{{ end }}</span>
-        <span class="cl-body">
-          <span class="cl-line">
-            <span class="cl-title">{{ .title }}</span>
-            <span class="cl-dots" aria-hidden="true"></span>
-            <span class="cl-go" aria-hidden="true">→</span>
-          </span>
-          {{ with .summary }}<span class="cl-sum">{{ . }}</span>{{ end }}
-        </span>
-      </a>
-    </li>
-    {{ end }}
-  </ol>
-</section>
-{{ end }}
+<style>
+  /* Hide standard header and footer on homepage for a pure letter feel */
+  body.home .site-header,
+  body.home .site-footer { display: none !important; }
 
-<section class="latest">
-  <h2 class="contents-head">Latest</h2>
-  <ul class="post-list">
-    {{ range first 3 (where site.RegularPages "Section" "blog") }}
-    <li>
-      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 02" }}</time>
-      <a href="{{ .RelPermalink }}">{{ .Title }}</a>
-    </li>
-    {{ end }}
-  </ul>
-  <p class="all-posts"><a href="{{ "/blog/" | relURL }}">All posts →</a></p>
-</section>
+  /* Full-width body for uniform background, narrow reading column */
+  body.home {
+    max-width: 100% !important;
+    padding-top: 5rem !important;
+    padding-bottom: 4rem !important;
+  }
+
+  .letter-page {
+    max-width: 680px;
+    margin: 0 auto;
+    font-family: var(--font-body);
+    font-size: calc(var(--fs-0) * 1.08);
+    line-height: 1.75;
+    color: var(--text-color);
+  }
+
+  .letter-page p { margin-bottom: 1.5rem; }
+  .letter-page a {
+    color: var(--link-color);
+    text-decoration-color: color-mix(in srgb, var(--link-color) 45%, transparent);
+    text-underline-offset: 0.2em;
+  }
+  .letter-page a:hover { text-decoration-color: var(--link-color); }
+
+  /* --- The Letter Opener (Date + First Paragraph) --- */
+  .letter-page > p:first-of-type em:first-child {
+    display: block;
+    font-family: var(--font-meta);
+    font-size: 0.85rem;
+    font-style: normal;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--muted-color);
+    margin-bottom: 2rem;
+  }
+
+  .letter-page > p:first-of-type {
+    font-size: calc(var(--fs-0) * 1.15);
+    line-height: 1.6;
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+    color: var(--heading-color);
+  }
+
+  /* --- The "Where to go" Index --- */
+  .letter-page hr {
+    border: 0;
+    height: 1px;
+    background: var(--rule-color);
+    margin: 3rem 0 2rem;
+  }
+
+  .letter-page h3 {
+    font-family: var(--font-ui);
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--muted-color);
+    margin: 0 0 1.5rem;
+    border: none;
+    padding: 0;
+  }
+
+  .letter-page ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 2.5rem;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  @media (min-width: 600px) {
+    .letter-page ul {
+      grid-template-columns: 1fr 1fr;
+      gap: 1.2rem 2.5rem;
+    }
+  }
+
+  .letter-page ul li {
+    margin: 0;
+    line-height: 1.5;
+    font-size: 1.15rem;
+    padding-left: 0;
+  }
+
+  .letter-page ul li::before { content: none !important; }
+
+  .letter-page ul li a {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: var(--heading-color);
+    text-decoration: none;
+    display: inline-block;
+    margin-bottom: 0.1rem;
+  }
+  .letter-page ul li a:hover {
+    color: var(--link-color);
+    text-decoration: underline;
+  }
+  .letter-page ul li em {
+    color: var(--muted-color);
+    font-family: var(--font-body);
+    font-weight: 400;
+    font-size: 1.05rem;
+    font-style: italic;
+    display: block;
+  }
+</style>
+
+<div class="letter-page">
+  {{ .Content }}
+</div>
 {{ end }}

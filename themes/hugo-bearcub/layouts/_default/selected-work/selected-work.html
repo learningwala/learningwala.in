@@ -1,0 +1,31 @@
+{{ define "main" }}
+<article class="page">
+
+  <header class="page-head page-head--with-tabs">
+    <nav class="sub-nav">
+      <ul>
+        <li><a href="/educator/" class="{{ if eq .RelPermalink "/educator/" }}active{{ end }}">/educator</a></li>
+        <li><a href="/educator/selected-work/" class="active">selected work</a></li>
+        <li><a href="/educator/offerings/" class="{{ if eq .RelPermalink "/educator/offerings/" }}active{{ end }}">offerings</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="post-content page-content">
+    <div class="sw-list">
+      {{ range .Pages.ByDate }}
+      <a href="{{ .RelPermalink }}" class="sw-item">
+        <span class="sw-year">{{ .Date.Format "2006" }}</span>
+        <div class="sw-main">
+          <h2 class="sw-title">{{ .Title }}</h2>
+          {{ with .Params.subtitle }}
+            <p class="sw-sub">{{ . }}</p>
+          {{ end }}
+        </div>
+      </a>
+      {{ end }}
+    </div>
+  </div>
+
+</article>
+{{ end }}

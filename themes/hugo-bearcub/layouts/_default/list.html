@@ -1,7 +1,7 @@
 {{/* Section list laid out like a book's table of contents. */}}
 {{ define "main" }}
 {{ $sideLinks := slice
-  (dict "label" "Old blog"       "url" "https://medium.com/learningwala")
+  (dict "label" "Old blog"       "url" "/old-blog/")
   (dict "label" "Published work" "url" "/artist/#articles")
 }}
 {{ $showTags  := or (in (slice "blog" "notes") .Section) (eq .Kind "term") }}
@@ -33,10 +33,29 @@
   <ol class="idx-list" data-page-size="10">
     {{ range $i, $p := $pages }}
     <li class="idx-item{{ if or (eq $i 0) $p.Params.star }} is-new{{ end }}">
+      
+      {{/* 1. DATE */}}
+      <div class="idx-date">{{ $p.Date.Format "2 Jan 2006" }}</div>
+
+      {{/* 2. TITLE (No number) */}}
       <a class="idx-link" href="{{ $p.RelPermalink }}">
         <span class="idx-t">{{ $p.Title }}</span>
-        <span class="idx-n" aria-hidden="true">{{ sub $total $i }}</span>
       </a>
+
+      {{/* 3. SUBTITLE */}}
+      {{ with $p.Params.subtitle }}
+      <p class="idx-subtitle">{{ . }}</p>
+      {{ end }}
+
+      {{/* 4. TAGS */}}
+      {{ with $p.GetTerms "tags" }}
+      <ul class="idx-tags">
+        {{ range . }}
+        <li><a class="idx-tag" href="{{ .RelPermalink }}">#{{ .LinkTitle }}</a></li>
+        {{ end }}
+      </ul>
+      {{ end }}
+
     </li>
     {{ end }}
   </ol>

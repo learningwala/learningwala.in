@@ -1,18 +1,303 @@
 {{ define "main" }}
-<section class="intro">
-  {{ with .Params.photo }}
-    <figure class="intro-banner">
-      <img src="{{ . | relURL }}" alt="{{ $.Params.photo_alt }}"  width="700" height="394"   >
-            {{ with $.Params.photo_caption }}<figcaption>{{ . }}</figcaption>{{ end }}
-    </figure>
-  {{ end }}
+<style>
+  /* =========================================================
+     HOME — grid layout
+     Built entirely on the site's own tokens (--background-color,
+     --heading-color, --accent-blue, --font-display, …), so it follows
+     every theme: paperwhite, mint and dark via :root[data-theme].
+     Fonts (Alegreya / Source Sans 3) are already loaded by the site CSS.
+  ========================================================= */
 
-  <div class="intro-text">
-    {{ with .Params.tagline }}<h1 class="hero-line">{{ . }}</h1>{{ end }}
-    
-    <div class="abstract">
-      {{ .Content }}
+  /* Hide the theme's site header / footer on the homepage (this page has its
+     own). Keyed off this page's wrapper, so no body class is needed. The page's
+     own pieces use <div>/<a>, so they're never hit by this. The theme switcher
+     (.reading-settings) and back-to-top are untouched. */
+  body:has(.hp) header,
+  body:has(.hp) footer,
+  body:has(.hp) .site-header,
+  body:has(.hp) .site-footer,
+  body:has(.hp) .site-branding,
+  body:has(.hp) .site-nav { display: none !important; }
+
+  /* The site gives <body> a narrow reading column; the home grid needs the full width */
+  body:has(.hp) {
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .hp {
+    /* ---- Tokens, all derived from the site theme ---- */
+    --hp-head:      var(--heading-color);
+    --hp-ink:       var(--text-color);
+    --hp-accent:    var(--accent-blue);
+    --hp-rule:      color-mix(in srgb, var(--heading-color) 88%, transparent);
+    --hp-hover-bg:  var(--hover-bg, var(--accent-blue));          /* shared token from style.css */
+    --hp-hover-ink: var(--hover-ink, var(--background-color));    /* off-white on blue (light) / near-black on light blue (dark) */
+    --hp-row: 160px;   /* height of one grid row */
+    --hp-gap: 8px;     /* gap between columns */
+
+    box-sizing: border-box;
+    min-height: 100vh;
+    /* bottom padding keeps the floating theme / back-to-top buttons off the footer cells */
+    padding: 45px clamp(1rem, 6vw, 114px) 5.5rem;
+    color: var(--hp-ink);
+  }
+
+  .hp *, .hp *::before, .hp *::after { box-sizing: border-box; }
+
+  .hp-grid {
+    max-width: 1520px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-auto-rows: minmax(var(--hp-row), auto);
+    column-gap: var(--hp-gap);
+    row-gap: 0;
+  }
+
+  /* ---------- Blocks ---------- */
+  .hp-block {
+    position: relative;
+    display: block;
+    padding: 0.55rem 0.5rem 1.25rem;
+    border-top: 2px solid var(--hp-rule);
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .hp-block h2 {
+    font-family: var(--font-display);
+    font-size: clamp(1.7rem, 2.6vw, 2.25rem);
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -0.012em;
+    color: inherit;
+    margin: 0 0 0.35rem;
+  }
+
+  .hp-block p {
+    font-family: var(--font-ui);
+    font-size: clamp(1rem, 1.35vw, 1.15rem);
+    font-weight: 400;
+    line-height: 1.45;
+    color: inherit;
+    margin: 0;
+  }
+
+  /* Links: beat the site's global a / a:visited / a:hover rules */
+  .hp a.hp-block,
+  .hp a.hp-block:visited {
+    color: var(--hp-ink);
+    text-decoration: none;
+    transition: background-color 0.18s ease, color 0.18s ease,
+                border-color 0.18s ease;
+  }
+
+  .hp a.hp-block h2 { color: var(--hp-head); transition: color 0.18s ease; }
+
+  /* Arrow, top-right — hidden until hover. Drawn with a mask so it
+     takes the current text colour (works in every theme). */
+  .hp a.hp-block::after {
+    content: "";
+    position: absolute;
+    top: 0.85rem;
+    right: 1rem;
+    width: 28px;
+    height: 20px;
+    background-color: currentColor;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 20' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 10h25M17 2l9 8-9 8'/%3E%3C/svg%3E") center / contain no-repeat;
+            mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 20' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 10h25M17 2l9 8-9 8'/%3E%3C/svg%3E") center / contain no-repeat;
+    opacity: 0;
+    transition: opacity 0.18s ease;
+  }
+
+  /* Hover / keyboard focus: solid fill, inverted text, arrow appears */
+  .hp a.hp-block:hover,
+  .hp a.hp-block:focus-visible {
+    background-color: var(--hp-hover-bg);
+    color: var(--hp-hover-ink);
+    border-top-color: var(--hp-hover-bg);
+    outline: none;
+  }
+
+  .hp a.hp-block:hover h2,
+  .hp a.hp-block:focus-visible h2 { color: var(--hp-hover-ink); }
+
+  .hp a.hp-block:hover::after,
+  .hp a.hp-block:focus-visible::after { opacity: 1; }
+
+  /* The fill hides the default focus ring, so draw one inside the block */
+  .hp a.hp-block:focus-visible,
+  .hp .hp-foot a:focus-visible {
+    outline: 2px solid var(--hp-hover-ink);
+    outline-offset: -4px;
+  }
+
+  /* ---------- Name block (thick accent bar on top) ---------- */
+  .hp-name-block {
+    grid-column: 1 / span 4;
+    grid-row: 1 / span 2;
+    border-top: 8px solid var(--hp-accent);
+    padding: 0.4rem 0.5rem 1.25rem;
+  }
+
+  .hp-name {
+    font-family: var(--font-display);
+    font-size: clamp(3rem, 7.2vw, 6rem);
+    font-weight: 700;
+    line-height: 1.08;
+    letter-spacing: -0.025em;
+    color: var(--hp-accent);
+    margin: 0 0 0.35rem;
+  }
+
+  .hp-name-block .hp-roles {
+    font-family: var(--font-display);
+    font-size: clamp(1.2rem, 1.9vw, 1.6rem);
+    font-weight: 500;
+    line-height: 1.35;
+    color: var(--hp-head);
+    margin: 0;
+  }
+
+  .hp-name-block .hp-intro {
+    font-family: var(--font-ui);
+    font-size: clamp(1rem, 1.35vw, 1.15rem);
+    line-height: 1.6;
+    color: var(--muted-color);
+    max-width: 58ch;
+    margin: 1.5rem 0 0;
+  }
+
+  /* ---------- Placement (desktop) ---------- */
+  .hp-educator { grid-column: 1 / span 2; grid-row: 3 / span 2; }
+  .hp-artist   { grid-column: 3 / span 2; grid-row: 3 / span 2; }
+
+  .hp-blog     { grid-column: 5 / span 2; grid-row: 1; }
+  .hp-notes    { grid-column: 5 / span 2; grid-row: 2; }
+  .hp-wiki     { grid-column: 5 / span 2; grid-row: 3; }
+  .hp-about    { grid-column: 5 / span 2; grid-row: 4; }
+
+  /* ---------- Footer cells ---------- */
+  .hp-foot {
+    max-width: 1520px;
+    margin: 8px auto 0;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    column-gap: var(--hp-gap);
+  }
+
+  .hp .hp-foot a,
+  .hp .hp-foot a:visited {
+    display: block;
+    padding: 0.55rem 0.5rem 0.45rem;
+    border-top: 2px solid var(--hp-rule);
+    font-family: var(--font-ui);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--hp-head);
+    text-decoration: none;
+    transition: background-color 0.18s ease, color 0.18s ease,
+                border-color 0.18s ease;
+  }
+
+  /* Same fill hover as the main blocks */
+  .hp .hp-foot a:hover,
+  .hp .hp-foot a:focus-visible {
+    background-color: var(--hp-hover-bg);
+    color: var(--hp-hover-ink);
+    border-top-color: var(--hp-hover-bg);
+    outline: none;
+  }
+
+  /* ---------- Tablet ---------- */
+  @media (max-width: 900px) {
+    .hp-grid { grid-template-columns: repeat(2, 1fr); }
+    .hp-name-block { grid-column: 1 / -1; grid-row: auto; }
+    .hp-educator, .hp-artist,
+    .hp-blog, .hp-notes, .hp-wiki, .hp-about {
+      grid-column: auto;
+      grid-row: auto;
+    }
+    .hp-foot { grid-template-columns: repeat(3, 1fr); }
+  }
+
+  /* ---------- Phone ---------- */
+  @media (max-width: 560px) {
+    .hp { --hp-row: 120px; padding-top: 24px; }
+    .hp-grid { grid-template-columns: 1fr; }
+    .hp-foot { grid-template-columns: repeat(2, 1fr); }
+    /* no hover on touch: keep the arrow visible as an affordance */
+    .hp a.hp-block::after { opacity: 0.55; }
+  }
+
+  @media (hover: none) {
+    .hp a.hp-block::after { opacity: 0.55; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hp a.hp-block, .hp a.hp-block::after,
+    .hp .hp-foot a { transition: none; }
+  }
+</style>
+
+<div class="hp">
+
+  <div class="hp-grid">
+
+    <div class="hp-block hp-name-block">
+      <h1 class="hp-name">Mihir Pathak</h1>
+      <!-- Edit these roles freely -->
+      <p class="hp-roles">Educator & Creative Practitioner</p>
+      <p class="hp-intro">
+        My work lies at the intersections of educational philosophy, learning experience design, and creative practices, with a specific interest in &lsquo;Relationality in Education&rsquo;.
+      </p>
     </div>
+
+    <a href="/educator/" class="hp-block hp-educator">
+      <h2>Educator</h2>
+      <p>Relational pedagogy &amp; experiential learning.</p>
+    </a>
+
+    <a href="/artist/" class="hp-block hp-artist">
+      <h2>Artist</h2>
+      <p>Writing, Storytelling, Sketching</p>
+    </a>
+
+    <a href="/blog/" class="hp-block hp-blog">
+      <h2>Blog</h2>
+      <p>Thoughts on education, philosophy and pedagogy.</p>
+    </a>
+
+    <a href="/notes/" class="hp-block hp-notes">
+      <h2>Notes</h2>
+      <p>Weekly Notes, reflections, and bookmarks.</p>
+    </a>
+
+    <a href="/wiki/" class="hp-block hp-wiki">
+      <h2>Wiki</h2>
+      <p>Experiments, Side projects </p>
+    </a>
+
+    <a href="/about/" class="hp-block hp-about">
+      <h2>About</h2>
+      <p>Bio, journey, philosophy, and what I am doing now.</p>
+    </a>
+
   </div>
-</section>
+
+  <div class="hp-foot">
+    <!-- Replace these with your real links -->
+    <a href="https://learningwala.in">learningwala.in</a>
+    <a href="mailto:learningwala@gmail.com">Email</a>
+    <a href="https://www.linkedin.com/in/learningwalamihir/">LinkedIn</a>
+    <a href="https://www.instagram.com/learningwala/">Instagram</a>
+    <a href="/index.xml">RSS</a>
+    <a href="/colophon/">Colophon</a>
+  </div>
+
+</div>
 {{ end }}

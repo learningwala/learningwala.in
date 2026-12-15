@@ -1,0 +1,13 @@
+{{/* layouts/shortcodes/epigraph.html */}}
+{{/* Usage: {{< epigraph quote="Your quote here" author="Author Name" source="Book Title" >}} */}}
+
+{{ $quote := .Get "quote" }}
+{{ $author := .Get "author" }}
+{{ $source := .Get "source" }}
+
+<div class="epigraph">
+  <p>{{ $quote | markdownify }}</p>
+  <footer>
+    {{ if $author }}— {{ $author }}{{ end }}{{ if $source }}, {{ $source | markdownify }}{{ end }}
+  </footer>
+</div>

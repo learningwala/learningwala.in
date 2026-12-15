@@ -28,7 +28,7 @@ What a great way to start the new year.
 
 I am very very grateful to everyone who supported this journey.
 
-If you are an org / learning space / individual working with children or young adults, do check out our [offerings](/offerings/) and reach out to us.
+If you are an org / learning space / individual working with children or young adults, do check out our [offerings](/educator/) and reach out to us.
 
 ----
 

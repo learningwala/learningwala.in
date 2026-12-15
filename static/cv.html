@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mihir Pathak — Curriculum Vitae</title>
+  
+  <!-- Google Fonts: Alegreya (Serif) + Source Sans 3 (Sans) + JetBrains Mono (Mono) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..700;1,400&family=Source+Sans+3:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <style>
+    /* =========================================================
+       TUFTE-STYLE CV / RESUME
+       Typography: Alegreya (display) + Source Sans 3 (body) + JetBrains Mono (meta)
+       ========================================================= */
+    
+    :root {
+      --ink: #111111;
+      --muted: #555555;
+      --rule: #cccccc;
+      --bg: #ffffff;
+      --accent: #00449e;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Source Sans 3', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-weight: 400;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-size: 16px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    a {
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px solid #999;
+      transition: border-color 0.2s ease;
+    }
+
+    a:hover {
+      border-bottom-color: var(--ink);
+    }
+
+    /* --- Layout Container --- */
+    .cv-wrapper {
+      max-width: 850px;
+      margin: 0 auto;
+      padding: 48px 40px 80px;
+    }
+
+    /* --- Top Action Bar (Screen only) --- */
+    .cv-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 32px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .cv-actions .home-link {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.85rem;
+      color: var(--muted);
+      border: none;
+    }
+
+    .print-btn {
+      background-color: var(--ink);
+      color: #ffffff;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 4px;
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+
+    .print-btn:hover {
+      background-color: #333333;
+    }
+
+    /* --- Header --- */
+    .cv-header {
+      margin-bottom: 36px;
+    }
+
+    .cv-header h1 {
+      font-family: 'Alegreya', Georgia, serif;
+      font-size: 3rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 1.1rem;
+      color: var(--muted);
+      margin-bottom: 16px;
+      font-weight: 400;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 20px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.85rem;
+      font-weight: 400;
+      color: var(--muted);
+    }
+
+    /* --- Sections --- */
+    .cv-section {
+      margin-bottom: 32px;
+    }
+
+    .section-label {
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--ink);
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 4px;
+      margin-bottom: 16px;
+    }
+
+    /* --- The Grid (Date Left, Content Right) --- */
+    .cv-item {
+      display: grid;
+      grid-template-columns: 130px 1fr;
+      gap: 20px;
+      margin-bottom: 16px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .cv-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+      margin-bottom: 0;
+    }
+
+    .cv-date {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--muted);
+      padding-top: 3px;
+    }
+
+    .cv-content strong.title {
+      display: block;
+      font-family: 'Alegreya', Georgia, serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      line-height: 1.3;
+      margin-bottom: 2px;
+      color: var(--ink);
+    }
+
+    .cv-content .company {
+      display: block;
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .cv-content p {
+      font-size: 0.98rem;
+      color: var(--ink);
+      margin-bottom: 6px;
+      line-height: 1.55;
+    }
+
+    .cv-content ul {
+      margin-top: 6px;
+      padding-left: 18px;
+      list-style-type: disc;
+    }
+
+    .cv-content ul li {
+      font-size: 0.96rem;
+      margin-bottom: 4px;
+      line-height: 1.5;
+    }
+
+    /* Inline Lists (Skills/Approaches) */
+    .inline-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 8px;
+      font-size: 0.98rem;
+    }
+
+    .inline-list span::after {
+      content: "·";
+      margin-left: 8px;
+      color: var(--muted);
+    }
+
+    .inline-list span:last-child::after {
+      content: "";
+    }
+
+    /* --- Print Styles --- */
+    @media print {
+      @page {
+        margin: 1.2cm 1.4cm;
+      }
+
+      body {
+        font-size: 11pt;
+        line-height: 1.4;
+        background: #ffffff;
+        color: #000000;
+      }
+
+      .cv-wrapper {
+        padding: 0;
+        max-width: 100%;
+      }
+
+      .cv-actions {
+        display: none !important;
+      }
+
+      .cv-header {
+        margin-bottom: 20px;
+      }
+
+      .cv-header h1 {
+        font-size: 26pt;
+        margin-bottom: 4px;
+      }
+
+      .subtitle {
+        font-size: 12pt;
+        margin-bottom: 8px;
+      }
+
+      .contact-row {
+        font-size: 9pt;
+        gap: 4px 14px;
+      }
+
+      .cv-section {
+        margin-bottom: 18px;
+      }
+
+      .section-label {
+        font-size: 10pt;
+        margin-bottom: 8px;
+        padding-bottom: 2px;
+        border-bottom-width: 1.5px;
+      }
+
+      .cv-item {
+        grid-template-columns: 100px 1fr;
+        gap: 14px;
+        margin-bottom: 10px;
+        padding-bottom: 10px;
+        page-break-inside: avoid;
+      }
+
+      .cv-date {
+        font-size: 8.5pt;
+      }
+
+      .cv-content strong.title {
+        font-size: 12pt;
+      }
+
+      .cv-content .company {
+        font-size: 10pt;
+        margin-bottom: 4px;
+      }
+
+      .cv-content p,
+      .cv-content ul li,
+      .inline-list {
+        font-size: 10pt;
+        line-height: 1.35;
+      }
+
+      .cv-content ul {
+        padding-left: 14px;
+        margin-top: 2px;
+      }
+
+      .cv-content ul li {
+        margin-bottom: 2px;
+      }
+    }
+
+    /* --- Mobile Responsiveness --- */
+    @media (max-width: 600px) {
+      .cv-wrapper {
+        padding: 24px 20px 60px;
+      }
+
+      .cv-header h1 {
+        font-size: 2.2rem;
+      }
+
+      .cv-item {
+        grid-template-columns: 1fr;
+        gap: 4px;
+      }
+
+      .cv-date {
+        padding-top: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="cv-wrapper">
+    
+    <!-- Action Bar -->
+    <div class="cv-actions">
+      <a href="https://learningwala.in/" class="home-link">← learningwala.in</a>
+      <button onclick="window.print()" class="print-btn">Download PDF</button>
+    </div>
+
+    <!-- Header -->
+    <header class="cv-header">
+      <h1>Mihir Pathak</h1>
+      <p class="subtitle">Experiential Educator · Nature · Theatre · Project-Based Learning</p>
+      <div class="contact-row">
+        <span>Ahmedabad, Gujarat, India</span>
+        <span>+91 95370 68736</span>
+        <span><a href="mailto:learningwalamihir@gmail.com">learningwalamihir@gmail.com</a></span>
+        <span><a href="https://learningwala.in/">learningwala.in</a></span>
+      </div>
+    </header>
+
+    <!-- ABOUT -->
+    <section class="cv-section">
+      <h2 class="section-label">About</h2>
+      <div class="cv-item">
+        <div class="cv-date"></div>
+        <div class="cv-content">
+          <p>I am an educator with specific interest in <strong>'Relationality in Education'</strong>. My work is non linear and lies at the intersections of educational <a href="https://learningwala.in/philosophy">philosophy</a>, learning experience design/ <a href="https://learningwala.in/educator">pedagogy</a> and <a href="https://learningwala.in/artist">creative practices</a>.</p>
+          <p>With 13 years of practice across formal and informal learning spaces in India, I facilitate transformative learning experiences with children and young adults through experiential pedagogies.</p>
+          <p>I’m a recipient of the Earth Educator fellowship, Rewilding Storyteller fellowship and a faculty member for the ‘Child Development, Learning & Special Needs’ course by Eklavya Foundation.</p>
+          <p>As an artist I am interested in writing, theater and multi sensorial storytelling. Most of the time my creative practice gets intertwined with my educational practice. I’ve self-published two books in Gujarati, and I’m currently co-publishing a children’s magazine called Patrango.</p>
+          <p><strong>My work is rooted in a deeper question:</strong> what does education look like when our collective purpose is to live together harmoniously?</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOOLS -->
+    <section class="cv-section">
+      <h2 class="section-label">Tools & Approaches</h2>
+      <div class="cv-item">
+        <div class="cv-date"></div>
+        <div class="cv-content">
+          <p class="inline-list">
+            <span>Theater</span><span>Storytelling</span><span>Nature Exploration</span><span>Music</span><span>Movement</span><span>Art</span><span>Tinkering</span><span>Inquiry Projects</span><span>Citizen Science</span><span>Filmmaking</span><span>Creative Writing</span><span>Travel</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="cv-section">
+      <h2 class="section-label">Education & Learning</h2>
+      
+      <div class="cv-item">
+        <div class="cv-date"></div>
+        <div class="cv-content">
+          <strong class="title">Child Development, Learning & Special Needs</strong>
+          <span class="company">Institute of Home Economics, Delhi University & Eklavya Foundation, Bhopal</span>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <div class="cv-date"></div>
+        <div class="cv-content">
+          <strong class="title">Applied Theatre & Theatre in Education</strong>
+          <span class="company">Theatre Professionals & Rangbhumi, Mumbai</span>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <div class="cv-date"></div>
+        <div class="cv-content">
+          <strong class="title">Storytelling, Children's Literature Writing & Waldorf Education</strong>
+          <span class="company">with Dr. Ankit Dwivedi, Sheetal Paul, Aban Bana</span>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <div class="cv-date"></div>
+        <div class="cv-content">
+          <strong class="title">Green Educator Course & Facilitating Geo-Inquiry Projects</strong>
+          <span class="company">Earth Educator Fellow '22 — Youth Conservation Action Network, Green School Bali, National Geographic Society</span>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <div class="cv-date"></div>
+        <div class="cv-content">
+          <strong class="title">Facilitating Creative Learning, Educational Technology, Tinkering & Creative Coding</strong>
+          <span class="company">with Eric Klopfer, Mitchel Resnick, Mike Petrich & Karen Wilkinson · MIT Media Lab & Exploratorium</span>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <div class="cv-date"></div>
+        <div class="cv-content">
+          <strong class="title">Young Climate Authors</strong>
+          <span class="company">with Aneesa Jamal, Cogitation Club</span>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <div class="cv-date"></div>
+        <div class="cv-content">
+          <strong class="title">Indian Knowledge System</strong>
+          <span class="company">with Raghu Ananthanarayanan</span>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <div class="cv-date"></div>
+        <div class="cv-content">
+          <strong class="title">BA in Sociology</strong>
+          <span class="company">Saurastra University, Rajkot (External Student)</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FELLOWSHIPS -->
+    <section class="cv-section">
+      <h2 class="section-label">Fellowships & Grants</h2>
+      
+      <div class="cv-item">
+        <div class="cv-date">2023</div>
+        <div class="cv-content">
+          <strong class="title">Earth Educator Fellowship</strong>
+          <span class="company">Youth Conservation Action Network</span>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <div class="cv-date">2024–25</div>
+        <div class="cv-content">
+          <strong class="title">Gaur & Chopra Escape Velocity Grant</strong>
+          <span class="company">Inverted Passion</span>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <div class="cv-date">2017</div>
+        <div class="cv-content">
+          <strong class="title">Hacking The Education System Fellowship</strong>
+          <span class="company">Shikshantar</span>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <div class="cv-date">2025 & 2026</div>
+        <div class="cv-content">
+          <strong class="title">Nagarathna Memorial Grant</strong>
+          <span class="company">Thejesh GN</span>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <div class="cv-date">2026</div>
+        <div class="cv-content">
+          <strong class="title">Rewilding Storytelling Fellowship</strong>
+          <span class="company">Youth Conservation Action Network</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK EXPERIENCE -->
+    <section class="cv-section">
+      <h2 class="section-label">Work Experience</h2>
+
+      <div class="cv-item">
+        <div class="cv-date">June 2026 – Present</div>
+        <div class="cv-content">
+          <strong class="title">Core team member</strong>
+          <span class="company">TIDE Foundation, Ahmedabad</span>
+          <p>We are a group of passionate educators, researchers & volunteers reimagining the goal of education. Education for harmony through inner work and social action. We are facilitating transformative learning experiences with children and young adults through civic - climate action based projects.</p>
+          <ul>
+            <li>Curriculum development</li>
+            <li>Educator capacity building</li>
+            <li>Partnerships & Fund raising</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <div class="cv-date">Mar 2025 – May 2025</div>
+        <div class="cv-content">
+          <strong class="title">Learning Facilitator</strong>
+          <span class="company">Bright Bal Gokulam Foundation, Ahmedabad</span>
+          <p>Part of the curriculum development team building an experiential, nature-based, and project-based learning curriculum for children aged 1.5–8 years. Translating educational vision into meaningful day-to-day learning experiences.</p>
+          <ul>
+            <li>Co-leading the pilot project on <strong>Ecological Consciousness (for Age 3–6yr children)</strong> — designing nature-based activities, facilitation framework, daily child observation and portfolio-making processes.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <div class="cv-date">Jan 2021 – Present</div>
+        <div class="cv-content">
+          <strong class="title">Learning Facilitator</strong>
+          <span class="company">Khojbeen Mandali (Independent Practice), Ahmedabad</span>
+          <p>Self-run experiential learning initiative with two programs:</p>
+          <ul>
+            <li><strong>Khoja Khoji (Age 3–11):</strong> Theatre, Storytelling, Nature Exploration, and Arts-based program fostering curiosity and relationship with the natural world.</li>
+            <li><strong>Local Khoji (Age 12+):</strong> Citizen Science, Geo Inquiry, and Project-Based program grounding learning in local ecology and place.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <div class="cv-date">Nov 2024 – Mar 2025</div>
+        <div class="cv-content">
+          <strong class="title">Subject Matter Expert — Self-Directed Learning (Consultant)</strong>
+          <span class="company">Project DEFY, Remote</span>
+          <p>Mentoring 'nook' facilitators to develop nooks as self-directed learning spaces.</p>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <div class="cv-date">May 2024 – Nov 2024</div>
+        <div class="cv-content">
+          <strong class="title">Senior Content Developer, Learning for Life Team</strong>
+          <span class="company">Pratham — Shah PraDigi Innovation Center, Vadodara</span>
+          <ul>
+            <li>Wrote scripts and created videos on climate, nature, and environment education.</li>
+            <li>Developed content for Creativity Club — fostering creativity, collaboration, and problem-solving through project-based learning.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <div class="cv-date">Jan 2019 – Jul 2024</div>
+        <div class="cv-content">
+          <strong class="title">Learning Facilitator & Project Associate</strong>
+          <span class="company">Eklavya Foundation, Hoshangabad, MP</span>
+          <ul>
+            <li>Faculty for <em>Child Development, Special Need and Learning</em> course (with Institute of Home Economics, Delhi).</li>
+            <li>Facilitation team for <em>Experiential Learning for 21st Century</em> — a Tata Trust × CBSE teacher sensitisation initiative.</li>
+            <li>Co-facilitated sessions on Piaget's Developmental Stages, Constructivism, Concept of Childhood, Learning and Emotion.</li>
+            <li>Hosted 3-day Hoshangabad River Learning Festival.</li>
+            <li>Published articles in <em>Sandarbh</em>, <em>Teacher Plus</em>, and a children's literature anthology.</li>
+            <li>Awarded YouCan & NatGeo Earth Educator Fellowship for nature-based learning.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <div class="cv-date">Dec 2022 – Mar 2024</div>
+        <div class="cv-content">
+          <strong class="title">Learning Facilitator</strong>
+          <span class="company">BeMe — Democratic & Alternate Learning Space, Bengaluru</span>
+          <p>Open school for children aged 3–16. Facilitated elective courses (<em>Nature Detective</em>), Bird Watching Club, and portfolio-making. Co-facilitated elective <em>How About Seeing Bangalore</em>. Facilitated exhibition called 'A matter of time'.</p>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <div class="cv-date">Jun 2022 – Jun 2023</div>
+        <div class="cv-content">
+          <strong class="title">Earth Education Fellow (National Geographic Society)</strong>
+          <span class="company">Youth Conservation Action Network, Pan-India</span>
+          <p>One of 20 fellows selected from across India for an 11-month fellowship.</p>
+          <ul>
+            <li>Facilitated nature education workshops with teachers (online & offline).</li>
+            <li>Led Geo Inquiry projects and semester-long nature exploration sessions with children.</li>
+            <li>Founded <strong>Ecobuddy Learning Network</strong> — a network of 5 eco clubs across India.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <div class="cv-date">Jul 2020 – Sep 2022</div>
+        <div class="cv-content">
+          <strong class="title">Learning Partner</strong>
+          <span class="company">Unstructured Studio (Not-for-Profit, Toronto), Remote</span>
+          <ul>
+            <li>Built a repository of low-cost making and tinkering activities.</li>
+            <li>Developed a collaboration platform for young makers.</li>
+            <li>Designed a program to empower teachers to facilitate tinkering in under-resourced settings.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <div class="cv-date">Dec 2021</div>
+        <div class="cv-content">
+          <strong class="title">Short Term Visitor — Design & Technology Education Lab</strong>
+          <span class="company">Homi Bhabha Centre for Science Education, TIFR, Mumbai</span>
+          <p>Developed and tested D&T-related activities for middle school children.</p>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <div class="cv-date">Aug 2021 – Nov 2021</div>
+        <div class="cv-content">
+          <strong class="title">Project-Based Learning Facilitator</strong>
+          <span class="company">Vijapura Vidya Sankul, Jam Jodhpur, Gujarat</span>
+          <p>Facilitated PBL Club and Eco Club; mentored Grade 1–5 teachers in activity-based learning.</p>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <div class="cv-date">Aug 2020 – Aug 2021</div>
+        <div class="cv-content">
+          <strong class="title">Senior Project Coordinator</strong>
+          <span class="company">Moinee Foundation, Ahmedabad</span>
+          <p>Worked across 30 government schools and 3 community learning centres as part of Vodafone India Foundation's CSR project. Content development, LMS translation, and capacity building.</p>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <div class="cv-date">Nov 2018 – Aug 2020</div>
+        <div class="cv-content">
+          <strong class="title">Teaching Fellow</strong>
+          <span class="company">The Shishukunj International School, Bhuj, Gujarat</span>
+          <ul>
+            <li>Taught <strong>Creative Computing (Grades 5–9):</strong> MIT Scratch, Python, Makey Makey, Arduino, Raspberry Pi.</li>
+            <li>Co-led <strong>Eco Buddy Club:</strong> nature walks, film screenings, cycling, plastic upcycling.</li>
+            <li>Taught Gujarati as a third language using the Whole Language Approach.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <div class="cv-date">May 2018 – Aug 2018</div>
+        <div class="cv-content">
+          <strong class="title">Home Room Teacher — Grade 3</strong>
+          <span class="company">The Polymath School, Mumbai</span>
+          <p>Cambridge Board school using Project-Based Learning pedagogy. Attended EL Education (US) teacher training workshop.</p>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <div class="cv-date">May 2016 – May 2018</div>
+        <div class="cv-content">
+          <strong class="title">Teaching Fellow — Grade 1</strong>
+          <span class="company">Sarvoday Vidyalaya, Dharampur, Gujarat</span>
+          <p>Co-taught first-grade tribal children using the Whole Language Approach for Gujarati — making language learning relevant, meaningful, and creative.</p>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <div class="cv-date">Jan 2014 – Dec 2015</div>
+        <div class="cv-content">
+          <strong class="title">Teaching Fellow</strong>
+          <span class="company">Baxipanch Ashram Shala, Vadodara</span>
+          <p>Founded <strong>Prayog Ghar</strong> — a maker space where children self-directed projects based on their interests and community needs. Explored Design Thinking through community-centred, need-based work.</p>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <div class="cv-date">Jan 2014 – Jan 2015</div>
+        <div class="cv-content">
+          <strong class="title">Educational Content Developer</strong>
+          <span class="company">InformationWorks Systems & Solutions, Vadodara</span>
+          <p>Content development for an online learning system based on Howard Gardner's Multiple Intelligence theory.</p>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <div class="cv-date">2011 – 2013</div>
+        <div class="cv-content">
+          <strong class="title">Gap Year</strong>
+          <span class="company">Exploration & Assistantships</span>
+          <p>Explored different fields like marketing, copywriting, website & software development through assistantship. Volunteered for developing, designing and curating educational content for Gujarati e-learning website called evidyalay.net.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOTABLE PROJECTS -->
+    <section class="cv-section">
+      <h2 class="section-label">Notable Projects</h2>
+      
+      <div class="cv-item">
+        <div class="cv-date"></div>
+        <div class="cv-content">
+          <strong class="title">Food Camp</strong>
+          <p>3-day residential camp exploring the science, sociology, art & culture of food through a trans-disciplinary approach.</p>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <div class="cv-date"></div>
+        <div class="cv-content">
+          <strong class="title">Voice of Vishwamitri</strong>
+          <p>Teenagers studied the Vishwamitri river in Vadodara and presented findings as a Geo Inquiry Project at a Climate Festival in Bengaluru. (with Nidhi Pal)</p>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <div class="cv-date"></div>
+        <div class="cv-content">
+          <strong class="title">Hoshangabad Sarita Mahotsav</strong>
+          <p>3-day festival exploring the science, sociology, art & culture of the Narmada river through place-based learning.</p>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <div class="cv-date"></div>
+        <div class="cv-content">
+          <strong class="title">Time Exhibition</strong>
+          <p>Art installation — <em>A Matter of Time: an exploration to see time beyond clock and money</em> (Feb 2024). (with Nidhi Pal)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- COLLABORATIONS -->
+    <section class="cv-section">
+      <h2 class="section-label">Collaborations</h2>
+      <div class="cv-item">
+        <div class="cv-date"></div>
+        <div class="cv-content">
+          <p class="inline-list">
+            <span>MIT Media Lab</span><span>Homi Bhabha Centre for Science Education</span><span>Srishti Manipal Institute of Design</span><span>Maharaja Sayajirao University</span><span>NCERT & GCERT</span><span>ASSITEJ India</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- OFFERINGS -->
+    <section class="cv-section">
+      <h2 class="section-label">Offerings</h2>
+
+      <div class="cv-item">
+        <div class="cv-date">Age 3–11</div>
+        <div class="cv-content">
+          <strong class="title">Nature Detective</strong>
+          <p>Outdoor science, arts, and nature-based exploratory program — using art, theatre, nature, and inquiry to foster curiosity and relationship with the natural world.</p>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <div class="cv-date">Age 12+</div>
+        <div class="cv-content">
+          <strong class="title">Local Khoji</strong>
+          <p>Trans-disciplinary program where young adults make films about their place through an environmental and civic lens.</p>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <div class="cv-date">Schools & NGOs</div>
+        <div class="cv-content">
+          <strong class="title">Tailor-made Workshops & Capacity Building</strong>
+          <p>Residential camps and capacity-building sessions. Topics include:</p>
+          <ul>
+            <li>Role of love, relationship & dialogue in education</li>
+            <li>Project-based learning & self-directed learning</li>
+            <li>Non-formal learning spaces & development of 'third' space</li>
+            <li>Child development & learning</li>
+            <li>Language pedagogy, children's literature & theatre in education</li>
+            <li>Life skills education & ecological consciousness</li>
+            <li>Citizen Science, environment, civics & cultural projects</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <div class="cv-date">For Youth</div>
+        <div class="cv-content">
+          <strong class="title">Self-Designed Learning Journeys</strong>
+          <p>Co-creating self-designed learning journeys and Gap Year experiences with teenagers and young adults.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- LEARNING OBJECTIVES -->
+    <section class="cv-section">
+      <h2 class="section-label">Learning Objectives Focus</h2>
+      <div class="cv-item">
+        <div class="cv-date"></div>
+        <div class="cv-content">
+          <p class="inline-list">
+            <span>Affective Domain</span><span>Language</span><span>Creativity</span><span>Socio-Emotional Learning</span><span>Systems Thinking</span><span>Integrated Learning</span><span>Environmental Consciousness</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PUBLICATIONS -->
+    <section class="cv-section">
+      <h2 class="section-label">Publications & Writing</h2>
+      <div class="cv-item">
+        <div class="cv-date"></div>
+        <div class="cv-content">
+          <p>Articles published in <strong>Teacher Plus</strong>, <strong>Farbas Gujarati</strong>, <strong>Sandarbh</strong>, and <strong>Pathshala Bheetar - Bahar</strong>.</p>
+          <p><a href="https://learningwala.in/artist#articles">Writings - Published work</a> · <a href="https://learningwala.in/blog">Blog</a> · <a href="https://learningwala.in/media/">Media Coverage</a></p>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+</body>
+</html>

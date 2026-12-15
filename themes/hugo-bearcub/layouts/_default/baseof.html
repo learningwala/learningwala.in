@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ with .Site.LanguageCode }}{{ . }}{{ else }}en-US{{ end }}">
+<html lang="{{ with .Site.Language.Locale }}{{ . }}{{ else }}en-US{{ end }}">
 
 <head>
   <meta http-equiv="X-Clacks-Overhead" content="GNU Terry Pratchett" />
@@ -17,6 +17,28 @@
   <!-- ✨ Theme & Style (Loads your herman.css via Hugo pipeline) -->
   {{ $style := print (default "original" .Site.Params.themeStyle) ".css" | resources.Get | minify }}
   <link href="{{ $style.RelPermalink }}" rel="stylesheet">
+
+  <!-- 🌞 FORCE SOLARIZED THEME (Bypasses CSS cache and syntax errors) -->
+  <style>
+    :root[data-theme="solarized"] {
+      --background-color: #fdf6e3 !important;
+      --card-paper: #fffcf0 !important;
+      --heading-color: #073642 !important;
+      --text-color: #586e75 !important;
+      --muted-color: #93a1a1 !important;
+      --link-color: #6c71c4 !important;
+      --visited-color: #d33682 !important;
+      --accent-blue: #268bd2 !important;
+      --code-background-color: #eee8d5 !important;
+      --code-color: #586e75 !important;
+      --blockquote-color: #657b83 !important;
+      --nav-background: #eee8d5 !important;
+      --nav-text: #93a1a1 !important;
+      --soft-border: rgba(7, 54, 66, 0.1) !important;
+      --rule-color: rgba(7, 54, 66, 0.2) !important;
+      --img-filter: sepia(0.15) saturate(0.9) contrast(1.05) !important;
+    }
+  </style>
 
   <!-- ✨ Pagefind search (Component UI) -->
   <link href="{{ "pagefind/pagefind-component-ui.css" | relURL }}" rel="stylesheet">
@@ -51,16 +73,16 @@
   </script>
 </head>
 
-<body>
+<body class="{{ if .IsHome }}home{{ end }}">
+  
   {{- partial "header.html" . -}}
 
   <main id="main-content">
     {{- block "main" . }}{{- end }}
   </main>
 
-  <footer>
-    {{- partial "footer.html" . -}}
-  </footer>
+  <!-- ✨ UNIVERSAL FOOTER PARTIAL (Replaces the old <footer> tags) -->
+  {{- partial "footer.html" . -}}
 
   <pagefind-modal></pagefind-modal>
 
@@ -86,6 +108,11 @@
           <span class="swatch-color" style="background: #f7f6f2;"></span>
           <span class="swatch-label">Paper</span>
         </button>
+        <!-- THE 4TH BUTTON IS HERE -->
+        <button class="rs-swatch" data-theme="solarized" title="Solarized Light">
+          <span class="swatch-color" style="background: #fdf6e3; border: 1px solid #93a1a1;"></span>
+          <span class="swatch-label">Solar</span>
+        </button>
         <button class="rs-swatch" data-theme="dark" title="Dark Mode">
           <span class="swatch-color" style="background: #1a1c19;"></span>
           <span class="swatch-label">Dark</span>
@@ -95,7 +122,7 @@
   </div>
 
   <!-- ========================================================= -->
-  <!-- BACK-TO-TOP BUTTON (sits just above the reading settings button) -->
+  <!-- BACK-TO-TOP BUTTON -->
   <!-- ========================================================= -->
   {{- partial "scroll-top.html" . -}}
 
