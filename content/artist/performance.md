@@ -3,12 +3,32 @@ title : performance
 ---
 
 ## Puppet show {#puppet}
-{{< imggrid >}}
-{{< img src="/storyteller/storyteller.jpg" caption="Me and my puppet friend" >}}
-{{< img src="/storyteller/puppets.png" caption="kiki & other puppet friends" >}}
-{{< img src="/storyteller/bookaroo-2026.jpeg" caption="Performance at Bookaroo Children festival, Vadodra" >}}
-{{< /imggrid >}}
 
+I do puppet show and storytelling with children. I also take workshop with teachers around children litreture, theater and library based learning. 
+
+
+{{< gallery label= "Puppet Show" auto="true" >}}
+{{< gimg src="/storyteller/bookaroo-2026.jpeg" caption="Performance at Bookaroo Children festival, Vadodra" >}}
+{{< gimg src="/storyteller/storyteller.jpg" caption="Me and my puppet friend" >}}
+{{< gimg src="/storyteller/puppets.png" caption="kiki & other puppet friends" >}}
+{{< gimg src="/storyteller/puppet-making-workshop.jpeg" caption="Puppet making workshop with youcan" >}}
+{{< gimg src="/storyteller/kharai.jpeg" caption="Kharai Camel" >}}
+{{< gimg src="/storyteller/withchildren.png" caption="Puppet show with children" >}}
+{{< /gallery >}}
+
+
+**Some links from recent workshops :**
+
+* [Workshop with early childhood educators on children literature ](https://www.instagram.com/reels/Dcc1OPgRvyE/)
+* [Workshop with early childhood educators on puppet making](https://www.instagram.com/reel/DgG8LDzhkxW/?utm_source=ig_web_copy_link&knvt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==)
+* [With children at Planet discovery school ](https://www.instagram.com/p/Dg15nO1ElfZ/?img_index=4)
+* [At bookaroo festival, Vadodra](https://www.instagram.com/p/DgSJIGuHeM0/?img_index=1)
+* [Ecological storytelling with puppets](https://www.instagram.com/p/Dg7GVHkCLCI/?img_index=1)
+
+
+***
+
+**Puppet show detail :**
 
 **Title of session :** કિકી એ ખાધું ઝોકું (kiki e khadhu jokun) kiki dozed off
 

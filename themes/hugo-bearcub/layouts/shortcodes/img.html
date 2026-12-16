@@ -6,9 +6,11 @@
 {{ $width := .Get "width" | default "800" }}
 {{ $quality := .Get "quality" | default "75" }}
 
-{{ with resources.Get $src }}
-  {{ $webp := .Resize (printf "%sx webp q%s" $width $quality) }}
-  {{ $fallback := .Resize (printf "%sx jpg q%s" $width $quality) }}
+{{ $resource := resources.Get $src }}
+
+{{ if $resource }}
+  {{ $webp := $resource.Resize (printf "%sx webp q%s" $width $quality) }}
+  {{ $fallback := $resource.Resize (printf "%sx jpg q%s" $width $quality) }}
 
   <figure class="{{ $class }}">
     <picture>
@@ -20,6 +22,7 @@
         loading="lazy"
         decoding="async"
         width="{{ $width }}"
+        height="{{ $fallback.Height }}"
       />
     </picture>
     {{ with $caption }}
@@ -28,5 +31,11 @@
   </figure>
 
 {{ else }}
-  <p style="color:red;">⚠️ Image not found: {{ $src }}</p>
+  {{/* Fallback to static folder */}}
+  <figure class="{{ $class }}">
+    <img src="{{ $src | relURL }}" alt="{{ $alt }}" loading="lazy" decoding="async">
+    {{ with $caption }}
+      <figcaption>{{ . }}</figcaption>
+    {{ end }}
+  </figure>
 {{ end }}

@@ -1,0 +1,18 @@
+{{/* layouts/shortcodes/margin-image.html
+     Usage: {{< margin-image src="images/mihirforwebsite.jpeg" alt="Mihir Pathak" >}}
+     Optional: {{< margin-image src="..." alt="..." side="left" >}} */}}
+
+{{ $src := .Get "src" }}
+{{ $alt := .Get "alt" | default "" }}
+{{ $side := .Get "side" | default "right" }}
+{{ $finalSrc := $src }}
+
+{{ $resource := resources.Get $src }}
+{{ if $resource }}
+  {{ $resized := $resource.Resize "500x webp" }}
+  {{ $finalSrc = $resized.RelPermalink }}
+{{ end }}
+
+<figure class="margin-image margin-image--{{ $side }}">
+  <img src="{{ $finalSrc }}" alt="{{ $alt }}" loading="lazy">
+</figure>

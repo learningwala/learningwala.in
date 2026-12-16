@@ -69,12 +69,5 @@ As an artist I am interested in writing, theater and multi sensorial storytellin
 
 **My work is rooted in a deeper question:** what does education look like when our collective purpose is to live together harmoniously?
 
----
-
-- Read about my offerings [here](/educator) 
-- Read about my background and experience [here](/educator/mihir-cv)
-- Read about my philosophy [here](/philosophy)
-
-
 -----
 

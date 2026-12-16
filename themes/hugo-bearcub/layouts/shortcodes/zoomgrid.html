@@ -1,0 +1,27 @@
+<div class="zoomgrid">{{ .Inner }}</div>
+<style>
+  .zoomgrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin: 1.5rem 0;
+  }
+  .zoomgrid figure.gal-solo {
+    position: static !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0;
+    margin: 0 !important;
+    transform: none !important;
+  }
+  .zoomgrid a.zoom { display: block; }
+  .zoomgrid figure.gal-solo img {
+    display: block;
+    width: 100% !important;
+    max-width: 100% !important;
+    aspect-ratio: 4 / 3;
+    height: auto !important;
+    object-fit: cover;
+    margin: 0 !important;
+  }
+</style>

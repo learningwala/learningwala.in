@@ -3,6 +3,7 @@ title: "Colophon"
 layout: "Page"
 ---
 
+# Colophon
 
 I migrated from Medium and made this website in 2024.{{% sidenote %}}Read my blogging journey [here](https://learningwala.in/blog/my-blogging-journey/).{{% /sidenote %}} This website is made using the Hugo SSG. I started with the Hugo Bear Cub theme in 2024.{{< sidenote >}}At that time, I was very inspired by Bear Blog's radical simplicity.{{< /sidenote >}} I made many changes to the theme over the last two years, adding features I needed during my journey.
 

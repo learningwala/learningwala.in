@@ -1,6 +1,6 @@
-{{/* Save as layouts/_default/single.html
+{{/* Save as layouts/notes/single.html
      Date above title. Optional subtitle below.
-     Tags listed at the end. Centered *** for section breaks.
+     Quiet tags at the end. Centered *** for section breaks.
      Dynamic back link for Blog / Notes. */}}
 {{ define "main" }}
 <article class="post">
@@ -8,9 +8,7 @@
   {{ partial "ptoc.html" . }}
 
   <header class="post-head">
-    <time class="post-head-date" datetime="{{ .Date.Format "2006-01-02" }}">
-      {{ .Date.Format "January 2, 2006" }}
-    </time>
+    <time class="post-head-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
     <h1 class="post-head-title">{{ .Title }}</h1>
     {{ with .Params.subtitle }}
       <p class="post-head-sub">{{ . }}</p>
@@ -23,11 +21,11 @@
 
   {{ with .GetTerms "tags" }}
   <footer class="post-tags">
-    <ul class="tag-list">
+    <p class="note-tags">
       {{ range . }}
-      <li><a class="tag" href="{{ .RelPermalink }}">#{{ .LinkTitle }}</a></li>
+      <a class="note-tag" href="{{ .RelPermalink }}">#{{ .LinkTitle }}</a>
       {{ end }}
-    </ul>
+    </p>
   </footer>
   {{ end }}
 
@@ -35,7 +33,6 @@
   {{ $section := .Section }}
   {{ $sectionTitle := "posts" }}
   {{ if eq $section "notes" }}{{ $sectionTitle = "notes" }}{{ end }}
-  {{ if eq $section "blog" }}{{ $sectionTitle = "posts" }}{{ end }}
 
   <p class="post-back">
     <a href="/{{ $section }}/">&larr; Back to all {{ $sectionTitle }}</a>
@@ -61,6 +58,30 @@
   line-height: 1;
   opacity: 0.7;
   letter-spacing: 0.3em;
+}
+
+/* Quiet tags */
+.note-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+  margin: 2rem 0 0;
+}
+
+.note-tags a.note-tag {
+  font-family: var(--font-meta);
+  font-size: 0.72rem;
+  color: var(--muted-color);
+  opacity: 0.7;
+  text-decoration: none;
+  border: 0;
+  background: none;
+  transition: opacity 0.2s ease;
+}
+
+.note-tags a.note-tag:hover,
+.note-tags a.note-tag:focus-visible {
+  opacity: 1;
 }
 </style>
 {{ end }}

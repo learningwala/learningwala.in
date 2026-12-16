@@ -6,9 +6,9 @@
 
   <header class="post-head">
     <time class="post-head-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
-    
+
     <h1 class="post-head-title">{{ .Title }}</h1>
-    
+
     {{/* Subtitle */}}
     {{ with .Params.subtitle }}
       <p class="post-head-sub">{{ . }}</p>
@@ -16,11 +16,11 @@
 
     {{/* Tags under the title */}}
     {{ with .GetTerms "tags" }}
-    <ul class="post-head-tags">
+    <p class="post-head-tags">
       {{ range . }}
-      <li><a class="post-head-tag" href="{{ .RelPermalink }}">#{{ .LinkTitle }}</a></li>
+      <a class="post-head-tag" href="{{ .RelPermalink }}">#{{ .LinkTitle }}</a>
       {{ end }}
-    </ul>
+    </p>
     {{ end }}
   </header>
 
@@ -33,7 +33,7 @@
   {{ $sectionTitle := "posts" }}
   {{ if eq $section "notes" }}{{ $sectionTitle = "notes" }}{{ end }}
   {{ if eq $section "blog" }}{{ $sectionTitle = "posts" }}{{ end }}
-  
+
   <p class="post-back">
     <a href="/{{ $section }}/">&larr; Back to all {{ $sectionTitle }}</a>
   </p>
@@ -80,24 +80,24 @@
 .post-head-tags {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem;
-  list-style: none;
-  padding: 0;
-  margin: 1rem 0 0;
+  gap: 0.25rem 0.75rem;
+  margin: 0.6rem 0 0;
 }
 
-.post-head-tag {
+.post-head-tags a.post-head-tag {
   font-family: var(--font-meta);
-  font-size: 0.75rem;
+  font-size: 0.72rem;
   color: var(--muted-color);
+  opacity: 0.7;
   text-decoration: none;
-  transition: color 0.2s ease;
+  border: 0;
+  background: none;
+  transition: opacity 0.2s ease;
 }
 
-.post-head-tag:hover {
-  color: var(--link-color);
-  text-decoration: underline;
-  text-underline-offset: 0.15em;
+.post-head-tags a.post-head-tag:hover,
+.post-head-tags a.post-head-tag:focus-visible {
+  opacity: 1;
 }
 </style>
 {{ end }}

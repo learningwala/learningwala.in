@@ -13,11 +13,6 @@ layout : "Page"
     <p>I use libib to catalog all my books at home.</p>
   </a>
   
-  <a href="/wiki/sketchbook/" class="wiki-card">
-    <h3>Sketch Book</h3>
-    <p>Collection of my doodles, sketching, painting and handwritten notes.</p>
-  </a>
-  
   <a href="/wiki/littlethings/" class="wiki-card">
     <h3>Little things I love</h3>
     <p>A collection of small joys and inspirations.</p>

@@ -174,10 +174,10 @@
   .hp-educator { grid-column: 1 / span 2; grid-row: 3 / span 2; }
   .hp-artist   { grid-column: 3 / span 2; grid-row: 3 / span 2; }
 
-  .hp-blog     { grid-column: 5 / span 2; grid-row: 1; }
-  .hp-notes    { grid-column: 5 / span 2; grid-row: 2; }
-  .hp-wiki     { grid-column: 5 / span 2; grid-row: 3; }
-  .hp-about    { grid-column: 5 / span 2; grid-row: 4; }
+  .hp-about    { grid-column: 5 / span 2; grid-row: 1; }
+  .hp-blog     { grid-column: 5 / span 2; grid-row: 2; }
+  .hp-notes    { grid-column: 5 / span 2; grid-row: 3; }
+  .hp-wiki     { grid-column: 5 / span 2; grid-row: 4; }
 
   /* ---------- Footer cells ---------- */
   .hp-foot {
@@ -218,7 +218,7 @@
     .hp-grid { grid-template-columns: repeat(2, 1fr); }
     .hp-name-block { grid-column: 1 / -1; grid-row: auto; }
     .hp-educator, .hp-artist,
-    .hp-blog, .hp-notes, .hp-wiki, .hp-about {
+    .hp-about, .hp-blog, .hp-notes, .hp-wiki,{
       grid-column: auto;
       grid-row: auto;
     }
@@ -267,6 +267,11 @@
       <p>Writing, Storytelling, Sketching</p>
     </a>
 
+    <a href="/about/" class="hp-block hp-about">
+      <h2>About</h2>
+      <p>Bio, journey, philosophy, and what I am doing now.</p>
+    </a>
+
     <a href="/blog/" class="hp-block hp-blog">
       <h2>Blog</h2>
       <p>Thoughts on education, philosophy and pedagogy.</p>
@@ -280,13 +285,7 @@
     <a href="/wiki/" class="hp-block hp-wiki">
       <h2>Wiki</h2>
       <p>Experiments, Side projects </p>
-    </a>
-
-    <a href="/about/" class="hp-block hp-about">
-      <h2>About</h2>
-      <p>Bio, journey, philosophy, and what I am doing now.</p>
-    </a>
-
+    </a>  
   </div>
 
   <div class="hp-foot">
@@ -295,7 +294,7 @@
     <a href="mailto:learningwala@gmail.com">Email</a>
     <a href="https://www.linkedin.com/in/learningwalamihir/">LinkedIn</a>
     <a href="https://www.instagram.com/learningwala/">Instagram</a>
-    <a href="/index.xml">RSS</a>
+    <a href="/notes/whatisrss/">RSS</a>
     <a href="/colophon/">Colophon</a>
   </div>
 

@@ -4,16 +4,16 @@ layout: "page"
 ---
 
 
-## My offerings {#offerings}
-
 ### For schools, NGOs, learning centers and homeschooling groups.
 
 
-Tailor-made workshops, residential camps and capacity-building sessions. I also help develop curriculum and activity modules, and mentor organisations as they build their own contextual experiential learning programs.
+* Tailor-made workshops, residential camps for children 
+* Capacity-building sessions for teachers
+* I also help to develop curriculum, activity modules and mentor organisations as they build their own contextual experiential learning programs.
 
 ---
 
-**Some ready made programs which we can directly implement in learning spaces:**
+*Some ready made programs which we can directly implement in learning spaces:*
 
 ### 1. Nature Detective
 
@@ -37,6 +37,7 @@ I love working with teenagers and young adults to co-create their self designed 
 
 ## How I work {#themes}
 
+I am not interested in one of workshop or teacher training. I am more interested in long term, deeper engagement with children / educators where I can create dialogic space. let's have conversation beyond training, workshops, curriculum, marks and exams. 
 
 **Tools:** 
 
@@ -52,15 +53,14 @@ Affective domain · Language · Creativity · Systems thinking and complexity ·
 
 ## Write to me {#connect}
 
-> Read my [CV](/educator/mihir-cv) & [work log](/educator/worklog) to get idea of my background and experience 
+> Read my [CV](/cv.html) & [work log](/educator/worklog) to get idea of my background and experience 
 
-I am not interested in one of workshop or teacher training. I am more interested in long term, deeper engagement with children / educators where I can create dialogic space. let's have conversation beyond training, workshops, curriculum, marks and exams. 
 
 Email is the best way to reach me - 
 
 [learningwalamihir@gmail.com](mailto:learningwalamihir@gmail.com)
 
-[WhatsApp](https://wa.me/919537068736?text=Hi%20Mihir%2C%20I%27d%20like%20to%20talk%20about%20working%20together.)| +91 9537068736
+[WhatsApp](https://wa.me/919537068736?text=Hi%20Mihir%2C%20I%27d%20like%20to%20talk%20about%20working%20together.) | +91 9537068736
 
 {{< gallery label="Places and communities I have worked with" auto="true" >}}
 {{< gimg src="/journey/baxipanch.jpg" alt="Baxipanch" caption="Baxipanch" >}}

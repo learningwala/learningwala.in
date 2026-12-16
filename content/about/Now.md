@@ -9,10 +9,6 @@ title: "Now"
 
 ---
 
-
-{{< img src="/now/officetable.jpg" caption="My current work desk">}}
-
-
 ## Work
 
 **Core team member / [TIDE Foundation](https://tideinternational.org/)**, Ahmedabad
@@ -21,8 +17,13 @@ We are a group of passionate educators, researchers & volunteers facilitating tr
 
 ### Side Projects
 
+*   I am spending most of my free time developing / tweaking this website
 *   Co publishing gujarati children's literature magazine - **Patrango** (Team: Mihir, Bansi)
 *   Developing puppet show on Kharai Camel - **Rewilding Storytelling Fellowship**
+
+---
+
+{{< img src="/now/officetable.jpg" caption="My current work desk">}}
 
 ---
 
@@ -38,4 +39,4 @@ We are a group of passionate educators, researchers & volunteers facilitating tr
 
 ---
 
-<p class="now-footer">Inspiration: <a href="https://nownownow.com">nownownow.com</a> | Last updated: 30th Nov 2026</p>
+<p class="now-footer">Inspiration: <a href="https://nownownow.com">nownownow.com</a> | Last updated: 16th Dec 2026</p>

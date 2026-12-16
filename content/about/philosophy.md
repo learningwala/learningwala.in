@@ -1,8 +1,10 @@
 ---
 title: "Philosophy"
+toc: true
+layout : "page"
 ---
 
-**Note :** *This page is live thesis, it is long read, Take time, come again. No hurry*
+*This page is work in progress, read it on your own risk*
 
 ---
 

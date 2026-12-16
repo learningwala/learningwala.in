@@ -1,0 +1,64 @@
+{{ if .Params.toc }}
+<aside class="toc-left" aria-label="Table of contents">
+  <div class="toc-left-inner">
+    <span class="toc-left-label">On this page</span>
+    <button class="toc-left-toggle" type="button" aria-expanded="false">Show contents ▾</button>
+    <div class="toc-left-body">
+      {{ .TableOfContents }}
+    </div>
+  </div>
+</aside>
+<script>
+(function() {
+  var toc = document.querySelector('.toc-left');
+  if (!toc) return;
+
+  var toggle = toc.querySelector('.toc-left-toggle');
+  var body = toc.querySelector('.toc-left-body');
+  var mq = window.matchMedia('(max-width: 1199px)');
+
+  function applyState() {
+    if (mq.matches) {
+      body.style.display = 'none';
+      toggle.style.display = 'block';
+      toggle.textContent = 'Show contents ▾';
+      toggle.setAttribute('aria-expanded', 'false');
+    } else {
+      body.style.display = '';
+      toggle.style.display = 'none';
+    }
+  }
+
+  toggle.addEventListener('click', function() {
+    var isOpen = body.style.display !== 'none';
+    body.style.display = isOpen ? 'none' : '';
+    toggle.textContent = isOpen ? 'Show contents ▾' : 'Hide contents ▴';
+    toggle.setAttribute('aria-expanded', String(!isOpen));
+  });
+
+  mq.addEventListener('change', applyState);
+  applyState();
+
+  // Scroll-spy for active section
+  var links = toc.querySelectorAll('a[href^="#"]');
+  var targets = [];
+  links.forEach(function(link) {
+    var id = link.getAttribute('href').slice(1);
+    var el = document.getElementById(id);
+    if (el) targets.push({ id: id, el: el, link: link });
+  });
+  if (!targets.length) return;
+  function update() {
+    var scrollY = window.scrollY + 100;
+    var current = targets[0];
+    for (var i = 0; i < targets.length; i++) {
+      if (targets[i].el.offsetTop <= scrollY) current = targets[i];
+    }
+    links.forEach(function(l) { l.classList.remove('active'); });
+    if (current) current.link.classList.add('active');
+  }
+  window.addEventListener('scroll', update, { passive: true });
+  update();
+})();
+</script>
+{{ end }}
