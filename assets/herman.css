@@ -1036,8 +1036,6 @@ html:has(dialog.glb[open]), html:has(dialog.ab-box[open]) { overflow: hidden; }
   border-radius: 0 !important;
   box-shadow: none !important;
   border: none !important;
-  /* Monochrome effect */
-  filter: grayscale(1) contrast(1.1);
   /* Blend white background into paper on light themes */
   mix-blend-mode: multiply;
 }
