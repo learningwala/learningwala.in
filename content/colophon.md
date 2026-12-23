@@ -11,40 +11,52 @@ For the last few months, I had been thinking of making it a portfolio + blogging
 
 Finally, I found the site https://vhbelvadi.com/. I really liked its book-like aesthetics, so I copied some elements from there. I saw Malay's old website and took the idea of sidenotes and margin notes from there, especially the philosophy of Edward Tufte. I took the homepage idea from Rasagy's website. Maybe one or two more websites served as inspiration, and here you go: what you see is my portfolio-cum-blog site.
 
+The site is now built around a single idea: **a calm, book-like page**. There are only two themes, **Paper** and **Dark**, and everything is tuned for long reading: warm paper, near-black ink, a serif text face and colour photographs that are gently muted, never grayscale.
+
 This website lives on my ThinkPad X1 Carbon, running Ubuntu Linux, as a Hugo site folder. I make changes to the CSS and Markdown locally. I use AI to edit CSS. I use the free chat versions of Claude and DeepSeek, not the terminal version, and I do not give them access to all my files. I ask about a specific problem, review the code, understand it, and then implement it. For content, I do not use AI except for checking spelling and grammar. All the content is written by hand in my pocket notebook, Sublime Text, and a simple notes app.
 
 After making changes locally, I push them to my GitHub repo, which is connected to Cloudflare Pages. It runs the build command, rebuilds the site, and deploys the changes. In a few minutes, my changes are live on the domain learningwala.in, which I purchased from GoDaddy.
 
+*This website is not possible without inspiration from people / websites :*
+
+* hiran.in 
+* Yash garag 
+* Rasagy Sharma
+* Malay
+* VH Belvadi
+
 
 ### Design & Typography
 
-- **Body & Headings:** Set in **Alegreya**, a calligraphic serif. The body text is set slightly heavier than regular (weight 450) for a darker colour on the page; bold and headings use a true bold (700).
-- **UI, Captions & Notes:** Set in **Source Sans 3**, a humanist sans-serif that stays legible at small sizes. It appears in navigation, subtitles, captions, sidenotes, search, and the descriptions on the homepage.
-- **Metadata & Code:** Set in **JetBrains Mono** for dates, labels, and code, and **Courier Prime** for labels on taped prints.
-- **Quotes & Emphasis:** Blockquotes and emphasis use Alegreya Italic, set beside a thin blue rule.
+- **Body & Headings:** Set in **Alegreya**, a calligraphic serif. The body text is set slightly heavier than regular (weight 460), with bold at 700. Text is hyphenated, with a measure of 34 (roughly 70–75 characters a line on a desktop) and a line-height of 1.68.
+- **UI, Captions & Notes:** Set in **Source Sans 3**, a humanist sans-serif that stays legible at small sizes. It appears in navigation, subtitles, captions, sidenotes, dates, tags and labels on taped prints.
+- **Code:** Set in the monospace font already on your device, so there is nothing extra to download.
+- **Quotes & Emphasis:** Blockquotes and emphasis use Alegreya Italic, set beside a thin ink-blue rule.
 - **Sidenotes & Sketches :** Following the information design philosophy of **Edward Tufte**, short asides sit in the right margin on wide screens. Rough sketches can sit in the margins without borders or shadows, dissolving into the paper colour. On smaller screens they become tap-to-open inline notes.
 - **Epigraphs & Fullwidth Figures:** Quotes can open a section in italic Alegreya; photographs can break out of the reading column into both margins.
 - **Hindi & Gujarati:** Set in **Noto Serif Devanagari / Gujarati** in the main text and **Noto Sans Devanagari / Gujarati** in menus and notes.
 - **Numerals:** Old-style figures in prose, lining in headings and tables. No drop caps.
 
 ### Layout & Navigation
-- **Homepage (The Grid):** The homepage is a single ruled grid that doubles as the index. My name and a short introduction sit under a thick blue bar at the top left; the sections of the site (Educator, Artist, Blog, Notes, Wiki, About) are blocks laid out around it, each separated by a fine dark rule. It replaces the traditional navigation bar entirely. The layout is modelled on the homepage of Rasagy Sharma's own site, rebuilt here in my own type and colours.
-- **Fill on Hover:** Hovering over, or tabbing to, a block fills it with the accent colour, turns the text to the paper colour, and reveals a small arrow. The same fill is used for the footer cells and for rows in the Selected Work list. On touch screens, where there is no hover, the arrow stays faintly visible.
+- **Homepage (The Grid):** The homepage is a single ruled grid that doubles as the index. My name and a short introduction sit under a thick ink-blue bar at the top left; the sections of the site (Educator, Artist, Blog, Notes, Wiki, About) are blocks laid out around it, each separated by a fine dark rule. It replaces the traditional navigation bar entirely. The layout is modelled on the homepage of Rasagy Sharma's own site, rebuilt here in my own type and colours.
+- **Fill on Hover:** Hovering over, or tabbing to, a block fills it with the accent ink, turns the text to the paper colour, and reveals a small arrow. The same fill is used for the footer cells and for rows in the Selected Work list. On touch screens, where there is no hover, the arrow stays faintly visible.
 - **Minimal Header:** On interior pages, the header is stripped down to the site name and a quiet "Index" link.
-- **Tufte Sub-Navigation:** Sub-sections (e.g. selected work, offerings) use quiet italic tabs. The active page is marked with a small blue asterisk and bold roman text.
+- **Tufte Sub-Navigation:** Sub-sections (e.g. selected work, offerings) use quiet italic tabs. The active page is marked with a small ink-blue asterisk and bold roman text.
 - **Universal Footer:** A quiet, uppercase row of links at the bottom of every page. On the homepage it becomes a row of small ruled cells along the bottom of the grid.
-- **Section Lists:** Grouped by year, with date, tags, title, and subtitle. The ten newest entries show first, with a quiet "See more ↓" to reveal more.
+- **Section Lists:** Each entry shows its date, title, subtitle and clickable tags. The ten newest entries show first, with a quiet "See more ↓" to reveal more.
 - **Archive:** A plain list by year and month, with small filters above it.
 - **Contents Bar:** Long posts can switch on a slim bar fixed to the top, showing the current section as you scroll.
 
 ### Technical Details
+- **Paper & Ink:** The paper is a warm grey (`#EEECE7`) and the ink is a soft black (`#1B1A18`). Dark uses the same pair in reverse, with a gentler off-white for body text and a very faint grain.
+- **Colour Photographs:** Images keep their colour but are slightly desaturated and softened. In galleries and albums, hovering brings some of the colour back.
 - **Selected Work:** A custom shortcode displays photographs as taped-on prints, rotated slightly with coloured tape so the grid feels like a scrapbook. A plainer list view sets each piece as a row with its year, title, and subtitle.
 - **Galleries & Albums:** Photos sit in a swipeable row; albums are loose stacks of prints. Clicking opens a full-screen lightbox.
 - **Bookshelf & Wiki:** Book covers at a fixed height; wiki topics as dashed cards.
 - **Search:** Powered by **Pagefind**, a fast browser-based static search.
-- **Print & Motion:** Printing switches to black on white and moves sidenotes inline. Motion is minimal and respects reduced-motion settings.
+- **Print & Motion:** Printing switches to black on white and keeps sidenotes in the right margin, like a research paper. Motion is minimal and respects reduced-motion settings; interactions are deliberately calm and never bounce.
 
 ### Colours & Themes
-- **Three themes:** **Mint**, **Paperwhite**, and **Dark**, switched from the reading-settings button in the bottom-right corner. Every colour on the site, the homepage included, is drawn from a shared set of variables, so a theme change reaches every page at once.
-- **One accent:** A single deep blue, `#00449E`, for links, rules, the homepage name and hover fill, and the active tab marker. In Dark it lightens to a soft sky blue, and the text on a filled block switches to the dark paper colour so it stays readable.
-- **Softer Rules:** Borders are deliberately lightened, following Tufte's principle of maximising the data-ink ratio. The homepage grid is the one exception, where firm rules above each block give it its structure.
+- **Two themes:** **Paper** and **Dark**, switched from the reading-settings button in the bottom-right corner. The colours come from a shared set of variables, so a theme change carries across the site.
+- **One accent:** A muted slate blue, `#2F4A68`, for links, blockquote rules and the active tab marker. In Dark it lightens to `#9DB0C6`.
+- **Soft Edges:** Thin rules separate sections, while taped prints, albums and floating buttons keep a soft shadow.

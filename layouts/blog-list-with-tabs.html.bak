@@ -1,0 +1,59 @@
+{{ define "main" }}
+{{ $pages := .RegularPages.ByDate.Reverse }}
+
+{{/* Tufte Sub-Navigation — this is the section title */}}
+<header class="page-head page-head--with-tabs">
+  <nav class="sub-nav">
+    <ul>
+      <li><a href="{{ .RelPermalink }}" class="active">/{{ .Title | lower }}</a></li>
+      {{ if ne .Section "blog" }}<li><a href="/blog/">blog</a></li>{{ end }}
+      {{ if ne .Section "notes" }}<li><a href="/notes/">notes</a></li>{{ end }}
+      {{ if ne .Section "old-blog" }}<li><a href="https://medium.com/learningwala/">old blog</a></li>{{ end }}
+      {{ if ne .Section "artist" }}<li><a href="/artist/writing">published writing</a></li>{{ end }}
+      <li><a href="/archive/">archive</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="idx-body">
+  <ol class="idx-list" data-page-size="10">
+    {{ range $i, $p := $pages }}
+    <li class="idx-item{{ if or (eq $i 0) $p.Params.star }} is-new{{ end }}">
+      <a class="idx-link" href="{{ $p.RelPermalink }}">
+        <span class="idx-t">{{ $p.Title }}</span>
+      </a>
+      <div class="idx-meta">
+        <span class="idx-date">{{ $p.Date.Format "2 Jan 2006" }}</span>
+        {{ with $p.GetTerms "tags" }}
+        <span class="idx-tags">
+          {{ range $i, $t := . }}{{ if $i }} · {{ end }}<span class="idx-tag">{{ $t.LinkTitle }}</span>{{ end }}
+        </span>
+        {{ end }}
+      </div>
+    </li>
+    {{ end }}
+  </ol>
+
+  <p class="idx-more" hidden><button type="button" class="idx-more-btn">See more</button></p>
+</div>
+
+<script>
+(function () {
+  var list = document.querySelector('.idx-list');
+  var more = document.querySelector('.idx-more');
+  if (!list || !more) return;
+  var size = parseInt(list.getAttribute('data-page-size'), 10) || 10;
+  var items = [].slice.call(list.children);
+  if (items.length <= size) return;
+  var shown = size;
+  items.forEach(function (li, i) { if (i >= size) li.hidden = true; });
+  more.hidden = false;
+  more.querySelector('button').addEventListener('click', function () {
+    var next = Math.min(shown + size, items.length);
+    for (var i = shown; i < next; i++) items[i].hidden = false;
+    shown = next;
+    if (shown >= items.length) more.hidden = true;
+  });
+})();
+</script>
+{{ end }}

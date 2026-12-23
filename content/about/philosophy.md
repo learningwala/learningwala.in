@@ -136,7 +136,7 @@ Art, theater, music, movement, nature exploration, inquiry-based short projects,
 
 Interdisciplinary projects (entrepreneurship, inquiry-based, civic action projects), nature exploration, theater, third space, yatra, and more.
 
-### My Current Core Interest Areas
+## My Current Core Interest Areas 
 
 *   Understanding the role of love and relationship in education
 *   Development of language, affective domain, and aesthetic sense

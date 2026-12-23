@@ -26,7 +26,7 @@
         <span class="idx-date">{{ $p.Date.Format "2 Jan 2006" }}</span>
         {{ with $p.GetTerms "tags" }}
         <span class="idx-tags">
-          {{ range $i, $t := . }}{{ if $i }} · {{ end }}<span class="idx-tag">{{ $t.LinkTitle }}</span>{{ end }}
+          {{ range $i, $t := . }}{{ if $i }} · {{ end }}<a class="idx-tag" href="{{ $t.RelPermalink }}">#{{ $t.LinkTitle }}</a>{{ end }}
         </span>
         {{ end }}
       </div>
