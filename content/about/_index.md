@@ -14,6 +14,6 @@ With 13 years of practice across formal and informal learning spaces in India, I
 
 I’m a recipient of the Earth Educator and Rewilding Storyteller fellowships, and a faculty member for the ‘Child Development, Learning & Special Needs’ course by the Eklavya Foundation.
 
-As a creative practitioner, I am interested in writing, theatre, and multi-sensorial storytelling. Most of the time, my creative practice gets intertwined with my educational practice. I’ve self-published two books in Gujarati, and I’m currently co-publishing a children’s magazine called Patrango.
+As a creative practitioner, I am interested in writing, theatre, and multi-sensorial storytelling. Most of the time, my creative practice gets intertwined with my educational practice. I’ve self-published two books in Gujarati, and I regularly write poems & stories with children.
 
 **My work is rooted in a deeper question:** what does education look like when our collective purpose is to live together harmoniously?

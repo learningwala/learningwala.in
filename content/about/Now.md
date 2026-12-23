@@ -3,10 +3,13 @@ title: "Now"
 ---
 
 
-I am ***Wintering*** - Resting and befriending Fallow Time. / હું હમણાં મારા માટે ફાજલ સમય કાઢવા અને આવા સમયની મજા માણવાની કોશિશ કરી રહ્યો છું.{{<sidenote>}}I am deliberately stepping back from constant productivity to treat quiet, unproductive periods as essential seasons for recovery and reflection.{{</sidenote>}}
+I am ***Wintering*** - Resting and befriending fallow time.{{<sidenote>}}I am deliberately stepping back from constant productivity to treat quiet, unproductive periods as essential seasons for recovery and reflection.{{</sidenote>}}
 
 
- I am not available on whatsapp / instagram / any other IM or social media.
+{{< img src="/now/dec2026now.jpeg">}}
+
+
+I am not available on whatsapp / instagram / any other IM or social media.
 Please email me or call me for urgent matter.
 
 ---

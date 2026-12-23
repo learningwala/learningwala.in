@@ -1365,3 +1365,13 @@ ul.idx-tags { display: flex; flex-wrap: wrap; gap: 0.1rem 0.7rem; list-style: no
   }
   .sn-toggle, .toc-left, .ptoc, .floating-tools { display: none !important; }
 }
+
+/* Margin and sidenote pictures in Dark: no blending, no card */
+:root[data-theme="dark"] .margin-image img,
+:root[data-theme="dark"] .sidenote-image img,
+:root[data-theme="dark"] .sidenote img,
+:root[data-theme="dark"] .marginnote img {
+  mix-blend-mode: normal !important;
+  filter: var(--img-filter);
+  border-radius: 4px !important;
+}
