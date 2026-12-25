@@ -4,7 +4,8 @@ layout: "page"
 ---
 
 
-Projects, from age 3 to 18yrs. Pick a photo to read its story.
+## Projects with children & young adults. 
+Pick a photo to read its story.
 
 {{< works >}}
 
@@ -86,3 +87,108 @@ A film based sessions where children watch films, reflect, discuss through the l
 Children find social issue / environmental issue around them. Film making as inquiry based journey to understand and take action on issues identified by them{{< /work >}}
 
 {{< /works >}}
+
+---
+
+## Short courses for educators, pre-service teachers & parents
+
+<div class="wb">
+<div class="wb-bar"></div>
+
+<section class="wb-tab" id="courses" data-label="Courses for educators">
+<table class="wb-list">
+<thead><tr><th>For</th><th>Course</th></tr></thead>
+<tbody>
+<tr><td>Foundational teachers</td><td><a href="#childrens-arts">Children's literature, theatre and allied arts</a></td></tr>
+<tr><td>Middle school teachers</td><td><a href="#experiential">Experiential learning</a></td></tr>
+<tr><td>All educators</td><td><a href="#relationality">Educational Philosophy</a></td></tr>
+<tr><td>All educators</td><td><a href="#child-development">Child Development, Special Needs and Learning</a></td></tr>
+</tbody>
+</table>
+<div class="wb-detail">
+<article class="wb-panel" id="childrens-arts">
+<h3>Children's literature, theatre and allied arts</h3>
+<p class="wb-meta">For foundational teachers</p>
+
+This hands-on short course introduces teachers and pre-service educators to children’s literature, theatre, and allied arts as joyful pathways for working with children aged 3 to 10. Grounded in the whole language approach, aesthetic education, and sensory development, the workshop explores how stories, movement, sound, and visual play nurture young children's natural curiosity and expression. Through storytelling labs, theatre games, and tactile art exercises, participants will experience how to create rich, multi-sensory learning environments rather than relying on rote instruction. You will learn practical ways to read aloud, build dramatic play, and weave art and language together across everyday classroom routines. Participants will leave with ready-to-use activities, facilitation tools, and book-and-art ideas that honor children’s imagination, voice, and developmental needs.
+
+*I have piloted this course with two group of D.El.Ed students, one group of [MSc Child Dev students](https://lnkd.in/p/dqkPtN8C) & five groups of [educators](https://www.instagram.com/p/DgG8LDzhkxW/).*
+
+[Read blog - Dance & theater workshop at Eklavya foundation ](https://medium.com/learningwala/eklavya-foundation-theatre-dance-workshop-8fc91b5f9e78)
+
+{{< img src="/offerings/course1-1.jpeg" >}}
+
+</article>
+<article class="wb-panel" id="experiential">
+<h3>Experiential learning</h3>
+<p class="wb-meta">For middle school teachers</p>
+
+This hands-on short course introduces teachers and pre-service educators to Project-Based, Inquiry-Based, and Nature-Based Learning for students aged 11 and up. Rather than treating these as just classroom activities, we explore the deeper ideas behind them—how strong relationships, real-world experiences, and critical thinking help adolescents take ownership of their learning. Through interactive sessions, group dialogue, and practical design labs, you will learn how to spark student-led questions, guide meaningful projects, and bring nature and local surroundings into everyday lessons. You will walk away with simple frameworks, facilitation tools, and ready-to-use lesson ideas to make your learning space more curious, connected, and engaging.
+
+*I have piloted this course with three groups of educators.*
+
+{{< img src="/offerings/course2.jpeg" >}}
+
+</article>
+<article class="wb-panel" id="relationality">
+<h3>Education Philosophy</h3>
+<p class="wb-meta">Educators and pre-service teachers</p>
+
+This fellowship-style short course invites educators and pre-service teachers to pause, step back from routine curriculum demands, and deeply question the fundamental aims of education. Exploring the philosophical and ontological dimensions of learning, we examine what it truly means to teach and grow in relation—with oneself, with others, and with the living world. Through close readings, dialogue circles, and contemplative inquiry, participants engage with a rich tapestry of thinkers—including J. Krishnamurti, Gandhi, Tagore, Sri Aurobindo, Martin Buber, John Dewey, Lev Vygotsky, Rudolf Steiner and Indigenous perspectives such as Robin Wall Kimmerer. Rather than adopting a one-size-fits-all method, each fellow designs their own personal inquiry and living practice to translate these ideas into their unique educational context. You will leave with an articulated personal pedagogy, a supportive peer community, and grounded ways to cultivate harmony and ethical presence in your work.
+
+*I have piloted this course with one group of educators.*
+
+[Reflection - 3 days workshop with TIDE Foundation team](https://david10.bearblog.dev/wisdom-based-living-and-learning-education-for-harmony-three-day-workshop/)
+
+{{< img src="/offerings/course3.jpeg" >}}
+
+</article>
+<article class="wb-panel" id="child-development">
+<h3>Child Development, Special Needs and Learning</h3>
+<p class="wb-meta">With Eklavya Foundation</p>
+
+The course is designed with a focus on understanding children and childhoods in the Indian context, specifically from disadvantaged backgrounds.  Whilst engaging with core issues of childhood and development, the course simultaneously poses ‘specific’ socio-cultural and political realities of the family, school and community at the core of looking at children and their learning. It deploys the participants’ field knowledge and experiences to widen the scope of understanding children and their development beyond the boundaries of disciplinary psychology; with a special focus on children with disability.
+
+*I am associated with this course as a faculty member since last 8 years.*
+
+**Objectives:**
+
+The course aims to:
+
+* Build capacities of participants in the area of children’s development and their process of learning, with a special focus on children with special needs
+* Forge and strengthen field-theory linkages on issues around development and learning, to make participants more capable and mindful in their work with children.
+* Strengthen information about core conceptual issues and ongoing research which brings change in how participants engage with children.
+* Facilitate a process of reflection from field insights, readings and discussion
+* Focus on enhancing capacities of participants in academic reading and writing
+
+[Read more about this course on Eklavya Foundation's website](https://www.eklavya.in/about-us-eklavya/what-we-do-eklavya-new/courses-and-workshops/child-development-special-needs-and-learning-a-certificate-course)
+
+{{< img src="/offerings/course4.webp" >}}
+
+</article>
+</div>
+</section>
+
+</div>
+<script>
+(function(){
+var box=document.querySelector('.wb'),tabs=[].slice.call(box.querySelectorAll('.wb-tab')),bar=box.querySelector('.wb-bar');
+box.classList.add('js');
+function pick(tab,id){
+  tabs.forEach(function(t,n){var on=t===tab;t.hidden=!on;bar.children[n].setAttribute('aria-pressed',on);});
+  tab.querySelectorAll('.wb-panel').forEach(function(p){p.hidden=p.id!==id;});
+  var pic=tab.querySelector('.wb-photo');
+  if(!pic){pic=document.createElement('div');pic.className='wb-photo';tab.appendChild(pic);}
+  pic.textContent='';
+  var img=document.getElementById(id).querySelector('img');
+  if(img){var c=img.cloneNode();c.removeAttribute('id');pic.appendChild(c);}
+  tab.querySelectorAll('.wb-list a').forEach(function(a){a.setAttribute('aria-current',a.hash==='#'+id);});
+}
+function first(t){return t.querySelector('.wb-panel').id;}
+tabs.forEach(function(t){var b=document.createElement('button');b.type='button';b.textContent=t.dataset.label;b.onclick=function(){pick(t,first(t));};bar.appendChild(b);});
+var want=document.getElementById(location.hash.slice(1));
+if(want&&want.classList.contains('wb-panel')){pick(want.closest('.wb-tab'),want.id);box.scrollIntoView();}else pick(tabs[0],first(tabs[0]));
+box.addEventListener('click',function(e){var a=e.target.closest('.wb-list a');if(!a)return;e.preventDefault();var id=a.hash.slice(1);pick(a.closest('.wb-tab'),id);
+  if(innerWidth<800)document.getElementById(id).scrollIntoView({block:'start'});});
+})();
+</script>

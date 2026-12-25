@@ -2,15 +2,14 @@
 title: "Now"
 ---
 
-
-I am ***Wintering*** - Resting and befriending fallow time.{{<sidenote>}}I am deliberately stepping back from constant productivity to treat quiet, unproductive periods as essential seasons for recovery and reflection.{{</sidenote>}}
-
-
-{{< img src="/now/dec2026now.jpeg">}}
-
+*I am **Wintering** - resting and befriending fallow time.* {{<sidenote>}}I am deliberately stepping back from **constant productivity** to treat quiet, unproductive periods as essential seasons for recovery and reflection.{{</sidenote>}}
 
 I am not available on whatsapp / instagram / any other IM or social media.
 Please email me or call me for urgent matter.
+
+
+{{< img src="/now/dec2026now.jpeg" caption="Koba, 19th Dec 2026 5:08 PM">}}
+
 
 ---
 

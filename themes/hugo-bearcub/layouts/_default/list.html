@@ -63,6 +63,11 @@
   <p class="idx-more" hidden><button type="button" class="idx-more-btn">See more</button></p>
 </div>
 
+<style>
+  /* Force hidden attribute to win over .idx-item { display: flex } */
+  .idx-item[hidden] { display: none !important; }
+</style>
+
 <script>
 (function () {
   var list = document.querySelector('.idx-list');
@@ -73,12 +78,24 @@
   if (items.length <= size) return;
 
   var shown = size;
-  items.forEach(function (li, i) { if (i >= size) li.hidden = true; });
+
+  // Hide everything beyond the first `size` items.
+  // Use both the attribute and inline style so no author CSS can override it.
+  items.forEach(function (li, i) {
+    if (i >= size) {
+      li.hidden = true;
+      li.style.display = 'none';
+    }
+  });
+
   more.hidden = false;
 
   more.querySelector('button').addEventListener('click', function () {
     var next = Math.min(shown + size, items.length);
-    for (var i = shown; i < next; i++) items[i].hidden = false;
+    for (var i = shown; i < next; i++) {
+      items[i].hidden = false;
+      items[i].style.display = '';
+    }
     shown = next;
     if (shown >= items.length) more.hidden = true;
   });

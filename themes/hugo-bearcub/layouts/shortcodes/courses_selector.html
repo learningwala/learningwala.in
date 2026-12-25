@@ -1,0 +1,312 @@
+<style>
+  main:has(.sw-page), body:has(.sw-page) main {
+    max-width: min(100%, 56rem) !important;
+  }
+  .sw-page { width: 100%; }
+
+  .sw-section-head {
+    margin: 1.75rem 0 1rem;
+    padding-bottom: 0.45rem;
+    border-bottom: 1px solid var(--rule-color);
+  }
+  .sw-section-head h2 {
+    font-weight: 500;
+    font-size: var(--fs-1);
+    margin: 0 0 0.15rem;
+  }
+  .sw-section-head p {
+    font-family: var(--font-ui);
+    font-size: var(--fs--1);
+    color: var(--muted-color);
+    margin: 0;
+  }
+
+  .sw-master {
+    display: grid;
+    grid-template-columns: minmax(15rem, 0.78fr) minmax(0, 1.5fr);
+    gap: 0 2.25rem;
+    align-items: start;
+    margin: 0 0 3.25rem;
+  }
+  .sw-master *,
+  .sw-master *::before,
+  .sw-master *::after {
+    box-sizing: border-box;
+  }
+
+  .sw-master-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border-top: 1px solid var(--rule-color);
+  }
+  .sw-master-item {
+    border-bottom: 1px solid var(--soft-border);
+  }
+  .sw-master-btn {
+    display: block;
+    width: 100%;
+    padding: 0.8rem 0.5rem 0.8rem 0.65rem;
+    border: 0;
+    border-left: 2px solid transparent;
+    background: none;
+    text-align: left;
+    cursor: pointer;
+    color: var(--text-color);
+    font: inherit;
+    transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+  }
+  .sw-master-btn:hover { color: var(--link-color); }
+  .sw-master-btn:focus-visible { outline: 2px solid var(--link-color); outline-offset: 2px; }
+  .sw-master-btn[aria-selected="true"] {
+    border-left-color: var(--link-color);
+    background: var(--ghost);
+  }
+  .sw-master-meta {
+    display: block;
+    font-family: var(--font-meta);
+    font-size: var(--fs--2);
+    color: var(--muted-color);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 0.12rem;
+  }
+  .sw-master-btn[aria-selected="true"] .sw-master-meta { color: var(--link-color); }
+  .sw-master-title {
+    display: inline;
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: calc(var(--fs-0) * 1.05);
+    line-height: 1.32;
+    color: var(--heading-color);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-decoration-color: color-mix(in srgb, var(--heading-color) 40%, transparent);
+    text-underline-offset: 0.18em;
+  }
+  .sw-master-btn[aria-selected="true"] .sw-master-title {
+    color: var(--link-color);
+    text-decoration-color: var(--link-color);
+  }
+
+  .sw-master-pane {
+    border-top: 1px solid var(--rule-color);
+    padding-top: 0.8rem;
+    min-width: 0;
+    overflow: hidden;
+  }
+  .sw-master-panel[hidden] { display: none !important; }
+  .sw-master-panel figure { margin: 0 0 1.15rem; }
+  .sw-master-panel figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    max-height: 22rem;
+    object-fit: cover;
+    border-radius: 6px;
+  }
+  .sw-master-panel h3 {
+    font-weight: 500;
+    font-size: calc(var(--fs-0) * 1.22);
+    letter-spacing: -0.01em;
+    color: var(--heading-color);
+    margin: 0 0 0.25rem;
+  }
+  .sw-master-panel-meta {
+    font-family: var(--font-ui);
+    font-size: var(--fs--2);
+    color: var(--muted-color);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin: 0 0 0.85rem;
+  }
+  .sw-master-panel p {
+    font-size: var(--fs-0);
+    line-height: 1.65;
+    margin: 0 0 0.75rem;
+  }
+  .sw-master-tags {
+    font-family: var(--font-meta);
+    font-size: var(--fs--2);
+    color: var(--muted-color);
+    margin: 0 0 0.65rem;
+  }
+  .sw-master-link {
+    font-family: var(--font-ui);
+    font-size: var(--fs--1);
+    margin: 0;
+  }
+
+  .sw-mobile-detail { display: none; }
+
+  @media (max-width: 760px) {
+    main:has(.sw-page), body:has(.sw-page) main { max-width: none !important; }
+    .sw-master { display: block; margin-bottom: 2.5rem; }
+    .sw-master-pane { display: none; }
+    .sw-master-item.is-open .sw-mobile-detail {
+      display: block;
+      padding: 0.25rem 0 1.15rem 0.65rem;
+      border-top: 1px solid var(--soft-border);
+      margin-top: 0.2rem;
+    }
+    .sw-mobile-detail figure { margin: 0.75rem 0 0.85rem; }
+    .sw-mobile-detail figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 3;
+      max-height: 17rem;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+    .sw-mobile-detail p {
+      font-size: var(--fs--1);
+      line-height: 1.6;
+      margin: 0 0 0.6rem;
+    }
+    .sw-mobile-detail .sw-master-tags { margin-bottom: 0.45rem; }
+  }
+</style>
+
+<div class="sw-section-head">
+  <h2>Short courses for educators &amp; pre-service teachers</h2>
+  <p>Flexible and customisable — a two-hour workshop to a year-long fellowship. Full list on <a href="/educator/offerings/">Offerings</a>.</p>
+</div>
+
+<div class="sw-master">
+  <ul class="sw-master-list" role="tablist" aria-label="Short courses">
+    <li class="sw-master-item">
+      <button class="sw-master-btn" type="button" role="tab" aria-selected="true" aria-controls="panel-childrens-arts" id="tab-childrens-arts">
+        <span class="sw-master-meta">Workshop · Ages 3–10</span>
+        <span class="sw-master-title">Children's literature, theatre and allied arts</span>
+      </button>
+      <div class="sw-mobile-detail">
+        <figure><img src="/offerings/course1-1.jpeg" alt="Children's literature, theatre and allied arts"></figure>
+        <p>This hands-on short course introduces teachers and pre-service educators to children's literature, theatre, and allied arts as joyful pathways for working with children aged 3 to 10. Grounded in the whole language approach, aesthetic education, and sensory development, the workshop explores how stories, movement, sound, and visual play nurture young children's natural curiosity and expression. Through storytelling labs, theatre games, and tactile art exercises, participants experience how to create rich, multi-sensory learning environments rather than relying on rote instruction. Piloted with two groups of D.El.Ed students, one group of MSc Child Dev students, and five groups of educators.</p>
+        <p class="sw-master-tags">Whole language · Aesthetic education · Sensory development</p>
+        <p class="sw-master-link"><a href="https://medium.com/learningwala/eklavya-foundation-theatre-dance-workshop-8fc91b5f9e78">Reflection: Dance &amp; theatre workshop at Eklavya Foundation ↗</a></p>
+      </div>
+    </li>
+    <li class="sw-master-item">
+      <button class="sw-master-btn" type="button" role="tab" aria-selected="false" aria-controls="panel-experiential" id="tab-experiential">
+        <span class="sw-master-meta">Workshop · Ages 11+</span>
+        <span class="sw-master-title">Experiential learning</span>
+      </button>
+      <div class="sw-mobile-detail">
+        <figure><img src="/offerings/course2.jpeg" alt="Experiential learning"></figure>
+        <p>This hands-on short course introduces teachers and pre-service educators to Project-Based, Inquiry-Based, and Nature-Based Learning for students aged 11 and up. Rather than treating these as just classroom activities, we explore the deeper ideas behind them — how strong relationships, real-world experiences, and critical thinking help adolescents take ownership of their learning. Through interactive sessions, group dialogue, and practical design labs, you will learn how to spark student-led questions, guide meaningful projects, and bring nature and local surroundings into everyday lessons. Piloted with three groups of educators.</p>
+        <p class="sw-master-tags">Project-based · Inquiry-based · Nature-based</p>
+      </div>
+    </li>
+    <li class="sw-master-item">
+      <button class="sw-master-btn" type="button" role="tab" aria-selected="false" aria-controls="panel-relationality" id="tab-relationality">
+        <span class="sw-master-meta">Fellowship · Educators</span>
+        <span class="sw-master-title">Relationality and Education for Harmony</span>
+      </button>
+      <div class="sw-mobile-detail">
+        <figure><img src="/offerings/course3.jpeg" alt="Relationality and Education for Harmony"></figure>
+        <p>This fellowship-style short course invites educators and pre-service teachers to pause, step back from routine curriculum demands, and deeply question the fundamental aims of education. Exploring the philosophical and ontological dimensions of learning, we examine what it truly means to teach and grow in relation — with oneself, with others, and with the living world. Through close readings, dialogue circles, and contemplative inquiry, participants engage with a rich tapestry of thinkers — including J. Krishnamurti, Gandhi, Tagore, Sri Aurobindo, Martin Buber, John Dewey, Lev Vygotsky, Rudolf Steiner, and Indigenous perspectives such as Robin Wall Kimmerer. Piloted with one group of educators.</p>
+        <p class="sw-master-tags">Philosophy of education · Contemplative inquiry · Relationality</p>
+        <p class="sw-master-link"><a href="https://david10.bearblog.dev/wisdom-based-living-and-learning-education-for-harmony-three-day-workshop/">Reflection: 3-day workshop with TIDE Foundation ↗</a></p>
+      </div>
+    </li>
+    <li class="sw-master-item">
+      <button class="sw-master-btn" type="button" role="tab" aria-selected="false" aria-controls="panel-child-development" id="tab-child-development">
+        <span class="sw-master-meta">Certificate course</span>
+        <span class="sw-master-title">Child Development, Special Needs and Learning</span>
+      </button>
+      <div class="sw-mobile-detail">
+        <figure><img src="/offerings/course4.webp" alt="Child Development, Special Needs and Learning"></figure>
+        <p>The course is designed with a focus on understanding children and childhoods in the Indian context, specifically from disadvantaged backgrounds. Whilst engaging with core issues of childhood and development, the course simultaneously poses 'specific' socio-cultural and political realities of the family, school and community at the core of looking at children and their learning. It deploys the participants' field knowledge and experiences to widen the scope of understanding children and their development beyond the boundaries of disciplinary psychology, with a special focus on children with disability. Faculty member for the last eight years.</p>
+        <p class="sw-master-tags">Child development · Special needs · Indian context</p>
+        <p class="sw-master-link"><a href="https://www.eklavya.in/about-us-eklavya/what-we-do-eklavya-new/courses-and-workshops/child-development-special-needs-and-learning-a-certificate-course">Course page on Eklavya Foundation ↗</a></p>
+      </div>
+    </li>
+  </ul>
+
+  <div class="sw-master-pane" aria-live="polite">
+    <div class="sw-master-panel" id="panel-childrens-arts" role="tabpanel" aria-labelledby="tab-childrens-arts">
+      <figure><img src="/offerings/course1-1.jpeg" alt="Children's literature, theatre and allied arts"></figure>
+      <h3>Children's literature, theatre and allied arts</h3>
+      <p class="sw-master-panel-meta">Workshop · Ages 3–10 · For foundational years teachers</p>
+      <p>This hands-on short course introduces teachers and pre-service educators to children's literature, theatre, and allied arts as joyful pathways for working with children aged 3 to 10. Grounded in the whole language approach, aesthetic education, and sensory development, the workshop explores how stories, movement, sound, and visual play nurture young children's natural curiosity and expression. Through storytelling labs, theatre games, and tactile art exercises, participants experience how to create rich, multi-sensory learning environments rather than relying on rote instruction. Piloted with two groups of D.El.Ed students, one group of MSc Child Dev students, and five groups of educators.</p>
+      <p class="sw-master-tags">Whole language · Aesthetic education · Sensory development</p>
+      <p class="sw-master-link"><a href="https://medium.com/learningwala/eklavya-foundation-theatre-dance-workshop-8fc91b5f9e78">Reflection: Dance &amp; theatre workshop at Eklavya Foundation ↗</a></p>
+    </div>
+    <div class="sw-master-panel" id="panel-experiential" role="tabpanel" aria-labelledby="tab-experiential" hidden>
+      <figure><img src="/offerings/course2.jpeg" alt="Experiential learning"></figure>
+      <h3>Experiential learning</h3>
+      <p class="sw-master-panel-meta">Workshop · Ages 11+ · For middle school teachers</p>
+      <p>This hands-on short course introduces teachers and pre-service educators to Project-Based, Inquiry-Based, and Nature-Based Learning for students aged 11 and up. Rather than treating these as just classroom activities, we explore the deeper ideas behind them — how strong relationships, real-world experiences, and critical thinking help adolescents take ownership of their learning. Through interactive sessions, group dialogue, and practical design labs, you will learn how to spark student-led questions, guide meaningful projects, and bring nature and local surroundings into everyday lessons. Piloted with three groups of educators.</p>
+      <p class="sw-master-tags">Project-based · Inquiry-based · Nature-based</p>
+    </div>
+    <div class="sw-master-panel" id="panel-relationality" role="tabpanel" aria-labelledby="tab-relationality" hidden>
+      <figure><img src="/offerings/course3.jpeg" alt="Relationality and Education for Harmony"></figure>
+      <h3>Relationality and Education for Harmony</h3>
+      <p class="sw-master-panel-meta">Fellowship · For educators and pre-service teachers</p>
+      <p>This fellowship-style short course invites educators and pre-service teachers to pause, step back from routine curriculum demands, and deeply question the fundamental aims of education. Exploring the philosophical and ontological dimensions of learning, we examine what it truly means to teach and grow in relation — with oneself, with others, and with the living world. Through close readings, dialogue circles, and contemplative inquiry, participants engage with a rich tapestry of thinkers — including J. Krishnamurti, Gandhi, Tagore, Sri Aurobindo, Martin Buber, John Dewey, Lev Vygotsky, Rudolf Steiner, and Indigenous perspectives such as Robin Wall Kimmerer. Piloted with one group of educators.</p>
+      <p class="sw-master-tags">Philosophy of education · Contemplative inquiry · Relationality</p>
+      <p class="sw-master-link"><a href="https://david10.bearblog.dev/wisdom-based-living-and-learning-education-for-harmony-three-day-workshop/">Reflection: 3-day workshop with TIDE Foundation ↗</a></p>
+    </div>
+    <div class="sw-master-panel" id="panel-child-development" role="tabpanel" aria-labelledby="tab-child-development" hidden>
+      <figure><img src="/offerings/course4.webp" alt="Child Development, Special Needs and Learning"></figure>
+      <h3>Child Development, Special Needs and Learning</h3>
+      <p class="sw-master-panel-meta">Certificate course · For participants working with children</p>
+      <p>The course is designed with a focus on understanding children and childhoods in the Indian context, specifically from disadvantaged backgrounds. Whilst engaging with core issues of childhood and development, the course simultaneously poses 'specific' socio-cultural and political realities of the family, school and community at the core of looking at children and their learning. It deploys the participants' field knowledge and experiences to widen the scope of understanding children and their development beyond the boundaries of disciplinary psychology, with a special focus on children with disability. Faculty member for the last eight years.</p>
+      <p class="sw-master-tags">Child development · Special needs · Indian context</p>
+      <p class="sw-master-link"><a href="https://www.eklavya.in/about-us-eklavya/what-we-do-eklavya-new/courses-and-workshops/child-development-special-needs-and-learning-a-certificate-course">Course page on Eklavya Foundation ↗</a></p>
+    </div>
+  </div>
+</div>
+
+{{ `<script>
+(function () {
+  var root = document.querySelector('.sw-master');
+  if (!root) return;
+  var tabs = root.querySelectorAll('.sw-master-btn');
+  var panels = root.querySelectorAll('.sw-master-panel');
+  var mq = window.matchMedia('(max-width: 760px)');
+
+  function select(id, focus) {
+    tabs.forEach(function (btn) {
+      var on = btn.id === 'tab-' + id;
+      btn.setAttribute('aria-selected', on ? 'true' : 'false');
+      if (on && focus) btn.focus();
+    });
+    panels.forEach(function (panel) {
+      panel.hidden = panel.id !== 'panel-' + id;
+    });
+    root.querySelectorAll('.sw-master-item').forEach(function (item) {
+      var btn = item.querySelector('.sw-master-btn');
+      var open = btn && btn.id === 'tab-' + id;
+      item.classList.toggle('is-open', !!open && mq.matches);
+    });
+  }
+
+  tabs.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var id = btn.id.replace(/^tab-/, '');
+      if (mq.matches && btn.getAttribute('aria-selected') === 'true') {
+        btn.closest('.sw-master-item').classList.remove('is-open');
+        btn.setAttribute('aria-selected', 'false');
+        return;
+      }
+      select(id);
+    });
+  });
+
+  function fromHash() {
+    var h = location.hash.replace(/^#/, '');
+    if (h && document.getElementById('tab-' + h)) {
+      select(h);
+      if (mq.matches) {
+        var item = document.getElementById('tab-' + h).closest('.sw-master-item');
+        if (item) item.classList.add('is-open');
+      }
+    }
+  }
+  window.addEventListener('hashchange', fromHash);
+  fromHash();
+})();
+</script>` | safeHTML }}

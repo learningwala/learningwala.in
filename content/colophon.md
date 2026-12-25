@@ -11,7 +11,7 @@ For the last few months, I had been thinking of making it a portfolio + blogging
 
 Finally, I found the site https://vhbelvadi.com/. I really liked its book-like aesthetics, so I copied some elements from there. I saw Malay's old website and took the idea of sidenotes and margin notes from there, especially the philosophy of Edward Tufte. I took the homepage idea from Rasagy's website. Maybe one or two more websites served as inspiration, and here you go: what you see is my portfolio-cum-blog site.
 
-The site is now built around a single idea: **a calm, book-like page**. There are only two themes, **Paper** and **Dark**, and everything is tuned for long reading: warm paper, near-black ink, a serif text face and colour photographs that are gently muted, never grayscale.
+The site is now built around a single idea: **a quiet, readable page**. There are only two themes, **Paper** and **Dark**, and everything is tuned for long reading: muted paper, soft black ink, two typefaces, and colour photographs that are gently softened rather than stripped of colour. The site is also, in a small way, low-tech in spirit — static, no tracking, no decoration that does not earn its place, and images that never fight the text for attention.
 
 This website lives on my ThinkPad X1 Carbon, running Ubuntu Linux, as a Hugo site folder. I make changes to the CSS and Markdown locally. I use AI to edit CSS. I use the free chat versions of Claude and DeepSeek, not the terminal version, and I do not give them access to all my files. I ask about a specific problem, review the code, understand it, and then implement it. For content, I do not use AI except for checking spelling and grammar. All the content is written by hand in my pocket notebook, Sublime Text, and a simple notes app.
 
@@ -20,11 +20,11 @@ After making changes locally, I push them to my GitHub repo, which is connected 
 *This website is not possible without inspiration from people / websites :*
 
 * hiran.in 
-* Yash garag 
+* Yash Garg 
 * Rasagy Sharma
 * Malay
 * VH Belvadi
-
+* LOW←TECH MAGAZINE
 
 ### Design & Typography
 
@@ -32,7 +32,7 @@ After making changes locally, I push them to my GitHub repo, which is connected 
 - **UI, Captions & Notes:** Set in **Source Sans 3**, a humanist sans-serif that stays legible at small sizes. It appears in navigation, subtitles, captions, sidenotes, dates, tags and labels on taped prints.
 - **Code:** Set in the monospace font already on your device, so there is nothing extra to download.
 - **Quotes & Emphasis:** Blockquotes and emphasis use Alegreya Italic, set beside a thin ink-blue rule.
-- **Sidenotes & Sketches :** Following the information design philosophy of **Edward Tufte**, short asides sit in the right margin on wide screens. Rough sketches can sit in the margins without borders or shadows, dissolving into the paper colour. On smaller screens they become tap-to-open inline notes.
+- **Sidenotes & Sketches:** Following the information design philosophy of **Edward Tufte**, short asides sit in the right margin on wide screens. Rough sketches can sit in the margins without borders or shadows, dissolving into the paper colour. On smaller screens they become tap-to-open inline notes.
 - **Epigraphs & Fullwidth Figures:** Quotes can open a section in italic Alegreya; photographs can break out of the reading column into both margins.
 - **Hindi & Gujarati:** Set in **Noto Serif Devanagari / Gujarati** in the main text and **Noto Sans Devanagari / Gujarati** in menus and notes.
 - **Numerals:** Old-style figures in prose, lining in headings and tables. No drop caps.
@@ -48,9 +48,9 @@ After making changes locally, I push them to my GitHub repo, which is connected 
 - **Contents Bar:** Long posts can switch on a slim bar fixed to the top, showing the current section as you scroll.
 
 ### Technical Details
-- **Paper & Ink:** The paper is a warm grey (`#EEECE7`) and the ink is a soft black (`#1B1A18`). Dark uses the same pair in reverse, with a gentler off-white for body text and a very faint grain.
-- **Colour Photographs:** Images keep their colour but are slightly desaturated and softened. In galleries and albums, hovering brings some of the colour back.
-- **Selected Work:** A custom shortcode displays photographs as taped-on prints, rotated slightly with coloured tape so the grid feels like a scrapbook. A plainer list view sets each piece as a row with its year, title, and subtitle.
+- **Paper & Ink:** The paper is a muted warm grey (`#E6E3DC`) and the ink is a soft black (`#1B1A18`). Dark uses a warm charcoal (`#1B1A18`) with soft off-white ink, so the two themes read as one family.
+- **Colour Photographs:** Every image keeps its colour, but is slightly desaturated and softened — easy on the eyes, never bright or loud. Hovering brings a little of the colour back.
+- **Selected Work:** The one decorated moment on the site. A custom shortcode displays photographs as taped-on prints, rotated slightly with muted coloured tape so the grid feels like a scrapbook. A plainer list view sets each piece as a row with its year, title, and subtitle.
 - **Galleries & Albums:** Photos sit in a swipeable row; albums are loose stacks of prints. Clicking opens a full-screen lightbox.
 - **Bookshelf & Wiki:** Book covers at a fixed height; wiki topics as dashed cards.
 - **Search:** Powered by **Pagefind**, a fast browser-based static search.
@@ -59,4 +59,4 @@ After making changes locally, I push them to my GitHub repo, which is connected 
 ### Colours & Themes
 - **Two themes:** **Paper** and **Dark**, switched from the reading-settings button in the bottom-right corner. The colours come from a shared set of variables, so a theme change carries across the site.
 - **One accent:** A muted slate blue, `#2F4A68`, for links, blockquote rules and the active tab marker. In Dark it lightens to `#9DB0C6`.
-- **Soft Edges:** Thin rules separate sections, while taped prints, albums and floating buttons keep a soft shadow.
+- **Quiet edges:** Thin rules separate sections. Taped prints and albums keep a soft shadow; the reading surface itself stays flat.

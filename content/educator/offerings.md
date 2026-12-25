@@ -1,80 +1,63 @@
 ---
-title : offerings
+title: "Offerings"
 layout: "page"
 ---
 
+<div class="offerings">
 
-### For schools, NGOs, learning centers and homeschooling groups.
+<p class="offer-lead">As a passionate educator and creative practitioner, I have spent the last 13 years working alongside children, young adults, educators, and parents — facilitating workshops, designing curriculum, mentoring fellow educators, and more. I use this space to share my learnings, reflections, and insights.</p>
 
+## For schools, NGOs, learning centres and homeschooling groups
 
-* Tailor-made workshops, residential camps for children 
-* Capacity-building sessions for teachers
-* I also help to develop curriculum, activity modules and mentor organisations as they build their own contextual experiential learning programs.
+- Tailor-made workshops and residential camps for children
+- Capacity-building workshops, short courses and long-term mentorship for teachers
+- I also help develop curriculum and activity modules, and mentor organisations as they build their own contextual experiential learning programmes.
+
+## Courses for educators & parents
+
+| Course | For |
+|---|---|
+| [Children's literature, theatre and allied arts](/educator/selectedwork/#childrens-arts) | Ages 3–10 |
+| [Experiential learning](/educator/selectedwork/#experiential) | Ages 11+ |
+| [Education Philosophy](/educator/selectedwork/#relationality) | All educators |
+| [Child Development, Special Needs and Learning](/educator/selectedwork/#child-development) | Certificate |
+
+## Programmes for children and young adults
+
+| Programme | Ages |
+|---|---|
+| Nature Detective | 3–11 |
+| Local Khoji | 12+ |
+| Teenagers and gap year | Teens + |
 
 ---
 
-*Some ready made programs which we can directly implement in learning spaces:*
+### Book a learning call with Mihir
 
-### 1. Nature Detective
+<a class="cta-ink" href="https://calendar.app.google/4SVhMUfZfLWq4DF77">Book a learning call</a>
 
+---
 
-Workshops for children age 3 to 11. An outdoor science, arts and nature based exploratory program for young children. 
+### Testimonial
 
-Art · Theater · Nature · Inquiry based program
+<blockquote>
+  <p>Mihir brings an exceptional combination of deep theoretical understanding and rich practical experience. This blend of knowledge and grounded application is what truly sets him apart from many others in this space. I am confident that whatever he continues to do will create meaningful ripples in India's education landscape and inspire many more people to do transformative work in education and experiential learning.</p>
+</blockquote>
 
-### 2. Local Khoji
+<p>— Mohammed Rashad Najeeb (Founder, The Project Circuit)</p>
 
+<blockquote>
+  <p>Conversations with you have already become something that I look forward to. It's a space where I can genuinely ask the most pressing question in my head and leave with a clearer path towards the solution. You have also generously supported us in connecting with the right people. Not to mention the least a sense of clarity has begun to emerge for us at the moment. The multiple frameworks that you had suggested during our last conversation is proving to be a cornerstone for us. As you said rightly in the article, sometimes, we are the butterfly but sometimes we might be engineering the conditions for the butterfly to emerge, and we are so glad and happy to be not just as thought partners but much more than that.</p>
+</blockquote>
 
-Workshops for young adults age 12 and above. A trans-disciplinary program where young adults make films about the place they belong to, with an environment and civic lens. 
+<p>— Prannoy Roy</p>
 
-Geo inquiry project · Citizen science · Experiential learning · Place based learning
+<blockquote>
+  <p>Mihir has been an excellent thought partner to the Learning Team at Sajhe over the past several months. His generous commitment of time and curiousity has been a big help in viewing our pedagogy through a fresh lens, allowing us to weave a thread between our various sessions.</p>
+  <p>Mihir possesses an intuitive eye for a) engaging students with nature and b) designing journeys that empower students to reflect on their own growth.</p>
+  <p>Beyond this, his willingness to share his personal network and resources to continue a deeper engagement has been so encouraging!</p>
+</blockquote>
 
-### 3. Teenagers and gap year
+<p>— Muskan (Sajhe Sapne)</p>
 
-
-I love working with teenagers and young adults to co-create their self designed learning journey, or gap year.
-
-
-## How I work {#themes}
-
-I am not interested in one of workshop or teacher training. I am more interested in long term, deeper engagement with children / educators where I can create dialogic space. let's have conversation beyond training, workshops, curriculum, marks and exams. 
-
-**Tools:** 
-
-Theater · Storytelling · Nature exploration · Music · Movement · Art · Tinkering · Inquiry projects · Citizen science · Film making · Creative writing · Traveling 
-
-**Learning Objectives:** 
-
-Affective domain · Language · Creativity · Systems thinking and complexity · Integrated learning · Environmental consciousness · life skills 
-
-**Themes :**
-
- Love and relationship in education · Dialogue in education · Project based learning · Self directed learning · Non formal learning spaces · Development of a ‘third’ space · Child development and learning · Language pedagogy · Children's literature · Theater in education · Life skills education · Ecological consciousness and nature education · Citizen science projects · Environment, civics and cultural projects for the larger good
-
-## Write to me {#connect}
-
-> Read my [CV](/cv.html) & [work log](/educator/worklog) to get idea of my background and experience 
-
-
-Email is the best way to reach me - 
-
-[learningwalamihir@gmail.com](mailto:learningwalamihir@gmail.com)
-
-[WhatsApp](https://wa.me/919537068736?text=Hi%20Mihir%2C%20I%27d%20like%20to%20talk%20about%20working%20together.) | +91 9537068736
-
-{{< gallery label="Places and communities I have worked with" auto="true" >}}
-{{< gimg src="/journey/baxipanch.jpg" alt="Baxipanch" caption="Baxipanch" >}}
-{{< gimg src="/journey/baxipanch2.jpg" alt="Baxipanch" caption="Baxipanch" >}}
-{{< gimg src="/journey/beme.webp" alt="Beme" caption="Beme" >}}
-{{< gimg src="/journey/bhuj1.jpg" alt="Bhuj" caption="Bhuj" >}}
-{{< gimg src="/journey/bhuj2.jpg" alt="Bhuj" caption="Bhuj" >}}
-{{< gimg src="/journey/eef.webp" alt="EEF" caption="EEF" >}}
-{{< gimg src="/journey/eef2.webp" alt="EEF" caption="EEF" >}}
-{{< gimg src="/journey/eklavya.jpg" alt="Eklavya" caption="Eklavya" >}}
-{{< gimg src="/journey/hbcse.jpg" alt="HBCSE" caption="HBCSE" >}}
-{{< gimg src="/journey/moinee.jpg" alt="Moinee" caption="Moinee" >}}
-{{< gimg src="/journey/pindval.jpg" alt="Pindval" caption="Pindval" >}}
-{{< gimg src="/journey/pindval2.jpg" alt="Pindval" caption="Pindval" >}}
-{{< gimg src="/journey/polymath.jpg" alt="Polymath" caption="Polymath" >}}
-{{< gimg src="/journey/sidsar.webp" alt="Sidsar" caption="Sidsar" >}}
-{{< /gallery >}}
+</div>

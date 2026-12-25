@@ -45,7 +45,7 @@
   <!-- Restore theme before render to avoid flash -->
   <script>
     try {
-      var t = localStorage.getItem('reading-theme') || 'mint';
+      var t = localStorage.getItem('reading-theme') || 'paper';
       document.documentElement.dataset.theme = t;
     } catch(e) {}
   </script>
@@ -57,7 +57,7 @@
   <!-- data-pagefind-body makes every page searchable site-wide.
        data-pagefind-meta gives Pagefind a clean title for results. -->
   <main id="main-content" data-pagefind-body data-pagefind-meta="title:{{ .Title }}">
-    {{- block "main" . }}{{- end }}
+    {{- block "main" . -}}{{- end }}
   </main>
 
   <footer data-pagefind-ignore>
@@ -105,12 +105,12 @@
       <div id="theme-panel" class="rs-panel" hidden>
         <div class="rs-header">Reading Background</div>
         <div class="rs-options">
-          <button class="rs-swatch" data-theme="paper" title="Paperwhite">
-            <span class="swatch-color" style="background: #f7f6f2;"></span>
+          <button class="rs-swatch" data-theme="paper" title="Paper">
+            <span class="swatch-color" style="background: #e6e3dc;"></span>
             <span class="swatch-label">Paper</span>
           </button>
           <button class="rs-swatch" data-theme="dark" title="Dark Mode">
-            <span class="swatch-color" style="background: #1a1c19;"></span>
+            <span class="swatch-color" style="background: #1b1a18;"></span>
             <span class="swatch-label">Dark</span>
           </button>
         </div>
@@ -160,7 +160,7 @@
 
       if (!themeBtn) return;
 
-      const currentTheme = root.getAttribute("data-theme") || "mint";
+      const currentTheme = root.getAttribute("data-theme") || "paper";
       updateActiveSwatch(currentTheme);
 
       themeBtn.addEventListener("click", (e) => {
@@ -255,4 +255,4 @@
   </script>
 
 </body>
-</html> 
+</html>
