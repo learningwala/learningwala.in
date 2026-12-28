@@ -1961,13 +1961,14 @@ main a[href*="booking"]:focus-visible {
   }
 }
 
-/* --- Quiet horizontal rule --- */
-.offerings hr,
-main hr {
+/* --- Quiet horizontal rule: centered in both posts and Offerings --- */
+main hr,
+.offerings hr {
   border: 0;
   border-top: 1px solid var(--rule-color);
+  width: 8rem;
+  max-width: 100%;
   margin: 3rem auto;
-  max-width: 8rem;
 }
 
 /* --- Print --- */
@@ -1989,4 +1990,41 @@ main hr {
     color: #000 !important;
     border-color: #999 !important;
   }
+}
+
+/* =========================================================
+   BULLETPROOF FIX: Centered *** / <hr> + Tight tables
+========================================================= */
+
+/* 1. Center ALL horizontal rules everywhere, no matter the wrapper */
+hr {
+  border: 0 !important;
+  border-top: 1px solid rgba(120, 115, 105, 0.25) !important;
+  width: 8rem !important;
+  max-width: 100% !important;
+  margin: 3rem auto !important;
+  display: block !important;
+}
+
+/* 2. Tighten the Offerings tables (hits both .offerings and <main>) */
+main table:has(th:first-child),
+table {
+  width: auto !important;
+}
+
+main table td:last-child,
+main table th:last-child {
+  text-align: left !important;
+  padding-left: 1.5rem !important;
+}
+
+main table td,
+main table th {
+  padding: 0.6rem 1rem 0.6rem 0 !important;
+  width: auto !important;
+}
+
+main table td:first-child {
+  padding-right: 2rem !important;
+  width: auto !important;
 }

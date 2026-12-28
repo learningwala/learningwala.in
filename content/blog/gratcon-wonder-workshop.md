@@ -53,6 +53,7 @@ By the close of the session, participants will be able to articulate why awe is 
 {{< zoom src="/gratcon-wonder-workshop/report.png" >}}
 
 
-[**Read - GRAT-C0N2026 full report**](https://drive.google.com/file/d/1VnBAhsr7gxHcWMlvmgXNvKNf5oW6-GQV/view)
+[Read - GRAT-C0N2026 full report](https://drive.google.com/file/d/1VnBAhsr7gxHcWMlvmgXNvKNf5oW6-GQV/view)
 
-***
+
+---
