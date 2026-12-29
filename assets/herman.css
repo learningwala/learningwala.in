@@ -2028,3 +2028,351 @@ main table td:first-child {
   padding-right: 2rem !important;
   width: auto !important;
 }
+
+/* =========================================================
+   MOBILE: Offerings and Selected Work
+========================================================= */
+
+/* Offerings: keep two columns, let text wrap */
+@media (max-width: 560px) {
+  #main-content .offerings table { display: table; width: 100%; min-width: 0; }
+  #main-content .offerings thead { display: table-header-group; }
+  #main-content .offerings tbody { display: table-row-group; }
+  #main-content .offerings tr { display: table-row; padding: 0; }
+  #main-content .offerings th,
+  #main-content .offerings td { display: table-cell; padding: 0.65rem 0; vertical-align: top; }
+  #main-content .offerings th:last-child,
+  #main-content .offerings td:last-child { width: 6.5rem; padding-left: 0.75rem; white-space: normal; }
+}
+
+/* Selected Work: stack the course list */
+@media (max-width: 799px) {
+  #main-content .wb table.wb-list { display: block; width: 100%; }
+  #main-content .wb .wb-list thead { display: none; }
+  #main-content .wb .wb-list tbody,
+  #main-content .wb .wb-list tr,
+  #main-content .wb .wb-list td { display: block; width: auto; }
+  #main-content .wb .wb-list tr { padding: 0.75rem 0; border-bottom: 1px solid var(--rule-color); }
+  #main-content .wb .wb-list td { padding: 0; border: 0; }
+  #main-content .wb .wb-list a { display: block; padding-top: 0.15rem; }
+  .wb-panel { scroll-margin-top: 1rem; }
+}
+
+
+.audio-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-family: inherit;
+  font-size: 0.85em;
+  line-height: 1.2;
+  color: inherit;
+  background: transparent;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  padding: 0.1rem 0.55rem;
+  margin-left: 0.25rem;
+  cursor: pointer;
+  vertical-align: baseline;
+  opacity: 0.85;
+  transition: opacity 0.15s ease;
+}
+
+.audio-btn:hover {
+  opacity: 1;
+}
+
+/* Associations — quiet date metadata under each line */
+.cv p:has(> code) {
+  margin: -0.65rem 0 1.15rem;   /* tuck the date right under the org line */
+  font-family: var(--font-meta);
+  font-size: 0.75rem;
+  color: var(--muted-color);
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+}
+.cv p:has(> code) code {
+  background: transparent;
+  padding: 0;
+  color: var(--muted-color);
+  font-size: inherit;
+  font-weight: 400;
+}
+
+
+/* =========================================================
+   WIKI-STYLE TOC — pure CSS, numbered box, no JS
+========================================================= */
+.toc-wiki {
+  display: inline-block;
+  margin: 1.8rem 0 2.5rem;
+  padding: 0.75rem 1.15rem 0.9rem;
+  border: 1px solid var(--rule-color);
+  background: color-mix(in srgb, var(--background-color) 96%, var(--nav-background));
+  font-family: var(--font-ui);
+  font-size: 0.92rem;
+  line-height: 1.55;
+  border-radius: 2px;
+}
+
+.toc-wiki-head {
+  font-family: var(--font-ui);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--heading-color);
+  margin-bottom: 0.45rem;
+}
+
+.toc-wiki-body ul {
+  list-style: none;
+  counter-reset: toc-num;
+  margin: 0;
+  padding: 0;
+}
+
+.toc-wiki-body > ul > li,
+.toc-wiki-body nav > ul > li {
+  counter-increment: toc-num;
+  position: relative;
+  padding-left: 1.55rem;
+  margin: 0.22rem 0;
+}
+
+.toc-wiki-body > ul > li::before,
+.toc-wiki-body nav > ul > li::before {
+  content: counter(toc-num) ".";
+  position: absolute;
+  left: 0;
+  color: var(--muted-color);
+  font-family: var(--font-meta);
+  font-size: 0.82rem;
+}
+
+/* Hide nested sub-items (only top-level sections show) */
+.toc-wiki-body ul ul {
+  display: none;
+}
+
+.toc-wiki-body a {
+  color: var(--link-color);
+  text-decoration: none;
+  border: 0;
+}
+
+.toc-wiki-body a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .toc-wiki {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+/* =========================================================
+   CV PAGE — Tufteian Refinements (v2: Interest Areas + Work)
+========================================================= */
+
+/* --- Interest Areas: structured pill/tag look, wraps gracefully --- */
+.cv-interest-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 0.65rem;
+  margin: 0.75rem 0 1.75rem;
+  padding: 0;
+  list-style: none;
+}
+
+.cv-interest-list li {
+  font-family: var(--font-ui);
+  font-size: 0.86rem;
+  line-height: 1.4;
+  color: var(--text-color);
+  padding: 0.28rem 0.65rem;
+  border: 1px solid var(--rule-color);
+  border-radius: 3px;
+  background: color-mix(in srgb, var(--background-color) 95%, var(--nav-background));
+  position: relative;
+  padding-left: 1.15rem;
+}
+
+.cv-interest-list li::before {
+  content: "—";
+  position: absolute;
+  left: 0.4rem;
+  color: var(--accent-blue);
+  font-family: var(--font-meta);
+  font-size: 0.85em;
+}
+
+/* --- Work Experience: refined entry grid --- */
+.cv-work-entry {
+  display: grid;
+  grid-template-columns: 135px minmax(0, 1fr);
+  gap: 0.25rem 1.5rem;
+  align-items: baseline;
+  padding: 1.1rem 0;
+  border-bottom: 1px solid var(--soft-border);
+}
+
+.cv-work-entry:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.cv-work-date {
+  font-family: var(--font-meta);
+  font-size: 0.76rem;
+  font-weight: 500;
+  color: var(--muted-color);
+  line-height: 1.45;
+  white-space: nowrap;
+  grid-column: 1;
+  grid-row: 1 / span 3;
+  padding-top: 0.15rem;
+}
+
+.cv-work-main {
+  grid-column: 2;
+  min-width: 0;
+}
+
+.cv-work-title {
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--heading-color);
+  margin: 0 0 0.1rem;
+}
+
+.cv-work-org {
+  font-family: var(--font-ui);
+  font-size: 0.88rem;
+  color: var(--muted-color);
+  margin: 0 0 0.55rem;
+  line-height: 1.4;
+}
+
+.cv-work-main p {
+  font-size: calc(var(--fs-0) * 0.96);
+  line-height: 1.58;
+  margin: 0 0 0.5rem;
+}
+
+.cv-work-main ul {
+  margin: 0.35rem 0 0.25rem;
+  padding-left: 0;
+  list-style: none;
+}
+
+.cv-work-main ul li {
+  position: relative;
+  padding-left: 1.2rem;
+  margin-bottom: 0.3rem;
+  font-size: calc(var(--fs-0) * 0.94);
+  line-height: 1.52;
+}
+
+.cv-work-main ul li::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+  color: var(--accent-blue);
+  font-family: var(--font-meta);
+  font-size: 0.9em;
+}
+
+/* Mobile: stack date above content */
+@media (max-width: 600px) {
+  .cv-work-entry {
+    grid-template-columns: 1fr;
+    gap: 0.15rem;
+    padding: 0.9rem 0;
+  }
+  .cv-work-date {
+    grid-column: 1;
+    grid-row: auto;
+    padding-top: 0;
+  }
+  .cv-work-main {
+    grid-column: 1;
+  }
+}
+
+/* Print: keep work entries compact and together */
+@media print {
+  .cv-interest-list {
+    gap: 0.25rem 0.5rem;
+    margin: 0.4rem 0 0.9rem;
+  }
+  .cv-interest-list li {
+    font-size: 8.5pt;
+    padding: 0.1rem 0.4rem 0.1rem 0.95rem;
+    border-color: #999;
+    background: none;
+  }
+  .cv-work-entry {
+    grid-template-columns: 95px minmax(0, 1fr);
+    gap: 0.15rem 0.9rem;
+    padding: 0.55rem 0;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .cv-work-date {
+    font-size: 8pt;
+  }
+  .cv-work-title {
+    font-size: 10.5pt;
+  }
+  .cv-work-org {
+    font-size: 9pt;
+    margin-bottom: 0.25rem;
+  }
+  .cv-work-main p,
+  .cv-work-main ul li {
+    font-size: 9pt;
+    line-height: 1.35;
+  }
+}
+
+.cv-print {
+  display: inline-block;
+  background: var(--heading-color);
+  color: var(--background-color) !important;
+  padding: 0.5rem 1.1rem;
+  border-radius: 3px;
+  font-family: var(--font-meta);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none !important;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  border: none;
+}
+
+.cv-print:hover {
+  background: var(--link-color);
+  color: var(--background-color) !important;
+}
+
+.cv-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 0 2.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--soft-border);
+}
+
+.cv-actions .cv-back {
+  font-family: var(--font-meta);
+  font-size: 0.8rem;
+  color: var(--muted-color);
+  text-decoration: none;
+  border: none;
+}

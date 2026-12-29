@@ -28,19 +28,10 @@ layout : "Page"
     <p>log of workshop and other facilitation work (it is not upto date. last updated on March 2026)</p>
   </a>
 
-<a href="/mihir-cv-2026.html" class="wiki-card">
-    <h3>Mihir CV Feb 2026</h3>
-    <p>HTML CV - not upto date</p>
+<a href="/wiki/mihir-cv-2026/" class="wiki-card">
+    <h3>Mihir CV 2026</h3>
   </a>
 </div>
-
-<a href="/wiki/kobacourseoutline" class="wiki-card">
-    <h3>Children lit, theater & alied arts | elective course - Dec 2026</h3>
-    <p>Koba PTC Collage</p>
-  </a>
-</div>
-
-
 
 ### Raw Notes
 

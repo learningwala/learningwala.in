@@ -192,3 +192,14 @@ box.addEventListener('click',function(e){var a=e.target.closest('.wb-list a');if
   if(innerWidth<800)document.getElementById(id).scrollIntoView({block:'start'});});
 })();
 </script>
+
+## Articles {#articles}
+
+- [Tinkering: how we can think with our hands](https://www.teacherplus.org/tinkering-how-we-can-think-with-our-hands/): with Srishti Sethi, article, Teacher Plus Magazine
+- [<span lang="hi">दस्ता ए भोजन</span> - Article on project based learning](https://www.eklavya.in/pdfs/Sandarbh/Sandarbh_139/51-58_Story_of_Food.pdf): article, Sandarbh Magazine, Hindi
+- [<span lang="gu">દાસ્તા એ ભોજન</span> - Article on project based learning](https://drive.google.com/file/d/11CY-P-UQw4KgIWbynjCDxgUxFqH1CBc3/view?usp=sharing): article, Sandarbh Magazine, Gujarati
+- [Reopening Children’s Imagination](https://vikalpsangam.org/article/reopening-childrens-imagination/): Vikalpsangam website
+- [<span lang="hi">प्रकृति-कला के ज़रिए कलाबोध का विकास</span>](https://www.natureclassrooms.org/post/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A5%83%E0%A4%A4%E0%A4%BF-%E0%A4%95%E0%A4%BE-%E0%A4%9C-%E0%A4%B0%E0%A4%BF%E0%A4%8F-%E0%A4%95%E0%A4%BE%E0%A4%B2%E0%A4%BE%E0%A4%AC%E0%A5%8B%E0%A4%A5-%E0%A4%95%E0%A4%BE-%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%B8): Nature Classroom Blog, article about our work at eco clubs, Eklavya Foundation (first published by Azim Premji Publications in a collection of essays). [Same article on Vikalpsangam](https://vikalpsangam.org/article/prakriti-kala-ke-zariye-kalabodh-ka-vikas-in-hindi/)
+- [How to develop imagination skill](https://balmurtionline.com/2020/12/01/december2020-issue1-ank6/): article, Balmurti Online
+- [Science of learning](https://medium.com/learningwala/%E0%AA%85%E0%AA%A7%E0%AB%8D%E0%AA%AF%E0%AA%BE%E0%AA%AA%E0%AA%A8-%E0%AA%95%E0%AA%B0%E0%AA%A4%E0%AA%AE%E0%AA%BE%E0%AA%82-%E0%AA%85%E0%AA%A7%E0%AB%8D%E0%AA%AF%E0%AA%AF%E0%AA%A8-%E0%AA%AE%E0%AA%B9%E0%AA%A4%E0%AB%8D%E0%AA%B5%E0%AA%A8%E0%AB%81-%E0%AA%9B%E0%AB%87-85593922eff8): article, Mid Day Gujarati
+- [बच्चों की कल्पनाशीलता को फिर से जगाना: जानदारों की दुनिया के साथ बच्चों का रिश्ता उन्हें कैसे ढालता है? - मिहिर पाठक](https://drive.google.com/file/d/1_GjCzrEUYLN5sAfvQF4jY4pbHMZhdtM1/view?usp=sharing) : Article published in sandarbh magazine

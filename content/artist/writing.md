@@ -54,5 +54,5 @@ Articles and other published work.
 ## Poems {#poems}
 - [Man Moji Kabutar](https://www.instagram.com/p/Cfl7EaivoDx/?utm_source=ig_web_copy_link&igshid=MzRlODBiNWFlZA==): Hindi poem for children
 - [Tadko kidi ne bhetyo](https://www.instagram.com/p/DX57OZ7jJMj/?img_index=1): Gujarati poem, published on Chatran, a children’s literature Instagram page
-- [Poem on sandmining](/blog/sandminingpoem/) : Hindi poem
+- [Poem on sandmining](/notes/sandminingpoem/) : Hindi poem
 - [Poems in Gujarati and Hindi on Instagram](https://www.instagram.com/s/aGlnaGxpZ2h0OjE3ODYxMTcyMzIwNjAyMzk0?story_media_id=2643794179595950904_3727860670&igsh=MWVjMTlqdXNkeTR6ag==): Instagram highlight
