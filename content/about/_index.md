@@ -20,7 +20,7 @@ As a creative practitioner, I am interested in writing, theatre, and multi-senso
 
 ## Interest Areas : 
 
-Relationality in education, Aesthetics education, Education for harmonious living, Transformational pedagogy, Relational / dilogic pedagogy, Children literature - theater and multi sensorial storytelling, Social cognition / learning
+Relationality in education, Aesthetics education, Education for harmonious living, Transformational pedagogy, Relational / dilogic pedagogy, Children literature - theater and multi sensorial storytelling, Social cognition / learning, Deep ecology
 
 ## Memberships
 
@@ -84,6 +84,7 @@ Relationality in education, Aesthetics education, Education for harmonious livin
 `Jan 2014 – Jan 2015`
 
 **Gap Year** · Exploration (Web development, EdTech, Maker culture, Marketing, Gujarati Blogging) 
+
 `2011 – 2013`
 
 ---

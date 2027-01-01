@@ -39,6 +39,7 @@ As a creative practitioner, I am interested in writing, theatre, and multi-senso
   <li>Transformational pedagogy</li>
   <li>Relational / dialogic pedagogy</li>
   <li>Social cognition / learning</li>
+  <li>Deep Ecology</li>
   <li>Children's literature, theater & multi-sensorial storytelling</li>
 </ul>
 

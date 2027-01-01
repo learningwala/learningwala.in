@@ -41,7 +41,7 @@ tags = ["Blog", "Personal", "Year end reflection"]
 
 Happiest moment was when our friends came to the event and stood with us. 
 
-![Friends at Engagement ](/2024/sagai.JPG/)
+{{< img src="/2024/sagai.JPG">}}
 
 
 ### Work at Vadodra
@@ -141,7 +141,7 @@ most of the pratham's salary is going to be used in marriage event (all the shop
 - This year I wrote regular [weekly notes](https://learningwala.in/tags/weekly-notes/) on my website from week 12 to week 52 = 40 weeks = 10 months. I never thought that I will continue this habit. But I did. I am proud of it.
 - In first week of Dec I visited BLR to attend [wipro partners](https://www.instagram.com/p/DDd2w5movCJ/?img_index=1) (my reflections) forum and meeting children at BeMe. Meeting children from 12+ group was a joy for me.
 
-![BeMe Children ](/2024/beme.jpeg)
+{{< img src="/2024/beme.jpeg">}}
 
 - This year was very stressful and I felt serious anxiety many a times. Because of nature of work at Pratha,Home / family issues 
 - This year I first time tried fund raising. I pitched our work and managed to raised 9L rupees for a year from individual donors. I am very very grateful to them for trusting us.
@@ -163,9 +163,10 @@ most of the pratham's salary is going to be used in marriage event (all the shop
 - Need to figure out work after that. Gopaldham and Balgokulam people will reply in mid Jan. After that we will take a call. I am mostly inclined towards going to mitali ben's school for 1 year and then going back to BLR / stay back if we get regular funding. If we go to mitali ben's school, we will take up curriculum development project for nature detective and also collaborate with nature classroom for action research & material development.
 - I want to continue work in vadodara. Specially with sai's angel foundation. We (Rameshwari ben , Ashish bhai, Saurabh bhai, Nikita ben, Suraj, Mihir & Nidhi) started one fellowship program for teenager. It's kind of swaraj university model / beme model / self directed learning / relationship model. It was a longest wish to do this type of work with youth. I am looking forward to that.  
 
-![Sakha Fellowship ](/2024/sakha1.jpeg)
 
-![Sakha Fellowship ](/2024/sakha2.jpeg)
+{{< img src="/2024/sakha1.jpeg">}}
+{{< img src="/2024/sakha2.jpeg">}}
+
 
 - I am prying to universe to give me strength to manage my wedding event peacefully 
 

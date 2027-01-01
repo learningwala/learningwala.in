@@ -52,7 +52,8 @@ It began with a conversation between Mihir and Impana (13): why are we so busy, 
 {{< work title="Local Khoji" sub="ages 12–18"
   image="/images/educator/work/local.png"
   kicker="Inquiry programme, ages 12 to 18"
-  tags="Place based learning, Inquiry based learning" >}}
+  tags="Place based learning, Inquiry based learning"
+  link="https://www.instagram.com/p/C8b-QO2I10P/?img_index=1" >}}
 Children took up questions about their own place and community. How many birds can a common citizen of Vadodara identify? Why isn’t waste segregated, and why are there mountains of it in the city? Why are young people addicted to social media?
 {{< /work >}}
 
@@ -123,7 +124,7 @@ This hands-on short course introduces teachers and pre-service educators to chil
 <h3>Experiential learning</h3>
 <p class="wb-meta">For middle school teachers</p>
 
-This hands-on short course introduces teachers and pre-service educators to Project-Based, Inquiry-Based, and Nature-Based Learning for students aged 11 and up. Rather than treating these as just classroom activities, we explore the deeper ideas behind them—how strong relationships, real-world experiences, and critical thinking help adolescents take ownership of their learning. Through interactive sessions, group dialogue, and practical design labs, you will learn how to spark student-led questions, guide meaningful projects, and bring nature and local surroundings into everyday lessons. You will walk away with simple frameworks, facilitation tools, and ready-to-use lesson ideas to make your learning space more curious, connected, and engaging.
+This hands-on course prepares middle school teachers and pre-service educators to facilitate local inquiry projects with students aged 11 and up. It brings together Project-Based, Inquiry-Based and Nature-Based Learning through the lens of Education for Harmony, helping children understand interconnectedness and act with care towards self, community and nature. The course also includes a framework for geo-inquiry projects, local civic problem solving and philosophical grounding from deep ecology.
 
 *I have piloted this course with three groups of educators.*
 
@@ -199,7 +200,7 @@ box.addEventListener('click',function(e){var a=e.target.closest('.wb-list a');if
 - [<span lang="hi">दस्ता ए भोजन</span> - Article on project based learning](https://www.eklavya.in/pdfs/Sandarbh/Sandarbh_139/51-58_Story_of_Food.pdf): article, Sandarbh Magazine, Hindi
 - [<span lang="gu">દાસ્તા એ ભોજન</span> - Article on project based learning](https://drive.google.com/file/d/11CY-P-UQw4KgIWbynjCDxgUxFqH1CBc3/view?usp=sharing): article, Sandarbh Magazine, Gujarati
 - [Reopening Children’s Imagination](https://vikalpsangam.org/article/reopening-childrens-imagination/): Vikalpsangam website
-- [<span lang="hi">प्रकृति-कला के ज़रिए कलाबोध का विकास</span>](https://www.natureclassrooms.org/post/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A5%83%E0%A4%A4%E0%A4%BF-%E0%A4%95%E0%A4%BE-%E0%A4%9C-%E0%A4%B0%E0%A4%BF%E0%A4%8F-%E0%A4%95%E0%A4%BE%E0%A4%B2%E0%A4%BE%E0%A4%AC%E0%A5%8B%E0%A4%A5-%E0%A4%95%E0%A4%BE-%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%B8): Nature Classroom Blog, article about our work at eco clubs, Eklavya Foundation (first published by Azim Premji Publications in a collection of essays). [Same article on Vikalpsangam](https://vikalpsangam.org/article/prakriti-kala-ke-zariye-kalabodh-ka-vikas-in-hindi/)
+- [<span lang="hi">प्रकृति-कला के ज़रिए कलाबोध का विकास</span>](https://www.natureclassrooms.org/post/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A5%83%E0%A4%A4%E0%A4%BF-%E0%A4%95%E0%A4%B2%E0%A4%BE-%E0%A4%95%E0%A5%87-%E0%A4%9C-%E0%A4%B0%E0%A4%BF%E0%A4%8F-%E0%A4%95%E0%A4%B2%E0%A4%BE%E0%A4%AC%E0%A5%8B%E0%A4%A7-%E0%A4%95%E0%A4%BE-%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%B8): Nature Classroom Blog, article about our work at eco clubs, Eklavya Foundation (first published by Azim Premji Publications in a collection of essays). [Same article on Vikalpsangam](https://vikalpsangam.org/article/prakriti-kala-ke-zariye-kalabodh-ka-vikas-in-hindi/)
 - [How to develop imagination skill](https://balmurtionline.com/2020/12/01/december2020-issue1-ank6/): article, Balmurti Online
 - [Science of learning](https://medium.com/learningwala/%E0%AA%85%E0%AA%A7%E0%AB%8D%E0%AA%AF%E0%AA%BE%E0%AA%AA%E0%AA%A8-%E0%AA%95%E0%AA%B0%E0%AA%A4%E0%AA%AE%E0%AA%BE%E0%AA%82-%E0%AA%85%E0%AA%A7%E0%AB%8D%E0%AA%AF%E0%AA%AF%E0%AA%A8-%E0%AA%AE%E0%AA%B9%E0%AA%A4%E0%AB%8D%E0%AA%B5%E0%AA%A8%E0%AB%81-%E0%AA%9B%E0%AB%87-85593922eff8): article, Mid Day Gujarati
 - [बच्चों की कल्पनाशीलता को फिर से जगाना: जानदारों की दुनिया के साथ बच्चों का रिश्ता उन्हें कैसे ढालता है? - मिहिर पाठक](https://drive.google.com/file/d/1_GjCzrEUYLN5sAfvQF4jY4pbHMZhdtM1/view?usp=sharing) : Article published in sandarbh magazine
